@@ -1,0 +1,3946 @@
+{
+  "categories": [
+    {
+      "id": "cat-tempered",
+      "createdAt": "2026-08-14T07:12:00.000Z",
+      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "slug": "tempered",
+      "kind": "product",
+      "order": 1,
+      "visible": true,
+      "image": "https://images.unsplash.com/photo-1497366216548-37526070297c",
+      "name": {
+        "en": "Tempered Glass",
+        "tr": "Temperli Cam",
+        "ar": "الزجاج المقسّى"
+      },
+      "description": {
+        "en": "Heat-strengthened safety glass, five times stronger than float.",
+        "tr": "Floattan beş kat dayanıklı, ısıl işlem görmüş emniyet camı.",
+        "ar": "زجاج أمان معالج حراريًا، أقوى بخمس مرات من الزجاج العادي."
+      }
+    },
+    {
+      "id": "cat-laminated",
+      "createdAt": "2026-08-14T07:12:00.000Z",
+      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "slug": "laminated",
+      "kind": "product",
+      "order": 2,
+      "visible": true,
+      "image": "https://images.unsplash.com/photo-1613490493576-7fde63acd811",
+      "name": {
+        "en": "Laminated Glass",
+        "tr": "Lamine Cam",
+        "ar": "الزجاج المصفّح"
+      },
+      "description": {
+        "en": "Bonded layers that stay intact on impact — for balustrades, roofs and security.",
+        "tr": "Darbede bütünlüğünü koruyan katmanlar — korkuluk, çatı ve güvenlik için.",
+        "ar": "طبقات ملتحمة تبقى متماسكة عند الصدمات — للدرابزين والأسقف والأمان."
+      }
+    },
+    {
+      "id": "cat-insulated",
+      "createdAt": "2026-08-14T07:12:00.000Z",
+      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "slug": "insulated",
+      "kind": "product",
+      "order": 3,
+      "visible": true,
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+      "name": {
+        "en": "Insulated Glass",
+        "tr": "Isıcam",
+        "ar": "الزجاج العازل"
+      },
+      "description": {
+        "en": "Double and triple glazed units for thermal and acoustic comfort.",
+        "tr": "Isı ve ses konforu için çift ve üçlü ısıcam üniteleri.",
+        "ar": "وحدات مزدوجة وثلاثية للراحة الحرارية والصوتية."
+      }
+    },
+    {
+      "id": "cat-decorative",
+      "createdAt": "2026-08-14T07:12:00.000Z",
+      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "slug": "decorative",
+      "kind": "product",
+      "order": 4,
+      "visible": true,
+      "image": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6",
+      "name": {
+        "en": "Decorative Glass",
+        "tr": "Dekoratif Cam",
+        "ar": "الزجاج الزخرفي"
+      },
+      "description": {
+        "en": "Fluted, satin, back-painted and printed glass for interiors.",
+        "tr": "İç mekânlar için oluklu, saten, arkası boyalı ve baskılı cam.",
+        "ar": "زجاج مضلّع وساتان ومطلي ومطبوع للمساحات الداخلية."
+      }
+    },
+    {
+      "id": "cat-shower",
+      "createdAt": "2026-08-14T07:12:00.000Z",
+      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "slug": "shower",
+      "kind": "product",
+      "order": 5,
+      "visible": true,
+      "image": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a",
+      "name": {
+        "en": "Shower Glass",
+        "tr": "Duşakabin Camı",
+        "ar": "زجاج الاستحمام"
+      },
+      "description": {
+        "en": "Frameless screens and enclosures, made to measure.",
+        "tr": "Ölçüye özel çerçevesiz paneller ve kabinler.",
+        "ar": "ألواح وكبائن بدون إطار مصنوعة حسب المقاس."
+      }
+    },
+    {
+      "id": "cat-mirrors",
+      "createdAt": "2026-08-14T07:12:00.000Z",
+      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "slug": "mirrors",
+      "kind": "product",
+      "order": 6,
+      "visible": true,
+      "image": "https://images.unsplash.com/photo-1564540583246-934409427776",
+      "name": {
+        "en": "Mirrors",
+        "tr": "Aynalar",
+        "ar": "المرايا"
+      },
+      "description": {
+        "en": "Copper-free silver, bronze and antique mirrors cut to any shape.",
+        "tr": "Her şekilde kesilebilen bakırsız gümüş, bronz ve antik aynalar.",
+        "ar": "مرايا فضية خالية من النحاس وبرونزية وعتيقة بأي شكل."
+      }
+    },
+    {
+      "id": "cat-accessories",
+      "createdAt": "2026-08-14T07:12:00.000Z",
+      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "slug": "accessories",
+      "kind": "product",
+      "order": 7,
+      "visible": true,
+      "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6",
+      "name": {
+        "en": "Glass Accessories",
+        "tr": "Cam Aksesuarları",
+        "ar": "إكسسوارات الزجاج"
+      },
+      "description": {
+        "en": "Hinges, clamps, profiles and sliding hardware.",
+        "tr": "Menteşe, kıskaç, profil ve sürgü donanımları.",
+        "ar": "مفصلات ومشابك وبروفايلات وأنظمة انزلاق."
+      }
+    },
+    {
+      "id": "cat-custom",
+      "createdAt": "2026-08-14T07:12:00.000Z",
+      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "slug": "custom",
+      "kind": "product",
+      "order": 8,
+      "visible": true,
+      "image": "https://images.unsplash.com/photo-1487958449943-2429e8be8625",
+      "name": {
+        "en": "Custom Glass Solutions",
+        "tr": "Özel Cam Çözümleri",
+        "ar": "حلول زجاج مخصّصة"
+      },
+      "description": {
+        "en": "Bent, shaped and engineered glass built around your drawings.",
+        "tr": "Çizimlerinize göre bükülmüş, şekillendirilmiş ve tasarlanmış cam.",
+        "ar": "زجاج منحنٍ ومشكّل ومصمّم وفق مخططاتك."
+      }
+    },
+    {
+      "id": "cat-hinges",
+      "createdAt": "2026-08-14T07:12:00.000Z",
+      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "slug": "hinges",
+      "kind": "accessory",
+      "order": 1,
+      "visible": true,
+      "image": "https://images.unsplash.com/photo-1600566752355-35792bedcfea",
+      "name": {
+        "en": "Hinges",
+        "tr": "Menteşeler",
+        "ar": "المفصلات"
+      },
+      "description": {
+        "en": "Shower and door hinges for 8–12 mm glass.",
+        "tr": "8–12 mm cam için duş ve kapı menteşeleri.",
+        "ar": "مفصلات للاستحمام والأبواب لزجاج 8–12 مم."
+      }
+    },
+    {
+      "id": "cat-handles",
+      "createdAt": "2026-08-14T07:12:00.000Z",
+      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "slug": "handles",
+      "kind": "accessory",
+      "order": 2,
+      "visible": true,
+      "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7",
+      "name": {
+        "en": "Handles",
+        "tr": "Kulplar",
+        "ar": "المقابض"
+      },
+      "description": {
+        "en": "Pull handles and knobs for glass doors.",
+        "tr": "Cam kapılar için çekme kulplar ve topuzlar.",
+        "ar": "مقابض سحب ومقابض دائرية للأبواب الزجاجية."
+      }
+    },
+    {
+      "id": "cat-clamps",
+      "createdAt": "2026-08-14T07:12:00.000Z",
+      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "slug": "clamps",
+      "kind": "accessory",
+      "order": 3,
+      "visible": true,
+      "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6",
+      "name": {
+        "en": "Glass Clamps",
+        "tr": "Cam Kıskaçları",
+        "ar": "مشابك الزجاج"
+      },
+      "description": {
+        "en": "Clamps for balustrades, partitions and shelving.",
+        "tr": "Korkuluk, bölme ve raflar için kıskaçlar.",
+        "ar": "مشابك للدرابزين والفواصل والرفوف."
+      }
+    },
+    {
+      "id": "cat-profiles",
+      "createdAt": "2026-08-14T07:12:00.000Z",
+      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "slug": "profiles",
+      "kind": "accessory",
+      "order": 4,
+      "visible": true,
+      "image": "https://images.unsplash.com/photo-1613490493576-7fde63acd811",
+      "name": {
+        "en": "Aluminium Profiles",
+        "tr": "Alüminyum Profiller",
+        "ar": "بروفايلات الألومنيوم"
+      },
+      "description": {
+        "en": "Base shoes, channels and frame profiles.",
+        "tr": "Taban profilleri, U kanallar ve çerçeve profilleri.",
+        "ar": "قواعد وقنوات وبروفايلات إطارات."
+      }
+    },
+    {
+      "id": "cat-sliding",
+      "createdAt": "2026-08-14T07:12:00.000Z",
+      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "slug": "sliding",
+      "kind": "accessory",
+      "order": 5,
+      "visible": true,
+      "image": "https://images.unsplash.com/photo-1604014237800-1c9102c219da",
+      "name": {
+        "en": "Sliding Systems",
+        "tr": "Sürgü Sistemleri",
+        "ar": "أنظمة الانزلاق"
+      },
+      "description": {
+        "en": "Top-hung and soft-close sliding hardware.",
+        "tr": "Üstten askılı ve yavaşlatıcılı sürgü donanımları.",
+        "ar": "أنظمة انزلاق معلّقة وبإغلاق هادئ."
+      }
+    },
+    {
+      "id": "cat-shower-accessories",
+      "createdAt": "2026-08-14T07:12:00.000Z",
+      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "slug": "shower-accessories",
+      "kind": "accessory",
+      "order": 6,
+      "visible": true,
+      "image": "https://images.unsplash.com/photo-1620626011761-996317b8d101",
+      "name": {
+        "en": "Shower Accessories",
+        "tr": "Duş Aksesuarları",
+        "ar": "إكسسوارات الاستحمام"
+      },
+      "description": {
+        "en": "Support bars, seals and connectors.",
+        "tr": "Destek barları, fitiller ve bağlantı parçaları.",
+        "ar": "قضبان تثبيت وموانع تسرّب ووصلات."
+      }
+    },
+    {
+      "id": "cat-mounting",
+      "createdAt": "2026-08-14T07:12:00.000Z",
+      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "slug": "mounting",
+      "kind": "accessory",
+      "order": 7,
+      "visible": true,
+      "image": "https://images.unsplash.com/photo-1460574283810-2aab119d8511",
+      "name": {
+        "en": "Mounting Hardware",
+        "tr": "Montaj Donanımı",
+        "ar": "أدوات التثبيت"
+      },
+      "description": {
+        "en": "Stand-offs, spider fittings and anchors.",
+        "tr": "Mesafe tutucular, örümcek bağlantılar ve ankrajlar.",
+        "ar": "مثبتات مسافة ووصلات عنكبوتية ومراسي."
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "prd-clear-tempered-safety-glass",
+      "createdAt": "2026-02-15T07:12:00.000Z",
+      "updatedAt": "2026-03-07T07:12:00.000Z",
+      "kind": "product",
+      "status": "published",
+      "slug": "clear-tempered-safety-glass",
+      "sku": "VT-TMP-100",
+      "category": "tempered",
+      "featured": true,
+      "images": [
+        "https://images.unsplash.com/photo-1497366216548-37526070297c",
+        "https://images.unsplash.com/photo-1462826303086-329426d1aef5",
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
+      ],
+      "name": {
+        "en": "Clear Tempered Safety Glass",
+        "tr": "Şeffaf Temperli Emniyet Camı",
+        "ar": "زجاج أمان مقسّى شفاف"
+      },
+      "summary": {
+        "en": "Fully toughened float glass for doors, partitions and storefronts.",
+        "tr": "Kapı, bölme ve vitrinler için tam temperli float cam.",
+        "ar": "زجاج فلوت مقسّى بالكامل للأبواب والفواصل وواجهات المتاجر."
+      },
+      "description": {
+        "en": "Our core safety glass is heated to over 620 °C and rapidly quenched, giving it four to five times the strength of annealed glass. If broken, it shatters into small blunt fragments. All cutting, drilling and edgework is completed before tempering, so every pane arrives ready to install.",
+        "tr": "Temel emniyet camımız 620 °C’nin üzerine ısıtılıp hızla soğutularak normal camdan dört-beş kat dayanıklı hâle getirilir. Kırıldığında küçük, keskin olmayan parçalara ayrılır. Kesim, delme ve kenar işlemleri temperlemeden önce tamamlanır; her cam montaja hazır teslim edilir.",
+        "ar": "يُسخَّن زجاج الأمان الأساسي لدينا إلى أكثر من 620 °م ثم يُبرَّد بسرعة، ليصبح أقوى بأربع إلى خمس مرات من الزجاج العادي. وعند الكسر يتفتت إلى قطع صغيرة غير حادة. تُنجز جميع أعمال القص والثقب والحواف قبل التقسية، ليصل كل لوح جاهزًا للتركيب."
+      },
+      "thicknesses": [
+        4,
+        5,
+        6,
+        8,
+        10,
+        12,
+        15,
+        19
+      ],
+      "colors": [
+        "clear",
+        "low-iron",
+        "bronze",
+        "grey"
+      ],
+      "finishes": [
+        "polished",
+        "acid-etched"
+      ],
+      "applications": [
+        "windows",
+        "partitions",
+        "storefronts",
+        "furniture",
+        "showers"
+      ],
+      "customizations": [
+        "cut-to-size",
+        "holes",
+        "notches",
+        "shapes",
+        "edge-work",
+        "heat-soak"
+      ],
+      "specs": [
+        {
+          "key": "standard",
+          "value": "EN 12150-1"
+        },
+        {
+          "key": "thickness",
+          "value": "4 – 19 mm"
+        },
+        {
+          "key": "maxSize",
+          "value": "3210 × 6000 mm"
+        },
+        {
+          "key": "minSize",
+          "value": "100 × 250 mm"
+        },
+        {
+          "key": "strength",
+          "value": "120 N/mm²"
+        },
+        {
+          "key": "impactClass",
+          "value": "1(C)1 — EN 12600"
+        }
+      ]
+    },
+    {
+      "id": "prd-low-iron-tempered-glass",
+      "createdAt": "2026-05-16T07:12:00.000Z",
+      "updatedAt": "2026-06-05T07:12:00.000Z",
+      "kind": "product",
+      "status": "published",
+      "slug": "low-iron-tempered-glass",
+      "sku": "VT-TMP-140",
+      "category": "tempered",
+      "featured": false,
+      "images": [
+        "https://images.unsplash.com/photo-1487958449943-2429e8be8625",
+        "https://images.unsplash.com/photo-1497366811353-6870744d04b2"
+      ],
+      "name": {
+        "en": "Low-Iron Tempered Glass",
+        "tr": "Ekstra Şeffaf Temperli Cam",
+        "ar": "زجاج مقسّى منخفض الحديد"
+      },
+      "summary": {
+        "en": "Extra-clear glass without the green edge tint — true colour rendering.",
+        "tr": "Yeşil kenar tonu olmayan ekstra şeffaf cam — gerçek renk yansıtma.",
+        "ar": "زجاج فائق الشفافية دون الصبغة الخضراء — ألوان حقيقية."
+      },
+      "description": {
+        "en": "Reduced iron content raises light transmission to 91% and removes the green cast visible on standard glass edges. Ideal for balustrades, display cases and anywhere the glass itself should disappear.",
+        "tr": "Düşük demir oranı ışık geçirgenliğini %91’e çıkarır ve standart cam kenarlarında görülen yeşil tonu ortadan kaldırır. Korkuluklar, vitrin dolapları ve camın görünmez olması gereken her yer için idealdir.",
+        "ar": "يرفع انخفاض نسبة الحديد نفاذية الضوء إلى 91% ويزيل اللون الأخضر الظاهر على حواف الزجاج العادي. مثالي للدرابزين وخزائن العرض وكل مكان يُراد فيه أن يختفي الزجاج."
+      },
+      "thicknesses": [
+        6,
+        8,
+        10,
+        12,
+        15,
+        19
+      ],
+      "colors": [
+        "low-iron"
+      ],
+      "finishes": [
+        "polished",
+        "acid-etched"
+      ],
+      "applications": [
+        "balustrades",
+        "storefronts",
+        "interiors",
+        "furniture"
+      ],
+      "customizations": [
+        "cut-to-size",
+        "holes",
+        "notches",
+        "edge-work",
+        "heat-soak"
+      ],
+      "specs": [
+        {
+          "key": "standard",
+          "value": "EN 12150-1"
+        },
+        {
+          "key": "thickness",
+          "value": "6 – 19 mm"
+        },
+        {
+          "key": "lightTransmission",
+          "value": "91% (10 mm)"
+        },
+        {
+          "key": "maxSize",
+          "value": "3210 × 6000 mm"
+        },
+        {
+          "key": "strength",
+          "value": "120 N/mm²"
+        }
+      ]
+    },
+    {
+      "id": "prd-laminated-safety-glass",
+      "createdAt": "2026-03-07T07:12:00.000Z",
+      "updatedAt": "2026-03-27T07:12:00.000Z",
+      "kind": "product",
+      "status": "published",
+      "slug": "laminated-safety-glass",
+      "sku": "VT-LAM-200",
+      "category": "laminated",
+      "featured": true,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811",
+        "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750"
+      ],
+      "name": {
+        "en": "Laminated Safety Glass",
+        "tr": "Lamine Emniyet Camı",
+        "ar": "زجاج أمان مصفّح"
+      },
+      "summary": {
+        "en": "Two or more panes bonded with PVB — stays in place when broken.",
+        "tr": "PVB ile birleştirilmiş iki veya daha fazla cam — kırıldığında yerinde kalır.",
+        "ar": "لوحان أو أكثر ملتحمان بطبقة PVB — يبقى في مكانه عند الكسر."
+      },
+      "description": {
+        "en": "Laminated glass bonds panes with a tough polyvinyl butyral interlayer. On impact, fragments adhere to the interlayer, keeping the opening closed and protecting people below. It also blocks 99% of UV radiation and improves acoustic performance.",
+        "tr": "Lamine cam, katmanları dayanıklı bir polivinil butiral ara katmanla birleştirir. Darbe anında parçalar ara katmana yapışır, açıklık kapalı kalır ve alttaki insanlar korunur. Ayrıca UV ışınlarının %99’unu engeller ve akustik performansı artırır.",
+        "ar": "يربط الزجاج المصفّح الألواح بطبقة وسيطة متينة من PVB. وعند الصدمة تلتصق الشظايا بالطبقة الوسيطة فتبقى الفتحة مغلقة ويُحمى من في الأسفل. كما يحجب 99% من الأشعة فوق البنفسجية ويحسّن العزل الصوتي."
+      },
+      "thicknesses": [
+        6,
+        8,
+        10,
+        12,
+        16,
+        20
+      ],
+      "colors": [
+        "clear",
+        "low-iron",
+        "bronze",
+        "grey",
+        "white"
+      ],
+      "finishes": [
+        "polished",
+        "acid-etched"
+      ],
+      "applications": [
+        "balustrades",
+        "skylights",
+        "facades",
+        "windows",
+        "storefronts"
+      ],
+      "customizations": [
+        "cut-to-size",
+        "holes",
+        "shapes",
+        "edge-work",
+        "ceramic-frit"
+      ],
+      "specs": [
+        {
+          "key": "standard",
+          "value": "EN 14449 / EN ISO 12543"
+        },
+        {
+          "key": "thickness",
+          "value": "33.1 – 1010.4 (6.4 – 21.5 mm)"
+        },
+        {
+          "key": "interlayer",
+          "value": "PVB 0.38 / 0.76 / 1.52 mm"
+        },
+        {
+          "key": "impactClass",
+          "value": "1(B)1 — EN 12600"
+        },
+        {
+          "key": "maxSize",
+          "value": "3210 × 6000 mm"
+        }
+      ]
+    },
+    {
+      "id": "prd-structural-sgp-laminated-glass",
+      "createdAt": "2026-07-15T07:12:00.000Z",
+      "updatedAt": "2026-08-04T07:12:00.000Z",
+      "kind": "product",
+      "status": "published",
+      "slug": "structural-sgp-laminated-glass",
+      "sku": "VT-LAM-260",
+      "category": "laminated",
+      "featured": false,
+      "images": [
+        "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6",
+        "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea"
+      ],
+      "name": {
+        "en": "Structural SGP Laminated Glass",
+        "tr": "Yapısal SGP Lamine Cam",
+        "ar": "زجاج مصفّح إنشائي SGP"
+      },
+      "summary": {
+        "en": "Ionoplast interlayer for frameless balustrades, floors and canopies.",
+        "tr": "Çerçevesiz korkuluk, zemin ve sundurmalar için iyonoplast ara katman.",
+        "ar": "طبقة أيونوبلاست للدرابزين بدون إطار والأرضيات والمظلات."
+      },
+      "description": {
+        "en": "Built with a stiff ionoplast interlayer, structural laminated glass carries five times the load of PVB laminates and retains post-breakage stiffness — essential for cantilevered balustrades, walk-on glass and overhead glazing.",
+        "tr": "Sert iyonoplast ara katmanla üretilen yapısal lamine cam, PVB lamineye göre beş kat yük taşır ve kırılma sonrasında rijitliğini korur — konsol korkuluklar, üzerinde yürünebilen cam ve tavan camları için vazgeçilmezdir.",
+        "ar": "يُصنع الزجاج المصفّح الإنشائي بطبقة أيونوبلاست صلبة، فيتحمّل خمسة أضعاف حمل الزجاج بطبقة PVB ويحافظ على صلابته بعد الكسر — وهو أساسي للدرابزين المعلّق والأرضيات الزجاجية والتزجيج العلوي."
+      },
+      "thicknesses": [
+        12,
+        16,
+        20,
+        25
+      ],
+      "colors": [
+        "clear",
+        "low-iron"
+      ],
+      "finishes": [
+        "polished"
+      ],
+      "applications": [
+        "balustrades",
+        "skylights",
+        "interiors"
+      ],
+      "customizations": [
+        "cut-to-size",
+        "holes",
+        "edge-work",
+        "heat-soak"
+      ],
+      "specs": [
+        {
+          "key": "standard",
+          "value": "EN 14449"
+        },
+        {
+          "key": "interlayer",
+          "value": "SGP 1.52 / 2.28 mm"
+        },
+        {
+          "key": "thickness",
+          "value": "12 – 25 mm"
+        },
+        {
+          "key": "maxSize",
+          "value": "2800 × 5000 mm"
+        }
+      ]
+    },
+    {
+      "id": "prd-acoustic-laminated-glass",
+      "createdAt": "2026-09-13T07:12:00.000Z",
+      "updatedAt": "2026-10-03T07:12:00.000Z",
+      "kind": "product",
+      "status": "published",
+      "slug": "acoustic-laminated-glass",
+      "sku": "VT-LAM-230",
+      "category": "laminated",
+      "featured": false,
+      "images": [
+        "https://images.unsplash.com/photo-1462826303086-329426d1aef5",
+        "https://images.unsplash.com/photo-1497215728101-856f4ea42174"
+      ],
+      "name": {
+        "en": "Acoustic Laminated Glass",
+        "tr": "Akustik Lamine Cam",
+        "ar": "زجاج مصفّح عازل للصوت"
+      },
+      "summary": {
+        "en": "Sound-damping interlayer for quiet offices, hotels and homes.",
+        "tr": "Sessiz ofisler, oteller ve konutlar için ses sönümleyici ara katman.",
+        "ar": "طبقة ماصّة للصوت لمكاتب وفنادق ومنازل هادئة."
+      },
+      "description": {
+        "en": "A special acoustic PVB interlayer dampens sound vibrations between the panes, reducing traffic and voice noise by up to 6 dB compared with standard laminates of the same thickness.",
+        "tr": "Özel akustik PVB ara katman, camlar arasındaki ses titreşimlerini sönümler; trafik ve konuşma gürültüsünü aynı kalınlıktaki standart laminelere göre 6 dB’e kadar azaltır.",
+        "ar": "تُخمِّد طبقة PVB الصوتية الخاصة اهتزازات الصوت بين الألواح، فتقلّل ضجيج المرور والأصوات بما يصل إلى 6 ديسيبل مقارنة بالزجاج المصفّح العادي بنفس السماكة."
+      },
+      "thicknesses": [
+        8,
+        10,
+        12,
+        16
+      ],
+      "colors": [
+        "clear",
+        "low-iron"
+      ],
+      "finishes": [
+        "polished",
+        "acid-etched"
+      ],
+      "applications": [
+        "partitions",
+        "windows",
+        "facades"
+      ],
+      "customizations": [
+        "cut-to-size",
+        "holes",
+        "edge-work"
+      ],
+      "specs": [
+        {
+          "key": "standard",
+          "value": "EN 14449"
+        },
+        {
+          "key": "acousticRating",
+          "value": "Rw 38 – 44 dB"
+        },
+        {
+          "key": "interlayer",
+          "value": "PVB-A 0.76 mm"
+        },
+        {
+          "key": "thickness",
+          "value": "8.8 – 16.8 mm"
+        }
+      ]
+    },
+    {
+      "id": "prd-double-glazed-low-e-unit",
+      "createdAt": "2026-03-27T07:12:00.000Z",
+      "updatedAt": "2026-04-16T07:12:00.000Z",
+      "kind": "product",
+      "status": "published",
+      "slug": "double-glazed-low-e-unit",
+      "sku": "VT-IGU-300",
+      "category": "insulated",
+      "featured": true,
+      "images": [
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
+        "https://images.unsplash.com/photo-1600585154526-990dced4db0d"
+      ],
+      "name": {
+        "en": "Double Glazed Low-E Unit",
+        "tr": "Low-E Çift Isıcam Ünitesi",
+        "ar": "وحدة زجاج مزدوج Low-E"
+      },
+      "summary": {
+        "en": "Thermal insulation with a soft-coat Low-E layer and argon fill.",
+        "tr": "Low-E kaplama ve argon dolgulu ısı yalıtımı.",
+        "ar": "عزل حراري بطبقة Low-E وتعبئة غاز الأرجون."
+      },
+      "description": {
+        "en": "Two panes separated by a warm-edge spacer and sealed with argon gas. A transparent Low-E coating reflects heat back into the room in winter and keeps solar heat out in summer — cutting heating and cooling costs significantly.",
+        "tr": "Sıcak kenar çıtasıyla ayrılmış ve argon gazıyla yalıtılmış iki cam. Şeffaf Low-E kaplama kışın ısıyı odaya geri yansıtır, yazın güneş ısısını dışarıda tutar — ısıtma ve soğutma maliyetlerini önemli ölçüde düşürür.",
+        "ar": "لوحان يفصلهما فاصل دافئ الحافة ومحكمان بغاز الأرجون. تعكس طبقة Low-E الشفافة الحرارة إلى داخل الغرفة شتاءً وتمنع حرارة الشمس صيفًا — مما يخفض تكاليف التدفئة والتبريد بشكل ملحوظ."
+      },
+      "thicknesses": [
+        24,
+        28,
+        32
+      ],
+      "colors": [
+        "clear",
+        "low-iron",
+        "grey",
+        "bronze"
+      ],
+      "finishes": [
+        "low-e",
+        "reflective"
+      ],
+      "applications": [
+        "windows",
+        "facades",
+        "skylights"
+      ],
+      "customizations": [
+        "cut-to-size",
+        "shapes",
+        "ceramic-frit"
+      ],
+      "specs": [
+        {
+          "key": "standard",
+          "value": "EN 1279"
+        },
+        {
+          "key": "thickness",
+          "value": "24 – 32 mm"
+        },
+        {
+          "key": "uValue",
+          "value": "1.0 – 1.1 W/m²K"
+        },
+        {
+          "key": "lightTransmission",
+          "value": "72 – 79%"
+        },
+        {
+          "key": "solarFactor",
+          "value": "0.38 – 0.62"
+        },
+        {
+          "key": "gasFill",
+          "value": "Ar 90%"
+        }
+      ]
+    },
+    {
+      "id": "prd-triple-glazed-unit",
+      "createdAt": "2026-08-14T07:12:00.000Z",
+      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "kind": "product",
+      "status": "published",
+      "slug": "triple-glazed-unit",
+      "sku": "VT-IGU-340",
+      "category": "insulated",
+      "featured": false,
+      "images": [
+        "https://images.unsplash.com/photo-1600607688969-a5bfcd646154",
+        "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3"
+      ],
+      "name": {
+        "en": "Triple Glazed Unit",
+        "tr": "Üçlü Isıcam Ünitesi",
+        "ar": "وحدة زجاج ثلاثي"
+      },
+      "summary": {
+        "en": "Passive-house performance for cold climates and quiet interiors.",
+        "tr": "Soğuk iklimler ve sessiz iç mekânlar için pasif ev performansı.",
+        "ar": "أداء البيوت السلبية للمناخات الباردة والمساحات الهادئة."
+      },
+      "description": {
+        "en": "Three panes, two Low-E coatings and two argon-filled cavities achieve U-values down to 0.5 W/m²K. The result: warmer glass surfaces, no condensation and excellent sound reduction.",
+        "tr": "Üç cam, iki Low-E kaplama ve argon dolgulu iki boşluk sayesinde 0,5 W/m²K’ye kadar U değerleri elde edilir. Sonuç: daha sıcak cam yüzeyleri, yoğuşma olmaması ve mükemmel ses yalıtımı.",
+        "ar": "ثلاثة ألواح وطبقتا Low-E وتجويفان مملوءان بالأرجون تحقق قيمة U تصل إلى 0.5 واط/م²كلفن. والنتيجة: أسطح زجاج أدفأ، وانعدام التكاثف، وعزل صوتي ممتاز."
+      },
+      "thicknesses": [
+        36,
+        44,
+        52
+      ],
+      "colors": [
+        "clear",
+        "low-iron"
+      ],
+      "finishes": [
+        "low-e"
+      ],
+      "applications": [
+        "windows",
+        "facades"
+      ],
+      "customizations": [
+        "cut-to-size",
+        "shapes"
+      ],
+      "specs": [
+        {
+          "key": "standard",
+          "value": "EN 1279"
+        },
+        {
+          "key": "thickness",
+          "value": "36 – 52 mm"
+        },
+        {
+          "key": "uValue",
+          "value": "0.5 – 0.7 W/m²K"
+        },
+        {
+          "key": "lightTransmission",
+          "value": "64 – 70%"
+        },
+        {
+          "key": "gasFill",
+          "value": "Ar / Kr"
+        }
+      ]
+    },
+    {
+      "id": "prd-solar-control-glazing",
+      "createdAt": "2026-10-13T07:12:00.000Z",
+      "updatedAt": "2026-11-02T07:12:00.000Z",
+      "kind": "product",
+      "status": "published",
+      "slug": "solar-control-glazing",
+      "sku": "VT-IGU-360",
+      "category": "insulated",
+      "featured": false,
+      "images": [
+        "https://images.unsplash.com/photo-1431576901776-e539bd916ba2",
+        "https://images.unsplash.com/photo-1511818966892-d7d671e672a2"
+      ],
+      "name": {
+        "en": "Solar Control Glazing",
+        "tr": "Güneş Kontrol Camı",
+        "ar": "زجاج التحكم الشمسي"
+      },
+      "summary": {
+        "en": "Reflective and selective coatings for high-performance facades.",
+        "tr": "Yüksek performanslı cepheler için reflektif ve seçici kaplamalar.",
+        "ar": "طلاءات عاكسة وانتقائية للواجهات عالية الأداء."
+      },
+      "description": {
+        "en": "Magnetron-coated solar control glass limits solar gain while keeping interiors bright. Available in neutral, silver, blue and bronze appearances for curtain walls and commercial facades.",
+        "tr": "Magnetron kaplamalı güneş kontrol camı, iç mekânları aydınlık tutarken güneş ısı kazancını sınırlar. Giydirme cepheler ve ticari yapılar için nötr, gümüş, mavi ve bronz görünümlerde sunulur.",
+        "ar": "يحدّ زجاج التحكم الشمسي المطلي بتقنية المغنطرون من الكسب الحراري مع الحفاظ على إضاءة الداخل. متوفر بمظهر محايد وفضي وأزرق وبرونزي للجدران الستائرية والواجهات التجارية."
+      },
+      "thicknesses": [
+        24,
+        28,
+        32
+      ],
+      "colors": [
+        "clear",
+        "silver",
+        "blue",
+        "bronze",
+        "grey"
+      ],
+      "finishes": [
+        "reflective",
+        "low-e"
+      ],
+      "applications": [
+        "facades",
+        "skylights",
+        "storefronts"
+      ],
+      "customizations": [
+        "cut-to-size",
+        "ceramic-frit",
+        "heat-soak"
+      ],
+      "specs": [
+        {
+          "key": "standard",
+          "value": "EN 1096 / EN 1279"
+        },
+        {
+          "key": "solarFactor",
+          "value": "0.22 – 0.40"
+        },
+        {
+          "key": "lightTransmission",
+          "value": "40 – 62%"
+        },
+        {
+          "key": "uValue",
+          "value": "1.0 W/m²K"
+        }
+      ]
+    },
+    {
+      "id": "prd-fluted-glass",
+      "createdAt": "2026-10-28T07:12:00.000Z",
+      "updatedAt": "2026-11-17T07:12:00.000Z",
+      "kind": "product",
+      "status": "published",
+      "slug": "fluted-glass",
+      "sku": "VT-DEC-410",
+      "category": "decorative",
+      "featured": true,
+      "images": [
+        "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6",
+        "https://images.unsplash.com/photo-1524758631624-e2822e304c36",
+        "https://images.unsplash.com/photo-1513694203232-719a280e022f"
+      ],
+      "name": {
+        "en": "Fluted Glass",
+        "tr": "Fluted (Oluklu) Cam",
+        "ar": "زجاج مضلّع"
+      },
+      "summary": {
+        "en": "Vertical reeded profile that diffuses light and softens views.",
+        "tr": "Işığı dağıtan ve görüşü yumuşatan dikey oluklu yüzey.",
+        "ar": "سطح مضلّع عمودي ينشر الضوء ويلطّف الرؤية."
+      },
+      "description": {
+        "en": "A rolled reeded surface creates privacy while preserving daylight. Available annealed, tempered or laminated, in clear and low-iron, for partitions, doors, cabinetry and shower screens.",
+        "tr": "Haddelenmiş oluklu yüzey, gün ışığını korurken mahremiyet sağlar. Bölmeler, kapılar, dolaplar ve duş panelleri için şeffaf ve ekstra şeffaf; normal, temperli veya lamine olarak sunulur.",
+        "ar": "يوفّر السطح المضلّع المدرفل الخصوصية مع الحفاظ على ضوء النهار. متوفر عاديًا أو مقسّى أو مصفّحًا، شفافًا أو منخفض الحديد، للفواصل والأبواب والخزائن وألواح الاستحمام."
+      },
+      "thicknesses": [
+        4,
+        6,
+        8,
+        10
+      ],
+      "colors": [
+        "clear",
+        "low-iron",
+        "bronze",
+        "grey"
+      ],
+      "finishes": [
+        "fluted",
+        "acid-etched"
+      ],
+      "applications": [
+        "partitions",
+        "showers",
+        "furniture",
+        "interiors"
+      ],
+      "customizations": [
+        "cut-to-size",
+        "holes",
+        "notches",
+        "edge-work"
+      ],
+      "specs": [
+        {
+          "key": "thickness",
+          "value": "4 – 10 mm"
+        },
+        {
+          "key": "maxSize",
+          "value": "2440 × 3300 mm"
+        },
+        {
+          "key": "lightTransmission",
+          "value": "82 – 88%"
+        }
+      ]
+    },
+    {
+      "id": "prd-acid-etched-satin-glass",
+      "createdAt": "2026-05-26T07:12:00.000Z",
+      "updatedAt": "2026-06-15T07:12:00.000Z",
+      "kind": "product",
+      "status": "published",
+      "slug": "acid-etched-satin-glass",
+      "sku": "VT-DEC-420",
+      "category": "decorative",
+      "featured": false,
+      "images": [
+        "https://images.unsplash.com/photo-1497366216548-37526070297c",
+        "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14"
+      ],
+      "name": {
+        "en": "Acid-Etched Satin Glass",
+        "tr": "Asitli Saten Cam",
+        "ar": "زجاج ساتان محفور بالحمض"
+      },
+      "summary": {
+        "en": "Smooth translucent finish that resists fingerprints.",
+        "tr": "Parmak izine dirençli, pürüzsüz yarı saydam yüzey.",
+        "ar": "سطح شبه شفاف ناعم يقاوم بصمات الأصابع."
+      },
+      "description": {
+        "en": "Etched uniformly on one or both faces, satin glass offers soft diffusion and privacy with a silky touch. Easy to clean and suitable for tempering and lamination.",
+        "tr": "Bir veya iki yüzü homojen olarak asitlenen saten cam, ipeksi dokusuyla yumuşak ışık dağılımı ve mahremiyet sunar. Kolay temizlenir; temperleme ve laminasyona uygundur.",
+        "ar": "يُحفر زجاج الساتان بشكل متجانس على وجه أو وجهين، فيمنح انتشارًا ناعمًا للضوء وخصوصية بملمس حريري. سهل التنظيف ومناسب للتقسية والتصفيح."
+      },
+      "thicknesses": [
+        4,
+        5,
+        6,
+        8,
+        10,
+        12
+      ],
+      "colors": [
+        "clear",
+        "low-iron",
+        "bronze",
+        "grey"
+      ],
+      "finishes": [
+        "acid-etched"
+      ],
+      "applications": [
+        "partitions",
+        "showers",
+        "furniture",
+        "interiors"
+      ],
+      "customizations": [
+        "cut-to-size",
+        "holes",
+        "notches",
+        "shapes",
+        "edge-work"
+      ],
+      "specs": [
+        {
+          "key": "thickness",
+          "value": "4 – 12 mm"
+        },
+        {
+          "key": "maxSize",
+          "value": "3210 × 2550 mm"
+        },
+        {
+          "key": "lightTransmission",
+          "value": "80 – 86%"
+        }
+      ]
+    },
+    {
+      "id": "prd-back-painted-glass",
+      "createdAt": "2026-06-25T07:12:00.000Z",
+      "updatedAt": "2026-07-15T07:12:00.000Z",
+      "kind": "product",
+      "status": "published",
+      "slug": "back-painted-glass",
+      "sku": "VT-DEC-440",
+      "category": "decorative",
+      "featured": false,
+      "images": [
+        "https://images.unsplash.com/photo-1600585152220-90363fe7e115",
+        "https://images.unsplash.com/photo-1507089947368-19c1da9775ae"
+      ],
+      "name": {
+        "en": "Back-Painted Glass",
+        "tr": "Arkası Boyalı Cam",
+        "ar": "زجاج مطلي من الخلف"
+      },
+      "summary": {
+        "en": "Opaque colour glass for splashbacks, wall cladding and furniture.",
+        "tr": "Tezgah arası, duvar kaplama ve mobilya için opak renkli cam.",
+        "ar": "زجاج ملوّن معتم لخلفيات المطابخ وتكسية الجدران والأثاث."
+      },
+      "description": {
+        "en": "High-adhesion paint is applied to the reverse face and cured for a deep, uniform colour with a hygienic, wipe-clean surface. Any RAL or NCS colour on request.",
+        "tr": "Arka yüze yüksek yapışmalı boya uygulanıp kürlenerek derin, homojen bir renk ve hijyenik, kolay silinen bir yüzey elde edilir. İstek üzerine tüm RAL ve NCS renkleri.",
+        "ar": "يُطبَّق طلاء عالي الالتصاق على الوجه الخلفي ويُعالج ليمنح لونًا عميقًا ومتجانسًا وسطحًا صحيًا سهل التنظيف. أي لون RAL أو NCS حسب الطلب."
+      },
+      "thicknesses": [
+        4,
+        6,
+        8
+      ],
+      "colors": [
+        "white",
+        "black",
+        "grey",
+        "bronze"
+      ],
+      "finishes": [
+        "back-painted"
+      ],
+      "applications": [
+        "splashbacks",
+        "interiors",
+        "furniture"
+      ],
+      "customizations": [
+        "cut-to-size",
+        "holes",
+        "notches",
+        "edge-work"
+      ],
+      "specs": [
+        {
+          "key": "thickness",
+          "value": "4 – 8 mm"
+        },
+        {
+          "key": "finish",
+          "value": "RAL / NCS"
+        },
+        {
+          "key": "maxSize",
+          "value": "3210 × 2250 mm"
+        }
+      ]
+    },
+    {
+      "id": "prd-digital-printed-glass",
+      "createdAt": "2026-11-12T07:12:00.000Z",
+      "updatedAt": "2026-12-02T07:12:00.000Z",
+      "kind": "product",
+      "status": "published",
+      "slug": "digital-printed-glass",
+      "sku": "VT-DEC-460",
+      "category": "decorative",
+      "featured": false,
+      "images": [
+        "https://images.unsplash.com/photo-1524758631624-e2822e304c36",
+        "https://images.unsplash.com/photo-1479839672679-a46483c0e7c8"
+      ],
+      "name": {
+        "en": "Digital Printed Glass",
+        "tr": "Dijital Baskılı Cam",
+        "ar": "زجاج مطبوع رقميًا"
+      },
+      "summary": {
+        "en": "Ceramic inks fused into the glass — graphics that never fade.",
+        "tr": "Cama kaynaşmış seramik mürekkepler — solmayan grafikler.",
+        "ar": "أحبار خزفية مدمجة في الزجاج — رسومات لا تبهت."
+      },
+      "description": {
+        "en": "Ceramic inks are digitally printed and fired into the surface during tempering, creating durable, scratch-resistant graphics, gradients and manifestation patterns for facades and interiors.",
+        "tr": "Seramik mürekkepler dijital olarak basılır ve temperleme sırasında yüzeye pişirilir; cephe ve iç mekânlar için dayanıklı, çizilmeye dirençli grafikler, geçişler ve işaretleme desenleri oluşturur.",
+        "ar": "تُطبع الأحبار الخزفية رقميًا وتُحرق داخل السطح أثناء التقسية، لتمنح رسومات وتدرجات وأنماط تحذيرية متينة ومقاومة للخدش للواجهات والمساحات الداخلية."
+      },
+      "thicknesses": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "colors": [
+        "clear",
+        "low-iron"
+      ],
+      "finishes": [
+        "digital-print"
+      ],
+      "applications": [
+        "facades",
+        "partitions",
+        "interiors",
+        "storefronts"
+      ],
+      "customizations": [
+        "cut-to-size",
+        "digital-print",
+        "ceramic-frit",
+        "holes"
+      ],
+      "specs": [
+        {
+          "key": "thickness",
+          "value": "6 – 12 mm"
+        },
+        {
+          "key": "maxSize",
+          "value": "2800 × 5000 mm"
+        },
+        {
+          "key": "finish",
+          "value": "1440 dpi"
+        }
+      ]
+    },
+    {
+      "id": "prd-frameless-shower-screen",
+      "createdAt": "2026-04-16T07:12:00.000Z",
+      "updatedAt": "2026-05-06T07:12:00.000Z",
+      "kind": "product",
+      "status": "published",
+      "slug": "frameless-shower-screen",
+      "sku": "VT-SHW-500",
+      "category": "shower",
+      "featured": true,
+      "images": [
+        "https://images.unsplash.com/photo-1584622650111-993a426fbf0a",
+        "https://images.unsplash.com/photo-1600566752355-35792bedcfea",
+        "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14"
+      ],
+      "name": {
+        "en": "Frameless Shower Screen",
+        "tr": "Çerçevesiz Duş Paneli",
+        "ar": "لوح استحمام بدون إطار"
+      },
+      "summary": {
+        "en": "Tempered glass enclosures, measured and installed by our team.",
+        "tr": "Ekibimizce ölçülüp monte edilen temperli cam kabinler.",
+        "ar": "كبائن زجاج مقسّى يقيسها ويركّبها فريقنا."
+      },
+      "description": {
+        "en": "Fixed panels, hinged doors and corner enclosures in 8 or 10 mm tempered glass. An optional easy-clean coating repels water and limescale. Supplied with matching hinges, clamps and seals in four finishes.",
+        "tr": "8 veya 10 mm temperli camdan sabit paneller, menteşeli kapılar ve köşe kabinler. İsteğe bağlı kolay temizlenen kaplama suyu ve kireci iter. Dört farklı yüzeyde uyumlu menteşe, kıskaç ve fitillerle birlikte sunulur.",
+        "ar": "ألواح ثابتة وأبواب مفصلية وكبائن زاوية من زجاج مقسّى بسماكة 8 أو 10 مم. طلاء اختياري سهل التنظيف يطرد الماء والكلس. يُورَّد مع مفصلات ومشابك وموانع تسرّب متناسقة بأربعة تشطيبات."
+      },
+      "thicknesses": [
+        8,
+        10
+      ],
+      "colors": [
+        "clear",
+        "low-iron",
+        "grey",
+        "bronze"
+      ],
+      "finishes": [
+        "polished",
+        "acid-etched",
+        "fluted"
+      ],
+      "applications": [
+        "showers"
+      ],
+      "customizations": [
+        "cut-to-size",
+        "holes",
+        "notches",
+        "edge-work"
+      ],
+      "specs": [
+        {
+          "key": "standard",
+          "value": "EN 12150-1 / EN 14428"
+        },
+        {
+          "key": "thickness",
+          "value": "8 / 10 mm"
+        },
+        {
+          "key": "maxSize",
+          "value": "1400 × 2400 mm"
+        }
+      ]
+    },
+    {
+      "id": "prd-walk-in-shower-panel",
+      "createdAt": "2026-09-03T07:12:00.000Z",
+      "updatedAt": "2026-09-23T07:12:00.000Z",
+      "kind": "product",
+      "status": "published",
+      "slug": "walk-in-shower-panel",
+      "sku": "VT-SHW-520",
+      "category": "shower",
+      "featured": false,
+      "images": [
+        "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14",
+        "https://images.unsplash.com/photo-1620626011761-996317b8d101"
+      ],
+      "name": {
+        "en": "Walk-In Shower Panel",
+        "tr": "Walk-In Duş Paneli",
+        "ar": "لوح استحمام مفتوح"
+      },
+      "summary": {
+        "en": "A single fixed panel with wall profile and stabiliser bar.",
+        "tr": "Duvar profili ve destek barlı tek sabit panel.",
+        "ar": "لوح ثابت واحد مع بروفايل جداري وقضيب تثبيت."
+      },
+      "description": {
+        "en": "Minimal walk-in screens for open, level-access bathrooms. Supplied with a slim wall channel and a stabiliser bar cut to length, in 8 or 10 mm tempered glass.",
+        "tr": "Açık ve eşiksiz banyolar için minimal walk-in paneller. İnce duvar profili ve ölçüye kesilmiş destek barı ile 8 veya 10 mm temperli cam olarak sunulur.",
+        "ar": "ألواح استحمام مفتوحة بسيطة للحمامات المفتوحة بدون عتبة. تُورَّد مع قناة جدارية رفيعة وقضيب تثبيت مقصوص حسب الطول، بزجاج مقسّى 8 أو 10 مم."
+      },
+      "thicknesses": [
+        8,
+        10
+      ],
+      "colors": [
+        "clear",
+        "low-iron",
+        "grey"
+      ],
+      "finishes": [
+        "polished",
+        "acid-etched",
+        "fluted"
+      ],
+      "applications": [
+        "showers"
+      ],
+      "customizations": [
+        "cut-to-size",
+        "edge-work"
+      ],
+      "specs": [
+        {
+          "key": "standard",
+          "value": "EN 14428"
+        },
+        {
+          "key": "thickness",
+          "value": "8 / 10 mm"
+        },
+        {
+          "key": "maxSize",
+          "value": "1600 × 2200 mm"
+        }
+      ]
+    },
+    {
+      "id": "prd-silver-mirror",
+      "createdAt": "2026-05-06T07:12:00.000Z",
+      "updatedAt": "2026-05-26T07:12:00.000Z",
+      "kind": "product",
+      "status": "published",
+      "slug": "silver-mirror",
+      "sku": "VT-MIR-600",
+      "category": "mirrors",
+      "featured": true,
+      "images": [
+        "https://images.unsplash.com/photo-1564540583246-934409427776",
+        "https://images.unsplash.com/photo-1618220179428-22790b461013"
+      ],
+      "name": {
+        "en": "Copper-Free Silver Mirror",
+        "tr": "Bakırsız Gümüş Ayna",
+        "ar": "مرآة فضية خالية من النحاس"
+      },
+      "summary": {
+        "en": "High-reflection mirror with lead-free protective paint.",
+        "tr": "Kurşunsuz koruyucu boyalı yüksek yansıtmalı ayna.",
+        "ar": "مرآة عالية الانعكاس بطلاء واقٍ خالٍ من الرصاص."
+      },
+      "description": {
+        "en": "Environmentally friendly silver mirror with excellent corrosion resistance — suitable for bathrooms. Cut to any shape with polished or bevelled edges, optionally with safety backing film.",
+        "tr": "Korozyona karşı mükemmel dirençli, çevre dostu gümüş ayna — banyolar için uygundur. Parlak veya bizote kenarlarla her şekilde kesilir; isteğe bağlı emniyet filmi uygulanır.",
+        "ar": "مرآة فضية صديقة للبيئة بمقاومة ممتازة للتآكل — مناسبة للحمامات. تُقص بأي شكل بحواف مصقولة أو مشطوفة، مع غشاء أمان خلفي اختياري."
+      },
+      "thicknesses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "colors": [
+        "silver",
+        "bronze",
+        "grey"
+      ],
+      "finishes": [
+        "polished",
+        "antique"
+      ],
+      "applications": [
+        "interiors",
+        "furniture",
+        "showers"
+      ],
+      "customizations": [
+        "cut-to-size",
+        "shapes",
+        "holes",
+        "edge-work"
+      ],
+      "specs": [
+        {
+          "key": "standard",
+          "value": "EN 1036"
+        },
+        {
+          "key": "thickness",
+          "value": "3 – 6 mm"
+        },
+        {
+          "key": "maxSize",
+          "value": "3210 × 2250 mm"
+        }
+      ]
+    },
+    {
+      "id": "prd-antique-mirror",
+      "createdAt": "2026-09-28T07:12:00.000Z",
+      "updatedAt": "2026-10-18T07:12:00.000Z",
+      "kind": "product",
+      "status": "published",
+      "slug": "antique-mirror",
+      "sku": "VT-MIR-640",
+      "category": "mirrors",
+      "featured": false,
+      "images": [
+        "https://images.unsplash.com/photo-1618220179428-22790b461013",
+        "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea"
+      ],
+      "name": {
+        "en": "Antique Mirror",
+        "tr": "Antik Ayna",
+        "ar": "مرآة عتيقة"
+      },
+      "summary": {
+        "en": "Aged, veined reflection for hospitality and residential interiors.",
+        "tr": "Otel ve konut iç mekânları için eskitilmiş, damarlı yansıma.",
+        "ar": "انعكاس معتّق مُعرّق للفنادق والمساحات السكنية."
+      },
+      "description": {
+        "en": "Hand-finished antique mirror with soft patina and veining. Ideal for feature walls, bars and joinery where character matters more than perfect reflection.",
+        "tr": "Yumuşak patina ve damarlara sahip, elde bitirilmiş antik ayna. Kusursuz yansımadan çok karakterin önemli olduğu duvarlar, barlar ve mobilyalar için idealdir.",
+        "ar": "مرآة عتيقة مشطّبة يدويًا بزنجار وعروق ناعمة. مثالية للجدران المميزة والبارات والنجارة حيث تهم الشخصية أكثر من الانعكاس المثالي."
+      },
+      "thicknesses": [
+        4,
+        6
+      ],
+      "colors": [
+        "silver",
+        "bronze",
+        "grey"
+      ],
+      "finishes": [
+        "antique"
+      ],
+      "applications": [
+        "interiors",
+        "furniture"
+      ],
+      "customizations": [
+        "cut-to-size",
+        "shapes",
+        "edge-work"
+      ],
+      "specs": [
+        {
+          "key": "thickness",
+          "value": "4 / 6 mm"
+        },
+        {
+          "key": "maxSize",
+          "value": "2550 × 1605 mm"
+        }
+      ]
+    },
+    {
+      "id": "prd-bent-curved-glass",
+      "createdAt": "2026-07-25T07:12:00.000Z",
+      "updatedAt": "2026-08-14T07:12:00.000Z",
+      "kind": "product",
+      "status": "published",
+      "slug": "bent-curved-glass",
+      "sku": "VT-CST-700",
+      "category": "custom",
+      "featured": false,
+      "images": [
+        "https://images.unsplash.com/photo-1487958449943-2429e8be8625",
+        "https://images.unsplash.com/photo-1460574283810-2aab119d8511"
+      ],
+      "name": {
+        "en": "Bent & Curved Glass",
+        "tr": "Bükme ve Kavisli Cam",
+        "ar": "زجاج منحنٍ ومقوّس"
+      },
+      "summary": {
+        "en": "Heat-bent tempered and laminated glass for curved architecture.",
+        "tr": "Kavisli mimari için ısıyla bükülmüş temperli ve lamine cam.",
+        "ar": "زجاج مقسّى ومصفّح مثني حراريًا للعمارة المنحنية."
+      },
+      "description": {
+        "en": "Cylindrical and conical bends for facades, balustrades, revolving doors and display cases. Every radius is produced from your drawings and checked on a full-size template.",
+        "tr": "Cepheler, korkuluklar, döner kapılar ve vitrinler için silindirik ve konik bükümler. Her yarıçap çizimlerinize göre üretilir ve tam ölçekli şablonda kontrol edilir.",
+        "ar": "انحناءات أسطوانية ومخروطية للواجهات والدرابزين والأبواب الدوّارة وخزائن العرض. يُنتج كل نصف قطر وفق مخططاتك ويُفحص على قالب بالحجم الكامل."
+      },
+      "thicknesses": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "colors": [
+        "clear",
+        "low-iron",
+        "grey"
+      ],
+      "finishes": [
+        "polished"
+      ],
+      "applications": [
+        "facades",
+        "balustrades",
+        "storefronts",
+        "interiors"
+      ],
+      "customizations": [
+        "bending",
+        "cut-to-size",
+        "edge-work",
+        "heat-soak"
+      ],
+      "specs": [
+        {
+          "key": "thickness",
+          "value": "6 – 25 mm"
+        },
+        {
+          "key": "minSize",
+          "value": "R ≥ 300 mm"
+        },
+        {
+          "key": "maxSize",
+          "value": "2400 × 4000 mm"
+        }
+      ]
+    },
+    {
+      "id": "prd-custom-processed-glass",
+      "createdAt": "2026-11-22T07:12:00.000Z",
+      "updatedAt": "2026-12-12T07:12:00.000Z",
+      "kind": "product",
+      "status": "published",
+      "slug": "custom-processed-glass",
+      "sku": "VT-CST-720",
+      "category": "custom",
+      "featured": false,
+      "images": [
+        "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158",
+        "https://images.unsplash.com/photo-1558618666-fcd25c85cd64"
+      ],
+      "name": {
+        "en": "Custom Processed Glass",
+        "tr": "Özel İşlenmiş Cam",
+        "ar": "زجاج معالج حسب الطلب"
+      },
+      "summary": {
+        "en": "Any shape, holes, cut-outs and finishes — produced from your drawing.",
+        "tr": "Her şekil, delik, oyuk ve yüzey — çiziminize göre üretilir.",
+        "ar": "أي شكل وثقوب وفتحات وتشطيبات — يُنتج وفق مخططك."
+      },
+      "description": {
+        "en": "Send us a DWG, DXF or PDF and our CNC lines will cut, drill, notch and polish the glass exactly to it. Ideal for furniture, signage, machine guards and one-off architectural pieces.",
+        "tr": "Bize DWG, DXF veya PDF gönderin; CNC hatlarımız camı tam olarak buna göre keser, deler, kertik açar ve parlatır. Mobilya, tabela, makine korumaları ve tekil mimari parçalar için idealdir.",
+        "ar": "أرسل لنا ملف DWG أو DXF أو PDF وستقوم خطوط CNC لدينا بقص الزجاج وثقبه وتجويفه وصقله وفقه تمامًا. مثالي للأثاث واللافتات وواقيات الآلات والقطع المعمارية الفريدة."
+      },
+      "thicknesses": [
+        4,
+        5,
+        6,
+        8,
+        10,
+        12,
+        15,
+        19
+      ],
+      "colors": [
+        "clear",
+        "low-iron",
+        "bronze",
+        "grey",
+        "white",
+        "black"
+      ],
+      "finishes": [
+        "polished",
+        "acid-etched",
+        "sandblasted",
+        "back-painted"
+      ],
+      "applications": [
+        "furniture",
+        "interiors",
+        "storefronts",
+        "partitions"
+      ],
+      "customizations": [
+        "cut-to-size",
+        "holes",
+        "notches",
+        "shapes",
+        "edge-work",
+        "digital-print"
+      ],
+      "specs": [
+        {
+          "key": "thickness",
+          "value": "4 – 19 mm"
+        },
+        {
+          "key": "edgeWork",
+          "value": "± 0.5 mm"
+        },
+        {
+          "key": "maxSize",
+          "value": "3210 × 6000 mm"
+        }
+      ]
+    }
+  ],
+  "accessories": [
+    {
+      "id": "acc-wall-to-glass-shower-hinge",
+      "createdAt": "2026-03-27T07:12:00.000Z",
+      "updatedAt": "2026-04-16T07:12:00.000Z",
+      "kind": "accessory",
+      "status": "published",
+      "slug": "wall-to-glass-shower-hinge",
+      "sku": "VA-HNG-110",
+      "category": "hinges",
+      "featured": true,
+      "images": [
+        "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgODAwJyBmaWxsPSdub25lJyBzdHJva2U9JyMxODE4MTgnIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz4KPHJlY3Qgd2lkdGg9JzgwMCcgaGVpZ2h0PSc4MDAnIGZpbGw9JyNFRUVFRUInIHN0cm9rZT0nbm9uZScvPgo8ZyBzdHJva2U9JyNENkQ4RDknIHN0cm9rZS13aWR0aD0nMSc+PGxpbmUgeDE9JzUwJyB5MT0nMCcgeDI9JzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzEwMCcgeTE9JzAnIHgyPScxMDAnIHkyPSc4MDAnLz48bGluZSB4MT0nMTUwJyB5MT0nMCcgeDI9JzE1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScyMDAnIHkxPScwJyB4Mj0nMjAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzI1MCcgeTE9JzAnIHgyPScyNTAnIHkyPSc4MDAnLz48bGluZSB4MT0nMzAwJyB5MT0nMCcgeDI9JzMwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSczNTAnIHkxPScwJyB4Mj0nMzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzQwMCcgeTE9JzAnIHgyPSc0MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNDUwJyB5MT0nMCcgeDI9JzQ1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc1MDAnIHkxPScwJyB4Mj0nNTAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzU1MCcgeTE9JzAnIHgyPSc1NTAnIHkyPSc4MDAnLz48bGluZSB4MT0nNjAwJyB5MT0nMCcgeDI9JzYwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc2NTAnIHkxPScwJyB4Mj0nNjUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzcwMCcgeTE9JzAnIHgyPSc3MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNzUwJyB5MT0nMCcgeDI9Jzc1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTAnIHgyPSc4MDAnIHkyPSc1MCcvPjxsaW5lIHgxPScwJyB5MT0nMTAwJyB4Mj0nODAwJyB5Mj0nMTAwJy8+PGxpbmUgeDE9JzAnIHkxPScxNTAnIHgyPSc4MDAnIHkyPScxNTAnLz48bGluZSB4MT0nMCcgeTE9JzIwMCcgeDI9JzgwMCcgeTI9JzIwMCcvPjxsaW5lIHgxPScwJyB5MT0nMjUwJyB4Mj0nODAwJyB5Mj0nMjUwJy8+PGxpbmUgeDE9JzAnIHkxPSczMDAnIHgyPSc4MDAnIHkyPSczMDAnLz48bGluZSB4MT0nMCcgeTE9JzM1MCcgeDI9JzgwMCcgeTI9JzM1MCcvPjxsaW5lIHgxPScwJyB5MT0nNDAwJyB4Mj0nODAwJyB5Mj0nNDAwJy8+PGxpbmUgeDE9JzAnIHkxPSc0NTAnIHgyPSc4MDAnIHkyPSc0NTAnLz48bGluZSB4MT0nMCcgeTE9JzUwMCcgeDI9JzgwMCcgeTI9JzUwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTUwJyB4Mj0nODAwJyB5Mj0nNTUwJy8+PGxpbmUgeDE9JzAnIHkxPSc2MDAnIHgyPSc4MDAnIHkyPSc2MDAnLz48bGluZSB4MT0nMCcgeTE9JzY1MCcgeDI9JzgwMCcgeTI9JzY1MCcvPjxsaW5lIHgxPScwJyB5MT0nNzAwJyB4Mj0nODAwJyB5Mj0nNzAwJy8+PGxpbmUgeDE9JzAnIHkxPSc3NTAnIHgyPSc4MDAnIHkyPSc3NTAnLz48L2c+CjxyZWN0IHg9JzQzMCcgeT0nMTQwJyB3aWR0aD0nMTUwJyBoZWlnaHQ9JzUyMCcgZmlsbD0nI0NGRENFMycgZmlsbC1vcGFjaXR5PScuNicgc3Ryb2tlPScjNzQ3QzgzJyBzdHJva2Utd2lkdGg9JzEuNScvPgo8cmVjdCB4PScyNTAnIHk9JzMwMCcgd2lkdGg9JzE5MCcgaGVpZ2h0PScyMDAnIHJ4PSc2JyBmaWxsPScjRjdGN0Y1Jy8+CjxyZWN0IHg9JzQyMCcgeT0nMzAwJyB3aWR0aD0nMTkwJyBoZWlnaHQ9JzIwMCcgcng9JzYnIGZpbGw9JyNGN0Y3RjUnLz4KPHJlY3QgeD0nNDE4JyB5PScyOTAnIHdpZHRoPScyNCcgaGVpZ2h0PScyMjAnIHJ4PScxMicgZmlsbD0nI0Y3RjdGNScvPgo8Y2lyY2xlIGN4PSczMDAnIGN5PSczNTAnIHI9JzEyJy8+PGNpcmNsZSBjeD0nMzAwJyBjeT0nNDUwJyByPScxMicvPgo8Y2lyY2xlIGN4PSc1MjAnIGN5PSc0MDAnIHI9JzIyJy8+PGNpcmNsZSBjeD0nNTIwJyBjeT0nNDAwJyByPSc5Jy8+CjxsaW5lIHgxPScyNTAnIHkxPSczMDAnIHgyPScyNTAnIHkyPSc1MDAnIHN0cm9rZS13aWR0aD0nMycvPgo8ZyBzdHJva2U9JyMzMTU2NkInIHN0cm9rZS13aWR0aD0nMS4yNSc+PGxpbmUgeDE9JzI1MCcgeTE9JzU3MCcgeDI9JzYxMCcgeTI9JzU3MCcvPjxsaW5lIHgxPScyNTAnIHkxPSc1NjInIHgyPScyNTAnIHkyPSc1NzgnLz48bGluZSB4MT0nNjEwJyB5MT0nNTYyJyB4Mj0nNjEwJyB5Mj0nNTc4Jy8+PC9nPjx0ZXh0IHg9JzM5NScgeT0nNjA1JyBmaWxsPScjMzE1NjZCJyBzdHJva2U9J25vbmUnIGZvbnQtZmFtaWx5PSdIZWx2ZXRpY2EsIEFyaWFsLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzE4JyBsZXR0ZXItc3BhY2luZz0nMic+OTAgTU08L3RleHQ+CjxnIHN0cm9rZT0nIzMxNTY2Qicgc3Ryb2tlLXdpZHRoPScxLjI1Jz48bGluZSB4MT0nNjcwJyB5MT0nMzAwJyB4Mj0nNjcwJyB5Mj0nNTAwJy8+PGxpbmUgeDE9JzY2MicgeTE9JzMwMCcgeDI9JzY3OCcgeTI9JzMwMCcvPjxsaW5lIHgxPSc2NjInIHkxPSc1MDAnIHgyPSc2NzgnIHkyPSc1MDAnLz48L2c+PHRleHQgeD0nNjg0JyB5PSc0MDYnIGZpbGw9JyMzMTU2NkInIHN0cm9rZT0nbm9uZScgZm9udC1mYW1pbHk9J0hlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTgnIGxldHRlci1zcGFjaW5nPScyJz41NTwvdGV4dD4KPC9zdmc+Cg==",
+        "https://images.unsplash.com/photo-1600566752355-35792bedcfea"
+      ],
+      "name": {
+        "en": "Wall-to-Glass Shower Hinge 90°",
+        "tr": "Duvar-Cam Duş Menteşesi 90°",
+        "ar": "مفصلة استحمام جدار-زجاج 90°"
+      },
+      "summary": {
+        "en": "Self-centring hinge for frameless shower doors up to 45 kg.",
+        "tr": "45 kg’a kadar çerçevesiz duş kapıları için kendinden merkezlemeli menteşe.",
+        "ar": "مفصلة ذاتية التمركز لأبواب الاستحمام بدون إطار حتى 45 كغ."
+      },
+      "description": {
+        "en": "Solid marine-grade stainless steel body with a cam-action return to 0° and adjustable ±5° alignment. Supplied with clear gaskets and concealed fixings.",
+        "tr": "Deniz sınıfı masif paslanmaz çelik gövde; 0°’ye geri dönüş mekanizması ve ±5° ayar imkânı. Şeffaf contalar ve gizli bağlantılarla sunulur.",
+        "ar": "جسم من الستانلس ستيل البحري الصلب مع آلية عودة إلى 0° وضبط ±5°. يُورَّد مع حشوات شفافة ومثبتات مخفية."
+      },
+      "materials": [
+        "stainless-316",
+        "brass"
+      ],
+      "finishes": [
+        "satin-stainless",
+        "polished-chrome",
+        "matte-black",
+        "brushed-brass"
+      ],
+      "glassThicknesses": [
+        8,
+        10,
+        12
+      ],
+      "specs": [
+        {
+          "key": "material",
+          "value": "AISI 316"
+        },
+        {
+          "key": "loadCapacity",
+          "value": "45 kg"
+        },
+        {
+          "key": "glassThickness",
+          "value": "8 – 12 mm"
+        },
+        {
+          "key": "openingAngle",
+          "value": "±90°"
+        },
+        {
+          "key": "testedCycles",
+          "value": "100,000"
+        }
+      ]
+    },
+    {
+      "id": "acc-glass-to-glass-hinge-180",
+      "createdAt": "2026-06-15T07:12:00.000Z",
+      "updatedAt": "2026-07-05T07:12:00.000Z",
+      "kind": "accessory",
+      "status": "published",
+      "slug": "glass-to-glass-hinge-180",
+      "sku": "VA-HNG-130",
+      "category": "hinges",
+      "featured": false,
+      "images": [
+        "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgODAwJyBmaWxsPSdub25lJyBzdHJva2U9JyMxODE4MTgnIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz4KPHJlY3Qgd2lkdGg9JzgwMCcgaGVpZ2h0PSc4MDAnIGZpbGw9JyNFRUVFRUInIHN0cm9rZT0nbm9uZScvPgo8ZyBzdHJva2U9JyNENkQ4RDknIHN0cm9rZS13aWR0aD0nMSc+PGxpbmUgeDE9JzUwJyB5MT0nMCcgeDI9JzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzEwMCcgeTE9JzAnIHgyPScxMDAnIHkyPSc4MDAnLz48bGluZSB4MT0nMTUwJyB5MT0nMCcgeDI9JzE1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScyMDAnIHkxPScwJyB4Mj0nMjAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzI1MCcgeTE9JzAnIHgyPScyNTAnIHkyPSc4MDAnLz48bGluZSB4MT0nMzAwJyB5MT0nMCcgeDI9JzMwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSczNTAnIHkxPScwJyB4Mj0nMzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzQwMCcgeTE9JzAnIHgyPSc0MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNDUwJyB5MT0nMCcgeDI9JzQ1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc1MDAnIHkxPScwJyB4Mj0nNTAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzU1MCcgeTE9JzAnIHgyPSc1NTAnIHkyPSc4MDAnLz48bGluZSB4MT0nNjAwJyB5MT0nMCcgeDI9JzYwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc2NTAnIHkxPScwJyB4Mj0nNjUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzcwMCcgeTE9JzAnIHgyPSc3MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNzUwJyB5MT0nMCcgeDI9Jzc1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTAnIHgyPSc4MDAnIHkyPSc1MCcvPjxsaW5lIHgxPScwJyB5MT0nMTAwJyB4Mj0nODAwJyB5Mj0nMTAwJy8+PGxpbmUgeDE9JzAnIHkxPScxNTAnIHgyPSc4MDAnIHkyPScxNTAnLz48bGluZSB4MT0nMCcgeTE9JzIwMCcgeDI9JzgwMCcgeTI9JzIwMCcvPjxsaW5lIHgxPScwJyB5MT0nMjUwJyB4Mj0nODAwJyB5Mj0nMjUwJy8+PGxpbmUgeDE9JzAnIHkxPSczMDAnIHgyPSc4MDAnIHkyPSczMDAnLz48bGluZSB4MT0nMCcgeTE9JzM1MCcgeDI9JzgwMCcgeTI9JzM1MCcvPjxsaW5lIHgxPScwJyB5MT0nNDAwJyB4Mj0nODAwJyB5Mj0nNDAwJy8+PGxpbmUgeDE9JzAnIHkxPSc0NTAnIHgyPSc4MDAnIHkyPSc0NTAnLz48bGluZSB4MT0nMCcgeTE9JzUwMCcgeDI9JzgwMCcgeTI9JzUwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTUwJyB4Mj0nODAwJyB5Mj0nNTUwJy8+PGxpbmUgeDE9JzAnIHkxPSc2MDAnIHgyPSc4MDAnIHkyPSc2MDAnLz48bGluZSB4MT0nMCcgeTE9JzY1MCcgeDI9JzgwMCcgeTI9JzY1MCcvPjxsaW5lIHgxPScwJyB5MT0nNzAwJyB4Mj0nODAwJyB5Mj0nNzAwJy8+PGxpbmUgeDE9JzAnIHkxPSc3NTAnIHgyPSc4MDAnIHkyPSc3NTAnLz48L2c+CjxyZWN0IHg9JzQzMCcgeT0nMTQwJyB3aWR0aD0nMTUwJyBoZWlnaHQ9JzUyMCcgZmlsbD0nI0NGRENFMycgZmlsbC1vcGFjaXR5PScuNicgc3Ryb2tlPScjNzQ3QzgzJyBzdHJva2Utd2lkdGg9JzEuNScvPgo8cmVjdCB4PScyNTAnIHk9JzMwMCcgd2lkdGg9JzE5MCcgaGVpZ2h0PScyMDAnIHJ4PSc2JyBmaWxsPScjRjdGN0Y1Jy8+CjxyZWN0IHg9JzQyMCcgeT0nMzAwJyB3aWR0aD0nMTkwJyBoZWlnaHQ9JzIwMCcgcng9JzYnIGZpbGw9JyNGN0Y3RjUnLz4KPHJlY3QgeD0nNDE4JyB5PScyOTAnIHdpZHRoPScyNCcgaGVpZ2h0PScyMjAnIHJ4PScxMicgZmlsbD0nI0Y3RjdGNScvPgo8Y2lyY2xlIGN4PSczMDAnIGN5PSczNTAnIHI9JzEyJy8+PGNpcmNsZSBjeD0nMzAwJyBjeT0nNDUwJyByPScxMicvPgo8Y2lyY2xlIGN4PSc1MjAnIGN5PSc0MDAnIHI9JzIyJy8+PGNpcmNsZSBjeD0nNTIwJyBjeT0nNDAwJyByPSc5Jy8+CjxsaW5lIHgxPScyNTAnIHkxPSczMDAnIHgyPScyNTAnIHkyPSc1MDAnIHN0cm9rZS13aWR0aD0nMycvPgo8ZyBzdHJva2U9JyMzMTU2NkInIHN0cm9rZS13aWR0aD0nMS4yNSc+PGxpbmUgeDE9JzI1MCcgeTE9JzU3MCcgeDI9JzYxMCcgeTI9JzU3MCcvPjxsaW5lIHgxPScyNTAnIHkxPSc1NjInIHgyPScyNTAnIHkyPSc1NzgnLz48bGluZSB4MT0nNjEwJyB5MT0nNTYyJyB4Mj0nNjEwJyB5Mj0nNTc4Jy8+PC9nPjx0ZXh0IHg9JzM5NScgeT0nNjA1JyBmaWxsPScjMzE1NjZCJyBzdHJva2U9J25vbmUnIGZvbnQtZmFtaWx5PSdIZWx2ZXRpY2EsIEFyaWFsLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzE4JyBsZXR0ZXItc3BhY2luZz0nMic+OTAgTU08L3RleHQ+CjxnIHN0cm9rZT0nIzMxNTY2Qicgc3Ryb2tlLXdpZHRoPScxLjI1Jz48bGluZSB4MT0nNjcwJyB5MT0nMzAwJyB4Mj0nNjcwJyB5Mj0nNTAwJy8+PGxpbmUgeDE9JzY2MicgeTE9JzMwMCcgeDI9JzY3OCcgeTI9JzMwMCcvPjxsaW5lIHgxPSc2NjInIHkxPSc1MDAnIHgyPSc2NzgnIHkyPSc1MDAnLz48L2c+PHRleHQgeD0nNjg0JyB5PSc0MDYnIGZpbGw9JyMzMTU2NkInIHN0cm9rZT0nbm9uZScgZm9udC1mYW1pbHk9J0hlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTgnIGxldHRlci1zcGFjaW5nPScyJz41NTwvdGV4dD4KPC9zdmc+Cg==",
+        "https://images.unsplash.com/photo-1584622650111-993a426fbf0a"
+      ],
+      "name": {
+        "en": "Glass-to-Glass Hinge 180°",
+        "tr": "Cam-Cam Menteşe 180°",
+        "ar": "مفصلة زجاج-زجاج 180°"
+      },
+      "summary": {
+        "en": "Inline hinge for doors hung from fixed glass panels.",
+        "tr": "Sabit cam panellere asılan kapılar için düz menteşe.",
+        "ar": "مفصلة مستقيمة للأبواب المعلّقة على ألواح زجاج ثابتة."
+      },
+      "description": {
+        "en": "Connects a hinged door directly to a fixed glass return for a fully frameless enclosure. Rising-free design with soft hold-open positions at 0° and 90°.",
+        "tr": "Menteşeli kapıyı doğrudan sabit cam panele bağlayarak tamamen çerçevesiz bir kabin sağlar. 0° ve 90°’de yumuşak tutma pozisyonları.",
+        "ar": "يربط الباب المفصلي مباشرة بلوح زجاجي ثابت لكابينة بدون إطار بالكامل، مع وضعيات تثبيت ناعمة عند 0° و90°."
+      },
+      "materials": [
+        "stainless-316"
+      ],
+      "finishes": [
+        "satin-stainless",
+        "polished-chrome",
+        "matte-black",
+        "brushed-brass"
+      ],
+      "glassThicknesses": [
+        8,
+        10
+      ],
+      "specs": [
+        {
+          "key": "material",
+          "value": "AISI 316"
+        },
+        {
+          "key": "loadCapacity",
+          "value": "40 kg"
+        },
+        {
+          "key": "glassThickness",
+          "value": "8 – 10 mm"
+        },
+        {
+          "key": "openingAngle",
+          "value": "±90°"
+        }
+      ]
+    },
+    {
+      "id": "acc-back-to-back-pull-handle",
+      "createdAt": "2026-04-26T07:12:00.000Z",
+      "updatedAt": "2026-05-16T07:12:00.000Z",
+      "kind": "accessory",
+      "status": "published",
+      "slug": "back-to-back-pull-handle",
+      "sku": "VA-HDL-210",
+      "category": "handles",
+      "featured": true,
+      "images": [
+        "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgODAwJyBmaWxsPSdub25lJyBzdHJva2U9JyMxODE4MTgnIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz4KPHJlY3Qgd2lkdGg9JzgwMCcgaGVpZ2h0PSc4MDAnIGZpbGw9JyNFRUVFRUInIHN0cm9rZT0nbm9uZScvPgo8ZyBzdHJva2U9JyNENkQ4RDknIHN0cm9rZS13aWR0aD0nMSc+PGxpbmUgeDE9JzUwJyB5MT0nMCcgeDI9JzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzEwMCcgeTE9JzAnIHgyPScxMDAnIHkyPSc4MDAnLz48bGluZSB4MT0nMTUwJyB5MT0nMCcgeDI9JzE1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScyMDAnIHkxPScwJyB4Mj0nMjAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzI1MCcgeTE9JzAnIHgyPScyNTAnIHkyPSc4MDAnLz48bGluZSB4MT0nMzAwJyB5MT0nMCcgeDI9JzMwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSczNTAnIHkxPScwJyB4Mj0nMzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzQwMCcgeTE9JzAnIHgyPSc0MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNDUwJyB5MT0nMCcgeDI9JzQ1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc1MDAnIHkxPScwJyB4Mj0nNTAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzU1MCcgeTE9JzAnIHgyPSc1NTAnIHkyPSc4MDAnLz48bGluZSB4MT0nNjAwJyB5MT0nMCcgeDI9JzYwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc2NTAnIHkxPScwJyB4Mj0nNjUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzcwMCcgeTE9JzAnIHgyPSc3MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNzUwJyB5MT0nMCcgeDI9Jzc1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTAnIHgyPSc4MDAnIHkyPSc1MCcvPjxsaW5lIHgxPScwJyB5MT0nMTAwJyB4Mj0nODAwJyB5Mj0nMTAwJy8+PGxpbmUgeDE9JzAnIHkxPScxNTAnIHgyPSc4MDAnIHkyPScxNTAnLz48bGluZSB4MT0nMCcgeTE9JzIwMCcgeDI9JzgwMCcgeTI9JzIwMCcvPjxsaW5lIHgxPScwJyB5MT0nMjUwJyB4Mj0nODAwJyB5Mj0nMjUwJy8+PGxpbmUgeDE9JzAnIHkxPSczMDAnIHgyPSc4MDAnIHkyPSczMDAnLz48bGluZSB4MT0nMCcgeTE9JzM1MCcgeDI9JzgwMCcgeTI9JzM1MCcvPjxsaW5lIHgxPScwJyB5MT0nNDAwJyB4Mj0nODAwJyB5Mj0nNDAwJy8+PGxpbmUgeDE9JzAnIHkxPSc0NTAnIHgyPSc4MDAnIHkyPSc0NTAnLz48bGluZSB4MT0nMCcgeTE9JzUwMCcgeDI9JzgwMCcgeTI9JzUwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTUwJyB4Mj0nODAwJyB5Mj0nNTUwJy8+PGxpbmUgeDE9JzAnIHkxPSc2MDAnIHgyPSc4MDAnIHkyPSc2MDAnLz48bGluZSB4MT0nMCcgeTE9JzY1MCcgeDI9JzgwMCcgeTI9JzY1MCcvPjxsaW5lIHgxPScwJyB5MT0nNzAwJyB4Mj0nODAwJyB5Mj0nNzAwJy8+PGxpbmUgeDE9JzAnIHkxPSc3NTAnIHgyPSc4MDAnIHkyPSc3NTAnLz48L2c+CjxyZWN0IHg9JzM3MCcgeT0nODAnIHdpZHRoPSc2MCcgaGVpZ2h0PSc2NDAnIGZpbGw9JyNDRkRDRTMnIGZpbGwtb3BhY2l0eT0nLjYnIHN0cm9rZT0nIzc0N0M4Mycgc3Ryb2tlLXdpZHRoPScxLjUnLz4KPHJlY3QgeD0nMjIwJyB5PScxNzAnIHdpZHRoPSczMCcgaGVpZ2h0PSc0NjAnIHJ4PScxNScgZmlsbD0nI0Y3RjdGNScvPgo8cmVjdCB4PSc1NTAnIHk9JzE3MCcgd2lkdGg9JzMwJyBoZWlnaHQ9JzQ2MCcgcng9JzE1JyBmaWxsPScjRjdGN0Y1Jy8+CjxyZWN0IHg9JzI1MCcgeT0nMjIwJyB3aWR0aD0nMTIwJyBoZWlnaHQ9JzIyJyBmaWxsPScjRjdGN0Y1Jy8+PHJlY3QgeD0nNDMwJyB5PScyMjAnIHdpZHRoPScxMjAnIGhlaWdodD0nMjInIGZpbGw9JyNGN0Y3RjUnLz4KPHJlY3QgeD0nMjUwJyB5PSc1NTgnIHdpZHRoPScxMjAnIGhlaWdodD0nMjInIGZpbGw9JyNGN0Y3RjUnLz48cmVjdCB4PSc0MzAnIHk9JzU1OCcgd2lkdGg9JzEyMCcgaGVpZ2h0PScyMicgZmlsbD0nI0Y3RjdGNScvPgo8ZyBzdHJva2U9JyMzMTU2NkInIHN0cm9rZS13aWR0aD0nMS4yNSc+PGxpbmUgeDE9JzE1MCcgeTE9JzIyMCcgeDI9JzE1MCcgeTI9JzU4MCcvPjxsaW5lIHgxPScxNDInIHkxPScyMjAnIHgyPScxNTgnIHkyPScyMjAnLz48bGluZSB4MT0nMTQyJyB5MT0nNTgwJyB4Mj0nMTU4JyB5Mj0nNTgwJy8+PC9nPjx0ZXh0IHg9JzkwJyB5PSc0MDUnIGZpbGw9JyMzMTU2NkInIHN0cm9rZT0nbm9uZScgZm9udC1mYW1pbHk9J0hlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTgnIGxldHRlci1zcGFjaW5nPScyJz42MDA8L3RleHQ+CjxnIHN0cm9rZT0nIzMxNTY2Qicgc3Ryb2tlLXdpZHRoPScxLjI1Jz48bGluZSB4MT0nMjIwJyB5MT0nNjkwJyB4Mj0nNTgwJyB5Mj0nNjkwJy8+PGxpbmUgeDE9JzIyMCcgeTE9JzY4MicgeDI9JzIyMCcgeTI9JzY5OCcvPjxsaW5lIHgxPSc1ODAnIHkxPSc2ODInIHgyPSc1ODAnIHkyPSc2OTgnLz48L2c+PHRleHQgeD0nMzc1JyB5PSc3MjUnIGZpbGw9JyMzMTU2NkInIHN0cm9rZT0nbm9uZScgZm9udC1mYW1pbHk9J0hlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTgnIGxldHRlci1zcGFjaW5nPScyJz7DmCAzMjwvdGV4dD4KPC9zdmc+Cg==",
+        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7"
+      ],
+      "name": {
+        "en": "Back-to-Back Pull Handle",
+        "tr": "Karşılıklı Çekme Kulp",
+        "ar": "مقبض سحب مزدوج"
+      },
+      "summary": {
+        "en": "Tubular pull handle for entrance and partition doors.",
+        "tr": "Giriş ve bölme kapıları için boru çekme kulp.",
+        "ar": "مقبض سحب أنبوبي لأبواب المداخل والفواصل."
+      },
+      "description": {
+        "en": "Ø32 mm tubular handle in 300, 600, 900 and 1200 mm lengths, fixed through the glass with concealed bolts and nylon sleeves to protect the drilled hole.",
+        "tr": "300, 600, 900 ve 1200 mm uzunluklarda Ø32 mm boru kulp; gizli cıvatalar ve delik koruyucu naylon burçlarla cama sabitlenir.",
+        "ar": "مقبض أنبوبي بقطر 32 مم بأطوال 300 و600 و900 و1200 مم، يُثبَّت عبر الزجاج ببراغٍ مخفية وجلب نايلون لحماية الثقب."
+      },
+      "materials": [
+        "stainless-304",
+        "stainless-316"
+      ],
+      "finishes": [
+        "satin-stainless",
+        "polished-chrome",
+        "matte-black",
+        "brushed-brass"
+      ],
+      "glassThicknesses": [
+        8,
+        10,
+        12
+      ],
+      "specs": [
+        {
+          "key": "material",
+          "value": "AISI 304 / 316"
+        },
+        {
+          "key": "length",
+          "value": "300 / 600 / 900 / 1200 mm"
+        },
+        {
+          "key": "glassThickness",
+          "value": "8 – 12 mm"
+        }
+      ]
+    },
+    {
+      "id": "acc-round-knob-handle",
+      "createdAt": "2026-09-13T07:12:00.000Z",
+      "updatedAt": "2026-10-03T07:12:00.000Z",
+      "kind": "accessory",
+      "status": "published",
+      "slug": "round-knob-handle",
+      "sku": "VA-HDL-240",
+      "category": "handles",
+      "featured": false,
+      "images": [
+        "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgODAwJyBmaWxsPSdub25lJyBzdHJva2U9JyMxODE4MTgnIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz4KPHJlY3Qgd2lkdGg9JzgwMCcgaGVpZ2h0PSc4MDAnIGZpbGw9JyNFRUVFRUInIHN0cm9rZT0nbm9uZScvPgo8ZyBzdHJva2U9JyNENkQ4RDknIHN0cm9rZS13aWR0aD0nMSc+PGxpbmUgeDE9JzUwJyB5MT0nMCcgeDI9JzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzEwMCcgeTE9JzAnIHgyPScxMDAnIHkyPSc4MDAnLz48bGluZSB4MT0nMTUwJyB5MT0nMCcgeDI9JzE1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScyMDAnIHkxPScwJyB4Mj0nMjAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzI1MCcgeTE9JzAnIHgyPScyNTAnIHkyPSc4MDAnLz48bGluZSB4MT0nMzAwJyB5MT0nMCcgeDI9JzMwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSczNTAnIHkxPScwJyB4Mj0nMzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzQwMCcgeTE9JzAnIHgyPSc0MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNDUwJyB5MT0nMCcgeDI9JzQ1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc1MDAnIHkxPScwJyB4Mj0nNTAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzU1MCcgeTE9JzAnIHgyPSc1NTAnIHkyPSc4MDAnLz48bGluZSB4MT0nNjAwJyB5MT0nMCcgeDI9JzYwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc2NTAnIHkxPScwJyB4Mj0nNjUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzcwMCcgeTE9JzAnIHgyPSc3MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNzUwJyB5MT0nMCcgeDI9Jzc1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTAnIHgyPSc4MDAnIHkyPSc1MCcvPjxsaW5lIHgxPScwJyB5MT0nMTAwJyB4Mj0nODAwJyB5Mj0nMTAwJy8+PGxpbmUgeDE9JzAnIHkxPScxNTAnIHgyPSc4MDAnIHkyPScxNTAnLz48bGluZSB4MT0nMCcgeTE9JzIwMCcgeDI9JzgwMCcgeTI9JzIwMCcvPjxsaW5lIHgxPScwJyB5MT0nMjUwJyB4Mj0nODAwJyB5Mj0nMjUwJy8+PGxpbmUgeDE9JzAnIHkxPSczMDAnIHgyPSc4MDAnIHkyPSczMDAnLz48bGluZSB4MT0nMCcgeTE9JzM1MCcgeDI9JzgwMCcgeTI9JzM1MCcvPjxsaW5lIHgxPScwJyB5MT0nNDAwJyB4Mj0nODAwJyB5Mj0nNDAwJy8+PGxpbmUgeDE9JzAnIHkxPSc0NTAnIHgyPSc4MDAnIHkyPSc0NTAnLz48bGluZSB4MT0nMCcgeTE9JzUwMCcgeDI9JzgwMCcgeTI9JzUwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTUwJyB4Mj0nODAwJyB5Mj0nNTUwJy8+PGxpbmUgeDE9JzAnIHkxPSc2MDAnIHgyPSc4MDAnIHkyPSc2MDAnLz48bGluZSB4MT0nMCcgeTE9JzY1MCcgeDI9JzgwMCcgeTI9JzY1MCcvPjxsaW5lIHgxPScwJyB5MT0nNzAwJyB4Mj0nODAwJyB5Mj0nNzAwJy8+PGxpbmUgeDE9JzAnIHkxPSc3NTAnIHgyPSc4MDAnIHkyPSc3NTAnLz48L2c+CjxyZWN0IHg9JzM3MCcgeT0nODAnIHdpZHRoPSc2MCcgaGVpZ2h0PSc2NDAnIGZpbGw9JyNDRkRDRTMnIGZpbGwtb3BhY2l0eT0nLjYnIHN0cm9rZT0nIzc0N0M4Mycgc3Ryb2tlLXdpZHRoPScxLjUnLz4KPGNpcmNsZSBjeD0nMjYwJyBjeT0nNDAwJyByPSc3MCcgZmlsbD0nI0Y3RjdGNScvPjxjaXJjbGUgY3g9JzI2MCcgY3k9JzQwMCcgcj0nNTAnLz4KPHJlY3QgeD0nMzMwJyB5PSczODUnIHdpZHRoPSc0MCcgaGVpZ2h0PSczMCcgZmlsbD0nI0Y3RjdGNScvPgo8Y2lyY2xlIGN4PSc1NDAnIGN5PSc0MDAnIHI9JzcwJyBmaWxsPScjRjdGN0Y1Jy8+PGNpcmNsZSBjeD0nNTQwJyBjeT0nNDAwJyByPSc1MCcvPgo8cmVjdCB4PSc0MzAnIHk9JzM4NScgd2lkdGg9JzQwJyBoZWlnaHQ9JzMwJyBmaWxsPScjRjdGN0Y1Jy8+CjxnIHN0cm9rZT0nIzMxNTY2Qicgc3Ryb2tlLXdpZHRoPScxLjI1Jz48bGluZSB4MT0nMTkwJyB5MT0nNTYwJyB4Mj0nMzMwJyB5Mj0nNTYwJy8+PGxpbmUgeDE9JzE5MCcgeTE9JzU1MicgeDI9JzE5MCcgeTI9JzU2OCcvPjxsaW5lIHgxPSczMzAnIHkxPSc1NTInIHgyPSczMzAnIHkyPSc1NjgnLz48L2c+PHRleHQgeD0nMjMwJyB5PSc1OTUnIGZpbGw9JyMzMTU2NkInIHN0cm9rZT0nbm9uZScgZm9udC1mYW1pbHk9J0hlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTgnIGxldHRlci1zcGFjaW5nPScyJz7DmCA1MDwvdGV4dD4KPC9zdmc+Cg==",
+        "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14"
+      ],
+      "name": {
+        "en": "Round Knob Handle",
+        "tr": "Yuvarlak Topuz Kulp",
+        "ar": "مقبض دائري"
+      },
+      "summary": {
+        "en": "Compact knob for shower doors and cabinet glass.",
+        "tr": "Duş kapıları ve dolap camları için kompakt topuz.",
+        "ar": "مقبض صغير لأبواب الاستحمام وزجاج الخزائن."
+      },
+      "description": {
+        "en": "A minimal Ø50 mm knob, fixed back-to-back through a single 12 mm hole. Ideal where a pull handle would be too dominant.",
+        "tr": "Tek bir 12 mm delikten karşılıklı sabitlenen minimal Ø50 mm topuz. Çekme kulpun fazla baskın olacağı yerler için idealdir.",
+        "ar": "مقبض بسيط بقطر 50 مم يُثبَّت من الجهتين عبر ثقب واحد بقطر 12 مم. مثالي حيث يكون مقبض السحب بارزًا أكثر من اللازم."
+      },
+      "materials": [
+        "brass",
+        "zamak"
+      ],
+      "finishes": [
+        "satin-stainless",
+        "polished-chrome",
+        "matte-black",
+        "brushed-brass"
+      ],
+      "glassThicknesses": [
+        6,
+        8,
+        10
+      ],
+      "specs": [
+        {
+          "key": "material",
+          "value": "CuZn39Pb3"
+        },
+        {
+          "key": "glassThickness",
+          "value": "6 – 10 mm"
+        }
+      ]
+    },
+    {
+      "id": "acc-balustrade-glass-clamp",
+      "createdAt": "2026-05-16T07:12:00.000Z",
+      "updatedAt": "2026-06-05T07:12:00.000Z",
+      "kind": "accessory",
+      "status": "published",
+      "slug": "balustrade-glass-clamp",
+      "sku": "VA-CLP-310",
+      "category": "clamps",
+      "featured": true,
+      "images": [
+        "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgODAwJyBmaWxsPSdub25lJyBzdHJva2U9JyMxODE4MTgnIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz4KPHJlY3Qgd2lkdGg9JzgwMCcgaGVpZ2h0PSc4MDAnIGZpbGw9JyNFRUVFRUInIHN0cm9rZT0nbm9uZScvPgo8ZyBzdHJva2U9JyNENkQ4RDknIHN0cm9rZS13aWR0aD0nMSc+PGxpbmUgeDE9JzUwJyB5MT0nMCcgeDI9JzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzEwMCcgeTE9JzAnIHgyPScxMDAnIHkyPSc4MDAnLz48bGluZSB4MT0nMTUwJyB5MT0nMCcgeDI9JzE1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScyMDAnIHkxPScwJyB4Mj0nMjAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzI1MCcgeTE9JzAnIHgyPScyNTAnIHkyPSc4MDAnLz48bGluZSB4MT0nMzAwJyB5MT0nMCcgeDI9JzMwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSczNTAnIHkxPScwJyB4Mj0nMzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzQwMCcgeTE9JzAnIHgyPSc0MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNDUwJyB5MT0nMCcgeDI9JzQ1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc1MDAnIHkxPScwJyB4Mj0nNTAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzU1MCcgeTE9JzAnIHgyPSc1NTAnIHkyPSc4MDAnLz48bGluZSB4MT0nNjAwJyB5MT0nMCcgeDI9JzYwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc2NTAnIHkxPScwJyB4Mj0nNjUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzcwMCcgeTE9JzAnIHgyPSc3MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNzUwJyB5MT0nMCcgeDI9Jzc1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTAnIHgyPSc4MDAnIHkyPSc1MCcvPjxsaW5lIHgxPScwJyB5MT0nMTAwJyB4Mj0nODAwJyB5Mj0nMTAwJy8+PGxpbmUgeDE9JzAnIHkxPScxNTAnIHgyPSc4MDAnIHkyPScxNTAnLz48bGluZSB4MT0nMCcgeTE9JzIwMCcgeDI9JzgwMCcgeTI9JzIwMCcvPjxsaW5lIHgxPScwJyB5MT0nMjUwJyB4Mj0nODAwJyB5Mj0nMjUwJy8+PGxpbmUgeDE9JzAnIHkxPSczMDAnIHgyPSc4MDAnIHkyPSczMDAnLz48bGluZSB4MT0nMCcgeTE9JzM1MCcgeDI9JzgwMCcgeTI9JzM1MCcvPjxsaW5lIHgxPScwJyB5MT0nNDAwJyB4Mj0nODAwJyB5Mj0nNDAwJy8+PGxpbmUgeDE9JzAnIHkxPSc0NTAnIHgyPSc4MDAnIHkyPSc0NTAnLz48bGluZSB4MT0nMCcgeTE9JzUwMCcgeDI9JzgwMCcgeTI9JzUwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTUwJyB4Mj0nODAwJyB5Mj0nNTUwJy8+PGxpbmUgeDE9JzAnIHkxPSc2MDAnIHgyPSc4MDAnIHkyPSc2MDAnLz48bGluZSB4MT0nMCcgeTE9JzY1MCcgeDI9JzgwMCcgeTI9JzY1MCcvPjxsaW5lIHgxPScwJyB5MT0nNzAwJyB4Mj0nODAwJyB5Mj0nNzAwJy8+PGxpbmUgeDE9JzAnIHkxPSc3NTAnIHgyPSc4MDAnIHkyPSc3NTAnLz48L2c+CjxyZWN0IHg9JzE1MCcgeT0nNDIwJyB3aWR0aD0nNTAwJyBoZWlnaHQ9JzQwJyBmaWxsPScjRjdGN0Y1Jy8+CjxyZWN0IHg9JzM3MCcgeT0nMTQwJyB3aWR0aD0nNjAnIGhlaWdodD0nMjgwJyBmaWxsPScjQ0ZEQ0UzJyBmaWxsLW9wYWNpdHk9Jy42JyBzdHJva2U9JyM3NDdDODMnIHN0cm9rZS13aWR0aD0nMS41Jy8+CjxyZWN0IHg9JzMwMCcgeT0nMzAwJyB3aWR0aD0nNzAnIGhlaWdodD0nMTIwJyBmaWxsPScjRjdGN0Y1Jy8+PHJlY3QgeD0nNDMwJyB5PSczMDAnIHdpZHRoPSc3MCcgaGVpZ2h0PScxMjAnIGZpbGw9JyNGN0Y3RjUnLz4KPGNpcmNsZSBjeD0nMzM1JyBjeT0nMzYwJyByPScxMCcvPjxjaXJjbGUgY3g9JzQ2NScgY3k9JzM2MCcgcj0nMTAnLz4KPGxpbmUgeDE9JzQwMCcgeTE9JzQ2MCcgeDI9JzQwMCcgeTI9JzU2MCcgc3Ryb2tlLWRhc2hhcnJheT0nOCA4JyBzdHJva2U9JyM3NDdDODMnLz4KPGcgc3Ryb2tlPScjMzE1NjZCJyBzdHJva2Utd2lkdGg9JzEuMjUnPjxsaW5lIHgxPSczMDAnIHkxPSc2MjAnIHgyPSc1MDAnIHkyPSc2MjAnLz48bGluZSB4MT0nMzAwJyB5MT0nNjEyJyB4Mj0nMzAwJyB5Mj0nNjI4Jy8+PGxpbmUgeDE9JzUwMCcgeTE9JzYxMicgeDI9JzUwMCcgeTI9JzYyOCcvPjwvZz48dGV4dCB4PSczNTInIHk9JzY1NScgZmlsbD0nIzMxNTY2Qicgc3Ryb2tlPSdub25lJyBmb250LWZhbWlseT0nSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZicgZm9udC1zaXplPScxOCcgbGV0dGVyLXNwYWNpbmc9JzInPjQ1IMOXIDQ1PC90ZXh0Pgo8ZyBzdHJva2U9JyMzMTU2NkInIHN0cm9rZS13aWR0aD0nMS4yNSc+PGxpbmUgeDE9JzU3MCcgeTE9JzE0MCcgeDI9JzU3MCcgeTI9JzQyMCcvPjxsaW5lIHgxPSc1NjInIHkxPScxNDAnIHgyPSc1NzgnIHkyPScxNDAnLz48bGluZSB4MT0nNTYyJyB5MT0nNDIwJyB4Mj0nNTc4JyB5Mj0nNDIwJy8+PC9nPjx0ZXh0IHg9JzU4NScgeT0nMjkwJyBmaWxsPScjMzE1NjZCJyBzdHJva2U9J25vbmUnIGZvbnQtZmFtaWx5PSdIZWx2ZXRpY2EsIEFyaWFsLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzE4JyBsZXR0ZXItc3BhY2luZz0nMic+OOKAkzEyPC90ZXh0Pgo8L3N2Zz4K",
+        "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6"
+      ],
+      "name": {
+        "en": "Balustrade Glass Clamp",
+        "tr": "Korkuluk Cam Kıskacı",
+        "ar": "مشبك زجاج للدرابزين"
+      },
+      "summary": {
+        "en": "Square post clamp for stair and terrace balustrades.",
+        "tr": "Merdiven ve teras korkulukları için kare dikme kıskacı.",
+        "ar": "مشبك مربّع للدرابزين على السلالم والشرفات."
+      },
+      "description": {
+        "en": "Flat or round-post backs with rubber inserts for 8–12 mm glass. Tested for domestic and light-commercial line loads when used in pairs.",
+        "tr": "8–12 mm cam için kauçuk iç contalı düz veya yuvarlak dikme arkalıkları. Çift kullanımda konut ve hafif ticari hat yükleri için test edilmiştir.",
+        "ar": "ظهر مسطح أو دائري مع حشوات مطاطية لزجاج 8–12 مم. مختبر لأحمال الاستخدام السكني والتجاري الخفيف عند استخدامه بشكل مزدوج."
+      },
+      "materials": [
+        "stainless-304",
+        "stainless-316"
+      ],
+      "finishes": [
+        "satin-stainless",
+        "polished-chrome",
+        "matte-black"
+      ],
+      "glassThicknesses": [
+        8,
+        10,
+        12
+      ],
+      "specs": [
+        {
+          "key": "material",
+          "value": "AISI 316"
+        },
+        {
+          "key": "glassThickness",
+          "value": "8 – 12 mm"
+        },
+        {
+          "key": "loadCapacity",
+          "value": "0.74 kN/m"
+        }
+      ]
+    },
+    {
+      "id": "acc-glass-shelf-clamp",
+      "createdAt": "2026-08-14T07:12:00.000Z",
+      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "kind": "accessory",
+      "status": "published",
+      "slug": "glass-shelf-clamp",
+      "sku": "VA-CLP-330",
+      "category": "clamps",
+      "featured": false,
+      "images": [
+        "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgODAwJyBmaWxsPSdub25lJyBzdHJva2U9JyMxODE4MTgnIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz4KPHJlY3Qgd2lkdGg9JzgwMCcgaGVpZ2h0PSc4MDAnIGZpbGw9JyNFRUVFRUInIHN0cm9rZT0nbm9uZScvPgo8ZyBzdHJva2U9JyNENkQ4RDknIHN0cm9rZS13aWR0aD0nMSc+PGxpbmUgeDE9JzUwJyB5MT0nMCcgeDI9JzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzEwMCcgeTE9JzAnIHgyPScxMDAnIHkyPSc4MDAnLz48bGluZSB4MT0nMTUwJyB5MT0nMCcgeDI9JzE1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScyMDAnIHkxPScwJyB4Mj0nMjAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzI1MCcgeTE9JzAnIHgyPScyNTAnIHkyPSc4MDAnLz48bGluZSB4MT0nMzAwJyB5MT0nMCcgeDI9JzMwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSczNTAnIHkxPScwJyB4Mj0nMzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzQwMCcgeTE9JzAnIHgyPSc0MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNDUwJyB5MT0nMCcgeDI9JzQ1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc1MDAnIHkxPScwJyB4Mj0nNTAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzU1MCcgeTE9JzAnIHgyPSc1NTAnIHkyPSc4MDAnLz48bGluZSB4MT0nNjAwJyB5MT0nMCcgeDI9JzYwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc2NTAnIHkxPScwJyB4Mj0nNjUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzcwMCcgeTE9JzAnIHgyPSc3MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNzUwJyB5MT0nMCcgeDI9Jzc1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTAnIHgyPSc4MDAnIHkyPSc1MCcvPjxsaW5lIHgxPScwJyB5MT0nMTAwJyB4Mj0nODAwJyB5Mj0nMTAwJy8+PGxpbmUgeDE9JzAnIHkxPScxNTAnIHgyPSc4MDAnIHkyPScxNTAnLz48bGluZSB4MT0nMCcgeTE9JzIwMCcgeDI9JzgwMCcgeTI9JzIwMCcvPjxsaW5lIHgxPScwJyB5MT0nMjUwJyB4Mj0nODAwJyB5Mj0nMjUwJy8+PGxpbmUgeDE9JzAnIHkxPSczMDAnIHgyPSc4MDAnIHkyPSczMDAnLz48bGluZSB4MT0nMCcgeTE9JzM1MCcgeDI9JzgwMCcgeTI9JzM1MCcvPjxsaW5lIHgxPScwJyB5MT0nNDAwJyB4Mj0nODAwJyB5Mj0nNDAwJy8+PGxpbmUgeDE9JzAnIHkxPSc0NTAnIHgyPSc4MDAnIHkyPSc0NTAnLz48bGluZSB4MT0nMCcgeTE9JzUwMCcgeDI9JzgwMCcgeTI9JzUwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTUwJyB4Mj0nODAwJyB5Mj0nNTUwJy8+PGxpbmUgeDE9JzAnIHkxPSc2MDAnIHgyPSc4MDAnIHkyPSc2MDAnLz48bGluZSB4MT0nMCcgeTE9JzY1MCcgeDI9JzgwMCcgeTI9JzY1MCcvPjxsaW5lIHgxPScwJyB5MT0nNzAwJyB4Mj0nODAwJyB5Mj0nNzAwJy8+PGxpbmUgeDE9JzAnIHkxPSc3NTAnIHgyPSc4MDAnIHkyPSc3NTAnLz48L2c+CjxyZWN0IHg9JzE1MCcgeT0nNDIwJyB3aWR0aD0nNTAwJyBoZWlnaHQ9JzQwJyBmaWxsPScjRjdGN0Y1Jy8+CjxyZWN0IHg9JzM3MCcgeT0nMTQwJyB3aWR0aD0nNjAnIGhlaWdodD0nMjgwJyBmaWxsPScjQ0ZEQ0UzJyBmaWxsLW9wYWNpdHk9Jy42JyBzdHJva2U9JyM3NDdDODMnIHN0cm9rZS13aWR0aD0nMS41Jy8+CjxyZWN0IHg9JzMwMCcgeT0nMzAwJyB3aWR0aD0nNzAnIGhlaWdodD0nMTIwJyBmaWxsPScjRjdGN0Y1Jy8+PHJlY3QgeD0nNDMwJyB5PSczMDAnIHdpZHRoPSc3MCcgaGVpZ2h0PScxMjAnIGZpbGw9JyNGN0Y3RjUnLz4KPGNpcmNsZSBjeD0nMzM1JyBjeT0nMzYwJyByPScxMCcvPjxjaXJjbGUgY3g9JzQ2NScgY3k9JzM2MCcgcj0nMTAnLz4KPGxpbmUgeDE9JzQwMCcgeTE9JzQ2MCcgeDI9JzQwMCcgeTI9JzU2MCcgc3Ryb2tlLWRhc2hhcnJheT0nOCA4JyBzdHJva2U9JyM3NDdDODMnLz4KPGcgc3Ryb2tlPScjMzE1NjZCJyBzdHJva2Utd2lkdGg9JzEuMjUnPjxsaW5lIHgxPSczMDAnIHkxPSc2MjAnIHgyPSc1MDAnIHkyPSc2MjAnLz48bGluZSB4MT0nMzAwJyB5MT0nNjEyJyB4Mj0nMzAwJyB5Mj0nNjI4Jy8+PGxpbmUgeDE9JzUwMCcgeTE9JzYxMicgeDI9JzUwMCcgeTI9JzYyOCcvPjwvZz48dGV4dCB4PSczNTInIHk9JzY1NScgZmlsbD0nIzMxNTY2Qicgc3Ryb2tlPSdub25lJyBmb250LWZhbWlseT0nSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZicgZm9udC1zaXplPScxOCcgbGV0dGVyLXNwYWNpbmc9JzInPjQ1IMOXIDQ1PC90ZXh0Pgo8ZyBzdHJva2U9JyMzMTU2NkInIHN0cm9rZS13aWR0aD0nMS4yNSc+PGxpbmUgeDE9JzU3MCcgeTE9JzE0MCcgeDI9JzU3MCcgeTI9JzQyMCcvPjxsaW5lIHgxPSc1NjInIHkxPScxNDAnIHgyPSc1NzgnIHkyPScxNDAnLz48bGluZSB4MT0nNTYyJyB5MT0nNDIwJyB4Mj0nNTc4JyB5Mj0nNDIwJy8+PC9nPjx0ZXh0IHg9JzU4NScgeT0nMjkwJyBmaWxsPScjMzE1NjZCJyBzdHJva2U9J25vbmUnIGZvbnQtZmFtaWx5PSdIZWx2ZXRpY2EsIEFyaWFsLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzE4JyBsZXR0ZXItc3BhY2luZz0nMic+OOKAkzEyPC90ZXh0Pgo8L3N2Zz4K",
+        "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea"
+      ],
+      "name": {
+        "en": "Glass Shelf Clamp",
+        "tr": "Cam Raf Kıskacı",
+        "ar": "مشبك رف زجاجي"
+      },
+      "summary": {
+        "en": "Wall-mounted clamp for glass shelving and splash panels.",
+        "tr": "Cam raflar ve sıçrama panelleri için duvara monte kıskaç.",
+        "ar": "مشبك جداري للرفوف الزجاجية وألواح الحماية."
+      },
+      "description": {
+        "en": "Compact clamp with a hidden wall plate and adjustable grub screw. Suitable for bathroom shelves, display niches and splash panels.",
+        "tr": "Gizli duvar plakası ve ayarlanabilir setuskur vidalı kompakt kıskaç. Banyo rafları, sergi nişleri ve sıçrama panelleri için uygundur.",
+        "ar": "مشبك صغير بلوحة جدارية مخفية وبرغي ضبط. مناسب لرفوف الحمامات وتجاويف العرض وألواح الحماية."
+      },
+      "materials": [
+        "zamak",
+        "stainless-304"
+      ],
+      "finishes": [
+        "polished-chrome",
+        "matte-black",
+        "satin-stainless"
+      ],
+      "glassThicknesses": [
+        6,
+        8,
+        10
+      ],
+      "specs": [
+        {
+          "key": "glassThickness",
+          "value": "6 – 10 mm"
+        },
+        {
+          "key": "loadCapacity",
+          "value": "15 kg"
+        }
+      ]
+    },
+    {
+      "id": "acc-balustrade-base-shoe-profile",
+      "createdAt": "2026-07-05T07:12:00.000Z",
+      "updatedAt": "2026-07-25T07:12:00.000Z",
+      "kind": "accessory",
+      "status": "published",
+      "slug": "balustrade-base-shoe-profile",
+      "sku": "VA-PRF-410",
+      "category": "profiles",
+      "featured": true,
+      "images": [
+        "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgODAwJyBmaWxsPSdub25lJyBzdHJva2U9JyMxODE4MTgnIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz4KPHJlY3Qgd2lkdGg9JzgwMCcgaGVpZ2h0PSc4MDAnIGZpbGw9JyNFRUVFRUInIHN0cm9rZT0nbm9uZScvPgo8ZyBzdHJva2U9JyNENkQ4RDknIHN0cm9rZS13aWR0aD0nMSc+PGxpbmUgeDE9JzUwJyB5MT0nMCcgeDI9JzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzEwMCcgeTE9JzAnIHgyPScxMDAnIHkyPSc4MDAnLz48bGluZSB4MT0nMTUwJyB5MT0nMCcgeDI9JzE1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScyMDAnIHkxPScwJyB4Mj0nMjAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzI1MCcgeTE9JzAnIHgyPScyNTAnIHkyPSc4MDAnLz48bGluZSB4MT0nMzAwJyB5MT0nMCcgeDI9JzMwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSczNTAnIHkxPScwJyB4Mj0nMzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzQwMCcgeTE9JzAnIHgyPSc0MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNDUwJyB5MT0nMCcgeDI9JzQ1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc1MDAnIHkxPScwJyB4Mj0nNTAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzU1MCcgeTE9JzAnIHgyPSc1NTAnIHkyPSc4MDAnLz48bGluZSB4MT0nNjAwJyB5MT0nMCcgeDI9JzYwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc2NTAnIHkxPScwJyB4Mj0nNjUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzcwMCcgeTE9JzAnIHgyPSc3MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNzUwJyB5MT0nMCcgeDI9Jzc1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTAnIHgyPSc4MDAnIHkyPSc1MCcvPjxsaW5lIHgxPScwJyB5MT0nMTAwJyB4Mj0nODAwJyB5Mj0nMTAwJy8+PGxpbmUgeDE9JzAnIHkxPScxNTAnIHgyPSc4MDAnIHkyPScxNTAnLz48bGluZSB4MT0nMCcgeTE9JzIwMCcgeDI9JzgwMCcgeTI9JzIwMCcvPjxsaW5lIHgxPScwJyB5MT0nMjUwJyB4Mj0nODAwJyB5Mj0nMjUwJy8+PGxpbmUgeDE9JzAnIHkxPSczMDAnIHgyPSc4MDAnIHkyPSczMDAnLz48bGluZSB4MT0nMCcgeTE9JzM1MCcgeDI9JzgwMCcgeTI9JzM1MCcvPjxsaW5lIHgxPScwJyB5MT0nNDAwJyB4Mj0nODAwJyB5Mj0nNDAwJy8+PGxpbmUgeDE9JzAnIHkxPSc0NTAnIHgyPSc4MDAnIHkyPSc0NTAnLz48bGluZSB4MT0nMCcgeTE9JzUwMCcgeDI9JzgwMCcgeTI9JzUwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTUwJyB4Mj0nODAwJyB5Mj0nNTUwJy8+PGxpbmUgeDE9JzAnIHkxPSc2MDAnIHgyPSc4MDAnIHkyPSc2MDAnLz48bGluZSB4MT0nMCcgeTE9JzY1MCcgeDI9JzgwMCcgeTI9JzY1MCcvPjxsaW5lIHgxPScwJyB5MT0nNzAwJyB4Mj0nODAwJyB5Mj0nNzAwJy8+PGxpbmUgeDE9JzAnIHkxPSc3NTAnIHgyPSc4MDAnIHkyPSc3NTAnLz48L2c+CjxwYXRoIGQ9J00yMjAgNjIwIFYyNjAgaDExMCB2MzAwIGgxNDAgVjI2MCBoMTEwIHYzNjAgeicgZmlsbD0nI0Y3RjdGNScgc3Ryb2tlLXdpZHRoPScyLjUnLz4KPHJlY3QgeD0nMzcwJyB5PScxMjAnIHdpZHRoPSc2MCcgaGVpZ2h0PSc0MDAnIGZpbGw9JyNDRkRDRTMnIGZpbGwtb3BhY2l0eT0nLjYnIHN0cm9rZT0nIzc0N0M4Mycgc3Ryb2tlLXdpZHRoPScxLjUnLz4KPHJlY3QgeD0nMzUwJyB5PSc1MjAnIHdpZHRoPScxMDAnIGhlaWdodD0nNDAnIGZpbGw9JyNDOUNDQ0YnIHN0cm9rZT0nIzc0N0M4MycvPgo8cGF0aCBkPSdNMzMwIDMwMCBoNDAgTTQzMCAzMDAgaDQwJyBzdHJva2U9JyM3NDdDODMnLz4KPGNpcmNsZSBjeD0nMjc1JyBjeT0nNTkwJyByPSc5Jy8+PGNpcmNsZSBjeD0nNTI1JyBjeT0nNTkwJyByPSc5Jy8+CjxnIHN0cm9rZT0nIzMxNTY2Qicgc3Ryb2tlLXdpZHRoPScxLjI1Jz48bGluZSB4MT0nMjIwJyB5MT0nNjgwJyB4Mj0nNTgwJyB5Mj0nNjgwJy8+PGxpbmUgeDE9JzIyMCcgeTE9JzY3MicgeDI9JzIyMCcgeTI9JzY4OCcvPjxsaW5lIHgxPSc1ODAnIHkxPSc2NzInIHgyPSc1ODAnIHkyPSc2ODgnLz48L2c+PHRleHQgeD0nMzUyJyB5PSc3MTUnIGZpbGw9JyMzMTU2NkInIHN0cm9rZT0nbm9uZScgZm9udC1mYW1pbHk9J0hlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTgnIGxldHRlci1zcGFjaW5nPScyJz4xMjAgTU08L3RleHQ+CjxnIHN0cm9rZT0nIzMxNTY2Qicgc3Ryb2tlLXdpZHRoPScxLjI1Jz48bGluZSB4MT0nNjQwJyB5MT0nMjYwJyB4Mj0nNjQwJyB5Mj0nNjIwJy8+PGxpbmUgeDE9JzYzMicgeTE9JzI2MCcgeDI9JzY0OCcgeTI9JzI2MCcvPjxsaW5lIHgxPSc2MzInIHkxPSc2MjAnIHgyPSc2NDgnIHkyPSc2MjAnLz48L2c+PHRleHQgeD0nNjU1JyB5PSc0NDUnIGZpbGw9JyMzMTU2NkInIHN0cm9rZT0nbm9uZScgZm9udC1mYW1pbHk9J0hlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTgnIGxldHRlci1zcGFjaW5nPScyJz4xMTA8L3RleHQ+Cjwvc3ZnPgo=",
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811"
+      ],
+      "name": {
+        "en": "Frameless Balustrade Base Shoe",
+        "tr": "Çerçevesiz Korkuluk Taban Profili",
+        "ar": "قاعدة درابزين زجاجي بدون إطار"
+      },
+      "summary": {
+        "en": "Floor-fixed aluminium channel for cantilevered glass balustrades.",
+        "tr": "Konsol cam korkuluklar için zemine sabitlenen alüminyum kanal.",
+        "ar": "قناة ألومنيوم مثبتة بالأرض للدرابزين الزجاجي المعلّق."
+      },
+      "description": {
+        "en": "Extruded aluminium base shoe with a dry-glaze wedge system — no grout required. Certified with 17.52 and 21.52 laminated glass for line loads up to 1.5 kN/m.",
+        "tr": "Kama sistemli ekstrüde alüminyum taban profili — harç gerektirmez. 17.52 ve 21.52 lamine cam ile 1,5 kN/m’ye kadar hat yükleri için sertifikalıdır.",
+        "ar": "قاعدة ألومنيوم مبثوقة بنظام أسافين جاف — دون حاجة إلى ملاط. معتمدة مع زجاج مصفّح 17.52 و21.52 لأحمال حتى 1.5 كيلونيوتن/م."
+      },
+      "materials": [
+        "aluminium"
+      ],
+      "finishes": [
+        "anodised-silver",
+        "matte-black",
+        "powder-white"
+      ],
+      "glassThicknesses": [
+        16,
+        20
+      ],
+      "specs": [
+        {
+          "key": "material",
+          "value": "EN AW-6063 T6"
+        },
+        {
+          "key": "loadCapacity",
+          "value": "1.5 kN/m"
+        },
+        {
+          "key": "glassThickness",
+          "value": "17.52 / 21.52"
+        },
+        {
+          "key": "length",
+          "value": "3000 / 6000 mm"
+        }
+      ]
+    },
+    {
+      "id": "acc-aluminium-u-channel",
+      "createdAt": "2026-09-23T07:12:00.000Z",
+      "updatedAt": "2026-10-13T07:12:00.000Z",
+      "kind": "accessory",
+      "status": "published",
+      "slug": "aluminium-u-channel",
+      "sku": "VA-PRF-430",
+      "category": "profiles",
+      "featured": false,
+      "images": [
+        "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgODAwJyBmaWxsPSdub25lJyBzdHJva2U9JyMxODE4MTgnIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz4KPHJlY3Qgd2lkdGg9JzgwMCcgaGVpZ2h0PSc4MDAnIGZpbGw9JyNFRUVFRUInIHN0cm9rZT0nbm9uZScvPgo8ZyBzdHJva2U9JyNENkQ4RDknIHN0cm9rZS13aWR0aD0nMSc+PGxpbmUgeDE9JzUwJyB5MT0nMCcgeDI9JzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzEwMCcgeTE9JzAnIHgyPScxMDAnIHkyPSc4MDAnLz48bGluZSB4MT0nMTUwJyB5MT0nMCcgeDI9JzE1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScyMDAnIHkxPScwJyB4Mj0nMjAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzI1MCcgeTE9JzAnIHgyPScyNTAnIHkyPSc4MDAnLz48bGluZSB4MT0nMzAwJyB5MT0nMCcgeDI9JzMwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSczNTAnIHkxPScwJyB4Mj0nMzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzQwMCcgeTE9JzAnIHgyPSc0MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNDUwJyB5MT0nMCcgeDI9JzQ1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc1MDAnIHkxPScwJyB4Mj0nNTAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzU1MCcgeTE9JzAnIHgyPSc1NTAnIHkyPSc4MDAnLz48bGluZSB4MT0nNjAwJyB5MT0nMCcgeDI9JzYwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc2NTAnIHkxPScwJyB4Mj0nNjUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzcwMCcgeTE9JzAnIHgyPSc3MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNzUwJyB5MT0nMCcgeDI9Jzc1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTAnIHgyPSc4MDAnIHkyPSc1MCcvPjxsaW5lIHgxPScwJyB5MT0nMTAwJyB4Mj0nODAwJyB5Mj0nMTAwJy8+PGxpbmUgeDE9JzAnIHkxPScxNTAnIHgyPSc4MDAnIHkyPScxNTAnLz48bGluZSB4MT0nMCcgeTE9JzIwMCcgeDI9JzgwMCcgeTI9JzIwMCcvPjxsaW5lIHgxPScwJyB5MT0nMjUwJyB4Mj0nODAwJyB5Mj0nMjUwJy8+PGxpbmUgeDE9JzAnIHkxPSczMDAnIHgyPSc4MDAnIHkyPSczMDAnLz48bGluZSB4MT0nMCcgeTE9JzM1MCcgeDI9JzgwMCcgeTI9JzM1MCcvPjxsaW5lIHgxPScwJyB5MT0nNDAwJyB4Mj0nODAwJyB5Mj0nNDAwJy8+PGxpbmUgeDE9JzAnIHkxPSc0NTAnIHgyPSc4MDAnIHkyPSc0NTAnLz48bGluZSB4MT0nMCcgeTE9JzUwMCcgeDI9JzgwMCcgeTI9JzUwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTUwJyB4Mj0nODAwJyB5Mj0nNTUwJy8+PGxpbmUgeDE9JzAnIHkxPSc2MDAnIHgyPSc4MDAnIHkyPSc2MDAnLz48bGluZSB4MT0nMCcgeTE9JzY1MCcgeDI9JzgwMCcgeTI9JzY1MCcvPjxsaW5lIHgxPScwJyB5MT0nNzAwJyB4Mj0nODAwJyB5Mj0nNzAwJy8+PGxpbmUgeDE9JzAnIHkxPSc3NTAnIHgyPSc4MDAnIHkyPSc3NTAnLz48L2c+CjxwYXRoIGQ9J00yMjAgNjIwIFYyNjAgaDExMCB2MzAwIGgxNDAgVjI2MCBoMTEwIHYzNjAgeicgZmlsbD0nI0Y3RjdGNScgc3Ryb2tlLXdpZHRoPScyLjUnLz4KPHJlY3QgeD0nMzcwJyB5PScxMjAnIHdpZHRoPSc2MCcgaGVpZ2h0PSc0MDAnIGZpbGw9JyNDRkRDRTMnIGZpbGwtb3BhY2l0eT0nLjYnIHN0cm9rZT0nIzc0N0M4Mycgc3Ryb2tlLXdpZHRoPScxLjUnLz4KPHJlY3QgeD0nMzUwJyB5PSc1MjAnIHdpZHRoPScxMDAnIGhlaWdodD0nNDAnIGZpbGw9JyNDOUNDQ0YnIHN0cm9rZT0nIzc0N0M4MycvPgo8cGF0aCBkPSdNMzMwIDMwMCBoNDAgTTQzMCAzMDAgaDQwJyBzdHJva2U9JyM3NDdDODMnLz4KPGNpcmNsZSBjeD0nMjc1JyBjeT0nNTkwJyByPSc5Jy8+PGNpcmNsZSBjeD0nNTI1JyBjeT0nNTkwJyByPSc5Jy8+CjxnIHN0cm9rZT0nIzMxNTY2Qicgc3Ryb2tlLXdpZHRoPScxLjI1Jz48bGluZSB4MT0nMjIwJyB5MT0nNjgwJyB4Mj0nNTgwJyB5Mj0nNjgwJy8+PGxpbmUgeDE9JzIyMCcgeTE9JzY3MicgeDI9JzIyMCcgeTI9JzY4OCcvPjxsaW5lIHgxPSc1ODAnIHkxPSc2NzInIHgyPSc1ODAnIHkyPSc2ODgnLz48L2c+PHRleHQgeD0nMzUyJyB5PSc3MTUnIGZpbGw9JyMzMTU2NkInIHN0cm9rZT0nbm9uZScgZm9udC1mYW1pbHk9J0hlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTgnIGxldHRlci1zcGFjaW5nPScyJz4xMjAgTU08L3RleHQ+CjxnIHN0cm9rZT0nIzMxNTY2Qicgc3Ryb2tlLXdpZHRoPScxLjI1Jz48bGluZSB4MT0nNjQwJyB5MT0nMjYwJyB4Mj0nNjQwJyB5Mj0nNjIwJy8+PGxpbmUgeDE9JzYzMicgeTE9JzI2MCcgeDI9JzY0OCcgeTI9JzI2MCcvPjxsaW5lIHgxPSc2MzInIHkxPSc2MjAnIHgyPSc2NDgnIHkyPSc2MjAnLz48L2c+PHRleHQgeD0nNjU1JyB5PSc0NDUnIGZpbGw9JyMzMTU2NkInIHN0cm9rZT0nbm9uZScgZm9udC1mYW1pbHk9J0hlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTgnIGxldHRlci1zcGFjaW5nPScyJz4xMTA8L3RleHQ+Cjwvc3ZnPgo=",
+        "https://images.unsplash.com/photo-1497366216548-37526070297c"
+      ],
+      "name": {
+        "en": "Aluminium U-Channel",
+        "tr": "Alüminyum U Profil",
+        "ar": "قناة ألومنيوم U"
+      },
+      "summary": {
+        "en": "Slim floor, wall and ceiling channel for glass partitions.",
+        "tr": "Cam bölmeler için ince zemin, duvar ve tavan profili.",
+        "ar": "قناة رفيعة للأرضية والجدار والسقف للفواصل الزجاجية."
+      },
+      "description": {
+        "en": "A 20 × 20 mm channel that holds fixed glass panels with clip-in gaskets, used in office partitions and shower walk-in panels.",
+        "tr": "Ofis bölmelerinde ve walk-in duş panellerinde kullanılan, sabit camları geçmeli contalarla tutan 20 × 20 mm profil.",
+        "ar": "قناة 20 × 20 مم تثبّت الألواح الزجاجية الثابتة بحشوات قابلة للتركيب، تُستخدم في الفواصل المكتبية وألواح الاستحمام المفتوحة."
+      },
+      "materials": [
+        "aluminium"
+      ],
+      "finishes": [
+        "anodised-silver",
+        "matte-black",
+        "powder-white",
+        "brushed-brass"
+      ],
+      "glassThicknesses": [
+        8,
+        10,
+        12
+      ],
+      "specs": [
+        {
+          "key": "material",
+          "value": "EN AW-6063 T5"
+        },
+        {
+          "key": "length",
+          "value": "3000 mm"
+        },
+        {
+          "key": "glassThickness",
+          "value": "8 – 12 mm"
+        }
+      ]
+    },
+    {
+      "id": "acc-top-hung-sliding-system",
+      "createdAt": "2026-07-25T07:12:00.000Z",
+      "updatedAt": "2026-08-14T07:12:00.000Z",
+      "kind": "accessory",
+      "status": "published",
+      "slug": "top-hung-sliding-system",
+      "sku": "VA-SLD-510",
+      "category": "sliding",
+      "featured": true,
+      "images": [
+        "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgODAwJyBmaWxsPSdub25lJyBzdHJva2U9JyMxODE4MTgnIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz4KPHJlY3Qgd2lkdGg9JzgwMCcgaGVpZ2h0PSc4MDAnIGZpbGw9JyNFRUVFRUInIHN0cm9rZT0nbm9uZScvPgo8ZyBzdHJva2U9JyNENkQ4RDknIHN0cm9rZS13aWR0aD0nMSc+PGxpbmUgeDE9JzUwJyB5MT0nMCcgeDI9JzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzEwMCcgeTE9JzAnIHgyPScxMDAnIHkyPSc4MDAnLz48bGluZSB4MT0nMTUwJyB5MT0nMCcgeDI9JzE1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScyMDAnIHkxPScwJyB4Mj0nMjAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzI1MCcgeTE9JzAnIHgyPScyNTAnIHkyPSc4MDAnLz48bGluZSB4MT0nMzAwJyB5MT0nMCcgeDI9JzMwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSczNTAnIHkxPScwJyB4Mj0nMzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzQwMCcgeTE9JzAnIHgyPSc0MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNDUwJyB5MT0nMCcgeDI9JzQ1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc1MDAnIHkxPScwJyB4Mj0nNTAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzU1MCcgeTE9JzAnIHgyPSc1NTAnIHkyPSc4MDAnLz48bGluZSB4MT0nNjAwJyB5MT0nMCcgeDI9JzYwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc2NTAnIHkxPScwJyB4Mj0nNjUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzcwMCcgeTE9JzAnIHgyPSc3MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNzUwJyB5MT0nMCcgeDI9Jzc1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTAnIHgyPSc4MDAnIHkyPSc1MCcvPjxsaW5lIHgxPScwJyB5MT0nMTAwJyB4Mj0nODAwJyB5Mj0nMTAwJy8+PGxpbmUgeDE9JzAnIHkxPScxNTAnIHgyPSc4MDAnIHkyPScxNTAnLz48bGluZSB4MT0nMCcgeTE9JzIwMCcgeDI9JzgwMCcgeTI9JzIwMCcvPjxsaW5lIHgxPScwJyB5MT0nMjUwJyB4Mj0nODAwJyB5Mj0nMjUwJy8+PGxpbmUgeDE9JzAnIHkxPSczMDAnIHgyPSc4MDAnIHkyPSczMDAnLz48bGluZSB4MT0nMCcgeTE9JzM1MCcgeDI9JzgwMCcgeTI9JzM1MCcvPjxsaW5lIHgxPScwJyB5MT0nNDAwJyB4Mj0nODAwJyB5Mj0nNDAwJy8+PGxpbmUgeDE9JzAnIHkxPSc0NTAnIHgyPSc4MDAnIHkyPSc0NTAnLz48bGluZSB4MT0nMCcgeTE9JzUwMCcgeDI9JzgwMCcgeTI9JzUwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTUwJyB4Mj0nODAwJyB5Mj0nNTUwJy8+PGxpbmUgeDE9JzAnIHkxPSc2MDAnIHgyPSc4MDAnIHkyPSc2MDAnLz48bGluZSB4MT0nMCcgeTE9JzY1MCcgeDI9JzgwMCcgeTI9JzY1MCcvPjxsaW5lIHgxPScwJyB5MT0nNzAwJyB4Mj0nODAwJyB5Mj0nNzAwJy8+PGxpbmUgeDE9JzAnIHkxPSc3NTAnIHgyPSc4MDAnIHkyPSc3NTAnLz48L2c+CjxyZWN0IHg9JzEwMCcgeT0nMTYwJyB3aWR0aD0nNjAwJyBoZWlnaHQ9JzQ0JyBmaWxsPScjRjdGN0Y1JyBzdHJva2Utd2lkdGg9JzIuNScvPgo8bGluZSB4MT0nMTIwJyB5MT0nMTgyJyB4Mj0nNjgwJyB5Mj0nMTgyJyBzdHJva2U9JyM3NDdDODMnIHN0cm9rZS1kYXNoYXJyYXk9JzYgNicvPgo8cmVjdCB4PScyNzAnIHk9JzE5Nicgd2lkdGg9JzQwJyBoZWlnaHQ9JzY0JyBmaWxsPScjRjdGN0Y1Jy8+PHJlY3QgeD0nNDkwJyB5PScxOTYnIHdpZHRoPSc0MCcgaGVpZ2h0PSc2NCcgZmlsbD0nI0Y3RjdGNScvPgo8Y2lyY2xlIGN4PScyOTAnIGN5PScxODInIHI9JzIwJyBmaWxsPScjRjdGN0Y1Jy8+PGNpcmNsZSBjeD0nNTEwJyBjeT0nMTgyJyByPScyMCcgZmlsbD0nI0Y3RjdGNScvPgo8cmVjdCB4PScyMzAnIHk9JzI0MCcgd2lkdGg9JzM0MCcgaGVpZ2h0PSc0NDAnIGZpbGw9JyNDRkRDRTMnIGZpbGwtb3BhY2l0eT0nLjYnIHN0cm9rZT0nIzc0N0M4Mycgc3Ryb2tlLXdpZHRoPScxLjUnLz4KPHJlY3QgeD0nMjUwJyB5PScyNTAnIHdpZHRoPSc4MCcgaGVpZ2h0PSczMCcgZmlsbD0nI0Y3RjdGNScvPjxyZWN0IHg9JzQ3MCcgeT0nMjUwJyB3aWR0aD0nODAnIGhlaWdodD0nMzAnIGZpbGw9JyNGN0Y3RjUnLz4KPHBhdGggZD0nTTYwMCA0NjAgaDgwIG0tMjAgLTE0IGwyMCAxNCAtMjAgMTQnIHN0cm9rZT0nIzMxNTY2QicvPgo8ZyBzdHJva2U9JyMzMTU2NkInIHN0cm9rZS13aWR0aD0nMS4yNSc+PGxpbmUgeDE9JzEwMCcgeTE9JzExMCcgeDI9JzcwMCcgeTI9JzExMCcvPjxsaW5lIHgxPScxMDAnIHkxPScxMDInIHgyPScxMDAnIHkyPScxMTgnLz48bGluZSB4MT0nNzAwJyB5MT0nMTAyJyB4Mj0nNzAwJyB5Mj0nMTE4Jy8+PC9nPjx0ZXh0IHg9JzM0NScgeT0nOTUnIGZpbGw9JyMzMTU2NkInIHN0cm9rZT0nbm9uZScgZm9udC1mYW1pbHk9J0hlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTgnIGxldHRlci1zcGFjaW5nPScyJz4yMDAwIE1NPC90ZXh0Pgo8L3N2Zz4K",
+        "https://images.unsplash.com/photo-1604014237800-1c9102c219da"
+      ],
+      "name": {
+        "en": "Top-Hung Sliding System",
+        "tr": "Üstten Askılı Sürgü Sistemi",
+        "ar": "نظام انزلاق معلّق"
+      },
+      "summary": {
+        "en": "Wall- or ceiling-mounted track for glass doors up to 100 kg.",
+        "tr": "100 kg’a kadar cam kapılar için duvar veya tavana monte ray.",
+        "ar": "سكة مثبتة على الجدار أو السقف لأبواب زجاجية حتى 100 كغ."
+      },
+      "description": {
+        "en": "Anodised aluminium track with sealed-bearing rollers, dual soft-close dampers and a floor guide. Glass fixing by clamp — no drilling required.",
+        "tr": "Kapalı rulmanlı makaralar, çift yavaşlatıcı ve zemin kılavuzlu eloksal alüminyum ray. Cam bağlantısı kıskaçla yapılır — delme gerekmez.",
+        "ar": "سكة ألومنيوم مؤكسد مع بكرات بمحامل محكمة ومخمِّدات إغلاق هادئ مزدوجة ودليل أرضي. يُثبَّت الزجاج بالمشابك — دون ثقب."
+      },
+      "materials": [
+        "aluminium",
+        "stainless-304"
+      ],
+      "finishes": [
+        "anodised-silver",
+        "matte-black"
+      ],
+      "glassThicknesses": [
+        8,
+        10,
+        12
+      ],
+      "specs": [
+        {
+          "key": "loadCapacity",
+          "value": "100 kg"
+        },
+        {
+          "key": "length",
+          "value": "2000 / 3000 mm"
+        },
+        {
+          "key": "glassThickness",
+          "value": "8 – 12 mm"
+        },
+        {
+          "key": "testedCycles",
+          "value": "50,000"
+        }
+      ]
+    },
+    {
+      "id": "acc-exposed-barn-sliding-kit",
+      "createdAt": "2026-10-23T07:12:00.000Z",
+      "updatedAt": "2026-11-12T07:12:00.000Z",
+      "kind": "accessory",
+      "status": "published",
+      "slug": "exposed-barn-sliding-kit",
+      "sku": "VA-SLD-530",
+      "category": "sliding",
+      "featured": false,
+      "images": [
+        "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgODAwJyBmaWxsPSdub25lJyBzdHJva2U9JyMxODE4MTgnIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz4KPHJlY3Qgd2lkdGg9JzgwMCcgaGVpZ2h0PSc4MDAnIGZpbGw9JyNFRUVFRUInIHN0cm9rZT0nbm9uZScvPgo8ZyBzdHJva2U9JyNENkQ4RDknIHN0cm9rZS13aWR0aD0nMSc+PGxpbmUgeDE9JzUwJyB5MT0nMCcgeDI9JzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzEwMCcgeTE9JzAnIHgyPScxMDAnIHkyPSc4MDAnLz48bGluZSB4MT0nMTUwJyB5MT0nMCcgeDI9JzE1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScyMDAnIHkxPScwJyB4Mj0nMjAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzI1MCcgeTE9JzAnIHgyPScyNTAnIHkyPSc4MDAnLz48bGluZSB4MT0nMzAwJyB5MT0nMCcgeDI9JzMwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSczNTAnIHkxPScwJyB4Mj0nMzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzQwMCcgeTE9JzAnIHgyPSc0MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNDUwJyB5MT0nMCcgeDI9JzQ1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc1MDAnIHkxPScwJyB4Mj0nNTAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzU1MCcgeTE9JzAnIHgyPSc1NTAnIHkyPSc4MDAnLz48bGluZSB4MT0nNjAwJyB5MT0nMCcgeDI9JzYwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc2NTAnIHkxPScwJyB4Mj0nNjUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzcwMCcgeTE9JzAnIHgyPSc3MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNzUwJyB5MT0nMCcgeDI9Jzc1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTAnIHgyPSc4MDAnIHkyPSc1MCcvPjxsaW5lIHgxPScwJyB5MT0nMTAwJyB4Mj0nODAwJyB5Mj0nMTAwJy8+PGxpbmUgeDE9JzAnIHkxPScxNTAnIHgyPSc4MDAnIHkyPScxNTAnLz48bGluZSB4MT0nMCcgeTE9JzIwMCcgeDI9JzgwMCcgeTI9JzIwMCcvPjxsaW5lIHgxPScwJyB5MT0nMjUwJyB4Mj0nODAwJyB5Mj0nMjUwJy8+PGxpbmUgeDE9JzAnIHkxPSczMDAnIHgyPSc4MDAnIHkyPSczMDAnLz48bGluZSB4MT0nMCcgeTE9JzM1MCcgeDI9JzgwMCcgeTI9JzM1MCcvPjxsaW5lIHgxPScwJyB5MT0nNDAwJyB4Mj0nODAwJyB5Mj0nNDAwJy8+PGxpbmUgeDE9JzAnIHkxPSc0NTAnIHgyPSc4MDAnIHkyPSc0NTAnLz48bGluZSB4MT0nMCcgeTE9JzUwMCcgeDI9JzgwMCcgeTI9JzUwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTUwJyB4Mj0nODAwJyB5Mj0nNTUwJy8+PGxpbmUgeDE9JzAnIHkxPSc2MDAnIHgyPSc4MDAnIHkyPSc2MDAnLz48bGluZSB4MT0nMCcgeTE9JzY1MCcgeDI9JzgwMCcgeTI9JzY1MCcvPjxsaW5lIHgxPScwJyB5MT0nNzAwJyB4Mj0nODAwJyB5Mj0nNzAwJy8+PGxpbmUgeDE9JzAnIHkxPSc3NTAnIHgyPSc4MDAnIHkyPSc3NTAnLz48L2c+CjxyZWN0IHg9JzEwMCcgeT0nMTYwJyB3aWR0aD0nNjAwJyBoZWlnaHQ9JzQ0JyBmaWxsPScjRjdGN0Y1JyBzdHJva2Utd2lkdGg9JzIuNScvPgo8bGluZSB4MT0nMTIwJyB5MT0nMTgyJyB4Mj0nNjgwJyB5Mj0nMTgyJyBzdHJva2U9JyM3NDdDODMnIHN0cm9rZS1kYXNoYXJyYXk9JzYgNicvPgo8cmVjdCB4PScyNzAnIHk9JzE5Nicgd2lkdGg9JzQwJyBoZWlnaHQ9JzY0JyBmaWxsPScjRjdGN0Y1Jy8+PHJlY3QgeD0nNDkwJyB5PScxOTYnIHdpZHRoPSc0MCcgaGVpZ2h0PSc2NCcgZmlsbD0nI0Y3RjdGNScvPgo8Y2lyY2xlIGN4PScyOTAnIGN5PScxODInIHI9JzIwJyBmaWxsPScjRjdGN0Y1Jy8+PGNpcmNsZSBjeD0nNTEwJyBjeT0nMTgyJyByPScyMCcgZmlsbD0nI0Y3RjdGNScvPgo8cmVjdCB4PScyMzAnIHk9JzI0MCcgd2lkdGg9JzM0MCcgaGVpZ2h0PSc0NDAnIGZpbGw9JyNDRkRDRTMnIGZpbGwtb3BhY2l0eT0nLjYnIHN0cm9rZT0nIzc0N0M4Mycgc3Ryb2tlLXdpZHRoPScxLjUnLz4KPHJlY3QgeD0nMjUwJyB5PScyNTAnIHdpZHRoPSc4MCcgaGVpZ2h0PSczMCcgZmlsbD0nI0Y3RjdGNScvPjxyZWN0IHg9JzQ3MCcgeT0nMjUwJyB3aWR0aD0nODAnIGhlaWdodD0nMzAnIGZpbGw9JyNGN0Y3RjUnLz4KPHBhdGggZD0nTTYwMCA0NjAgaDgwIG0tMjAgLTE0IGwyMCAxNCAtMjAgMTQnIHN0cm9rZT0nIzMxNTY2QicvPgo8ZyBzdHJva2U9JyMzMTU2NkInIHN0cm9rZS13aWR0aD0nMS4yNSc+PGxpbmUgeDE9JzEwMCcgeTE9JzExMCcgeDI9JzcwMCcgeTI9JzExMCcvPjxsaW5lIHgxPScxMDAnIHkxPScxMDInIHgyPScxMDAnIHkyPScxMTgnLz48bGluZSB4MT0nNzAwJyB5MT0nMTAyJyB4Mj0nNzAwJyB5Mj0nMTE4Jy8+PC9nPjx0ZXh0IHg9JzM0NScgeT0nOTUnIGZpbGw9JyMzMTU2NkInIHN0cm9rZT0nbm9uZScgZm9udC1mYW1pbHk9J0hlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTgnIGxldHRlci1zcGFjaW5nPScyJz4yMDAwIE1NPC90ZXh0Pgo8L3N2Zz4K",
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
+      ],
+      "name": {
+        "en": "Exposed Sliding Door Kit",
+        "tr": "Açık Raylı Sürgü Kapı Seti",
+        "ar": "طقم باب منزلق ظاهر"
+      },
+      "summary": {
+        "en": "Architectural flat-bar track with exposed wheels.",
+        "tr": "Açık tekerlekli mimari lama ray.",
+        "ar": "سكة معمارية مسطحة بعجلات ظاهرة."
+      },
+      "description": {
+        "en": "A statement track in solid stainless steel for interior glass doors. Includes stand-off wall brackets, stops and an anti-jump device.",
+        "tr": "İç mekân cam kapıları için masif paslanmaz çelikten iddialı bir ray. Duvar braketleri, stoperler ve atlama önleyici dahildir.",
+        "ar": "سكة لافتة من الستانلس ستيل الصلب للأبواب الزجاجية الداخلية. تشمل حوامل جدارية ومصدّات وأداة منع القفز."
+      },
+      "materials": [
+        "stainless-304"
+      ],
+      "finishes": [
+        "satin-stainless",
+        "matte-black"
+      ],
+      "glassThicknesses": [
+        8,
+        10
+      ],
+      "specs": [
+        {
+          "key": "loadCapacity",
+          "value": "80 kg"
+        },
+        {
+          "key": "length",
+          "value": "2000 mm"
+        },
+        {
+          "key": "glassThickness",
+          "value": "8 – 10 mm"
+        }
+      ]
+    },
+    {
+      "id": "acc-shower-stabiliser-bar",
+      "createdAt": "2026-06-05T07:12:00.000Z",
+      "updatedAt": "2026-06-25T07:12:00.000Z",
+      "kind": "accessory",
+      "status": "published",
+      "slug": "shower-stabiliser-bar",
+      "sku": "VA-SHW-610",
+      "category": "shower-accessories",
+      "featured": false,
+      "images": [
+        "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgODAwJyBmaWxsPSdub25lJyBzdHJva2U9JyMxODE4MTgnIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz4KPHJlY3Qgd2lkdGg9JzgwMCcgaGVpZ2h0PSc4MDAnIGZpbGw9JyNFRUVFRUInIHN0cm9rZT0nbm9uZScvPgo8ZyBzdHJva2U9JyNENkQ4RDknIHN0cm9rZS13aWR0aD0nMSc+PGxpbmUgeDE9JzUwJyB5MT0nMCcgeDI9JzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzEwMCcgeTE9JzAnIHgyPScxMDAnIHkyPSc4MDAnLz48bGluZSB4MT0nMTUwJyB5MT0nMCcgeDI9JzE1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScyMDAnIHkxPScwJyB4Mj0nMjAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzI1MCcgeTE9JzAnIHgyPScyNTAnIHkyPSc4MDAnLz48bGluZSB4MT0nMzAwJyB5MT0nMCcgeDI9JzMwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSczNTAnIHkxPScwJyB4Mj0nMzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzQwMCcgeTE9JzAnIHgyPSc0MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNDUwJyB5MT0nMCcgeDI9JzQ1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc1MDAnIHkxPScwJyB4Mj0nNTAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzU1MCcgeTE9JzAnIHgyPSc1NTAnIHkyPSc4MDAnLz48bGluZSB4MT0nNjAwJyB5MT0nMCcgeDI9JzYwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc2NTAnIHkxPScwJyB4Mj0nNjUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzcwMCcgeTE9JzAnIHgyPSc3MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNzUwJyB5MT0nMCcgeDI9Jzc1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTAnIHgyPSc4MDAnIHkyPSc1MCcvPjxsaW5lIHgxPScwJyB5MT0nMTAwJyB4Mj0nODAwJyB5Mj0nMTAwJy8+PGxpbmUgeDE9JzAnIHkxPScxNTAnIHgyPSc4MDAnIHkyPScxNTAnLz48bGluZSB4MT0nMCcgeTE9JzIwMCcgeDI9JzgwMCcgeTI9JzIwMCcvPjxsaW5lIHgxPScwJyB5MT0nMjUwJyB4Mj0nODAwJyB5Mj0nMjUwJy8+PGxpbmUgeDE9JzAnIHkxPSczMDAnIHgyPSc4MDAnIHkyPSczMDAnLz48bGluZSB4MT0nMCcgeTE9JzM1MCcgeDI9JzgwMCcgeTI9JzM1MCcvPjxsaW5lIHgxPScwJyB5MT0nNDAwJyB4Mj0nODAwJyB5Mj0nNDAwJy8+PGxpbmUgeDE9JzAnIHkxPSc0NTAnIHgyPSc4MDAnIHkyPSc0NTAnLz48bGluZSB4MT0nMCcgeTE9JzUwMCcgeDI9JzgwMCcgeTI9JzUwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTUwJyB4Mj0nODAwJyB5Mj0nNTUwJy8+PGxpbmUgeDE9JzAnIHkxPSc2MDAnIHgyPSc4MDAnIHkyPSc2MDAnLz48bGluZSB4MT0nMCcgeTE9JzY1MCcgeDI9JzgwMCcgeTI9JzY1MCcvPjxsaW5lIHgxPScwJyB5MT0nNzAwJyB4Mj0nODAwJyB5Mj0nNzAwJy8+PGxpbmUgeDE9JzAnIHkxPSc3NTAnIHgyPSc4MDAnIHkyPSc3NTAnLz48L2c+CjxyZWN0IHg9JzEwMCcgeT0nMTIwJyB3aWR0aD0nNDAnIGhlaWdodD0nNTYwJyBmaWxsPScjRjdGN0Y1Jy8+CjxyZWN0IHg9JzU2MCcgeT0nMTIwJyB3aWR0aD0nNDAnIGhlaWdodD0nNTYwJyBmaWxsPScjQ0ZEQ0UzJyBmaWxsLW9wYWNpdHk9Jy42JyBzdHJva2U9JyM3NDdDODMnIHN0cm9rZS13aWR0aD0nMS41Jy8+CjxyZWN0IHg9JzE0MCcgeT0nMzAwJyB3aWR0aD0nNDIwJyBoZWlnaHQ9JzIyJyByeD0nMTEnIGZpbGw9JyNGN0Y3RjUnLz4KPHJlY3QgeD0nMTQwJyB5PScyODYnIHdpZHRoPSczNicgaGVpZ2h0PSc1MCcgZmlsbD0nI0Y3RjdGNScvPgo8cmVjdCB4PSc1MzAnIHk9JzI4Micgd2lkdGg9JzYwJyBoZWlnaHQ9JzU4JyByeD0nNCcgZmlsbD0nI0Y3RjdGNScvPgo8Y2lyY2xlIGN4PScxNTgnIGN5PSczMTEnIHI9JzYnLz4KPGcgc3Ryb2tlPScjMzE1NjZCJyBzdHJva2Utd2lkdGg9JzEuMjUnPjxsaW5lIHgxPScxNDAnIHkxPSc0MjAnIHgyPSc1NjAnIHkyPSc0MjAnLz48bGluZSB4MT0nMTQwJyB5MT0nNDEyJyB4Mj0nMTQwJyB5Mj0nNDI4Jy8+PGxpbmUgeDE9JzU2MCcgeTE9JzQxMicgeDI9JzU2MCcgeTI9JzQyOCcvPjwvZz48dGV4dCB4PSczMDAnIHk9JzQ1NScgZmlsbD0nIzMxNTY2Qicgc3Ryb2tlPSdub25lJyBmb250LWZhbWlseT0nSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZicgZm9udC1zaXplPScxOCcgbGV0dGVyLXNwYWNpbmc9JzInPjEwMDAgTU08L3RleHQ+CjxnIHN0cm9rZT0nIzMxNTY2Qicgc3Ryb2tlLXdpZHRoPScxLjI1Jz48bGluZSB4MT0nNjcwJyB5MT0nMTIwJyB4Mj0nNjcwJyB5Mj0nNjgwJy8+PGxpbmUgeDE9JzY2MicgeTE9JzEyMCcgeDI9JzY3OCcgeTI9JzEyMCcvPjxsaW5lIHgxPSc2NjInIHkxPSc2ODAnIHgyPSc2NzgnIHkyPSc2ODAnLz48L2c+PHRleHQgeD0nNjg0JyB5PSc0MDUnIGZpbGw9JyMzMTU2NkInIHN0cm9rZT0nbm9uZScgZm9udC1mYW1pbHk9J0hlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTgnIGxldHRlci1zcGFjaW5nPScyJz444oCTMTA8L3RleHQ+Cjwvc3ZnPgo=",
+        "https://images.unsplash.com/photo-1620626011761-996317b8d101"
+      ],
+      "name": {
+        "en": "Shower Stabiliser Bar",
+        "tr": "Duş Destek Barı",
+        "ar": "قضيب تثبيت الاستحمام"
+      },
+      "summary": {
+        "en": "Wall-to-glass support bar, cut to length on site.",
+        "tr": "Sahada ölçüye kesilen duvar-cam destek barı.",
+        "ar": "قضيب دعم جدار-زجاج يُقص حسب الطول في الموقع."
+      },
+      "description": {
+        "en": "Round or square Ø19 mm bar with a pivoting glass clamp and wall flange, keeping fixed panels rigid in walk-in showers.",
+        "tr": "Döner cam kıskacı ve duvar flanşına sahip yuvarlak veya kare Ø19 mm bar; walk-in duşlarda sabit panelleri sağlam tutar.",
+        "ar": "قضيب دائري أو مربع بقطر 19 مم مع مشبك زجاج دوّار وشفة جدارية، يحافظ على صلابة الألواح الثابتة في الاستحمام المفتوح."
+      },
+      "materials": [
+        "stainless-304",
+        "brass"
+      ],
+      "finishes": [
+        "satin-stainless",
+        "polished-chrome",
+        "matte-black",
+        "brushed-brass"
+      ],
+      "glassThicknesses": [
+        8,
+        10
+      ],
+      "specs": [
+        {
+          "key": "length",
+          "value": "1000 mm"
+        },
+        {
+          "key": "glassThickness",
+          "value": "8 – 10 mm"
+        },
+        {
+          "key": "material",
+          "value": "AISI 304"
+        }
+      ]
+    },
+    {
+      "id": "acc-magnetic-seal-profile",
+      "createdAt": "2026-10-03T07:12:00.000Z",
+      "updatedAt": "2026-10-23T07:12:00.000Z",
+      "kind": "accessory",
+      "status": "published",
+      "slug": "magnetic-seal-profile",
+      "sku": "VA-SHW-640",
+      "category": "shower-accessories",
+      "featured": false,
+      "images": [
+        "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgODAwJyBmaWxsPSdub25lJyBzdHJva2U9JyMxODE4MTgnIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz4KPHJlY3Qgd2lkdGg9JzgwMCcgaGVpZ2h0PSc4MDAnIGZpbGw9JyNFRUVFRUInIHN0cm9rZT0nbm9uZScvPgo8ZyBzdHJva2U9JyNENkQ4RDknIHN0cm9rZS13aWR0aD0nMSc+PGxpbmUgeDE9JzUwJyB5MT0nMCcgeDI9JzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzEwMCcgeTE9JzAnIHgyPScxMDAnIHkyPSc4MDAnLz48bGluZSB4MT0nMTUwJyB5MT0nMCcgeDI9JzE1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScyMDAnIHkxPScwJyB4Mj0nMjAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzI1MCcgeTE9JzAnIHgyPScyNTAnIHkyPSc4MDAnLz48bGluZSB4MT0nMzAwJyB5MT0nMCcgeDI9JzMwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSczNTAnIHkxPScwJyB4Mj0nMzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzQwMCcgeTE9JzAnIHgyPSc0MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNDUwJyB5MT0nMCcgeDI9JzQ1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc1MDAnIHkxPScwJyB4Mj0nNTAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzU1MCcgeTE9JzAnIHgyPSc1NTAnIHkyPSc4MDAnLz48bGluZSB4MT0nNjAwJyB5MT0nMCcgeDI9JzYwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc2NTAnIHkxPScwJyB4Mj0nNjUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzcwMCcgeTE9JzAnIHgyPSc3MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNzUwJyB5MT0nMCcgeDI9Jzc1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTAnIHgyPSc4MDAnIHkyPSc1MCcvPjxsaW5lIHgxPScwJyB5MT0nMTAwJyB4Mj0nODAwJyB5Mj0nMTAwJy8+PGxpbmUgeDE9JzAnIHkxPScxNTAnIHgyPSc4MDAnIHkyPScxNTAnLz48bGluZSB4MT0nMCcgeTE9JzIwMCcgeDI9JzgwMCcgeTI9JzIwMCcvPjxsaW5lIHgxPScwJyB5MT0nMjUwJyB4Mj0nODAwJyB5Mj0nMjUwJy8+PGxpbmUgeDE9JzAnIHkxPSczMDAnIHgyPSc4MDAnIHkyPSczMDAnLz48bGluZSB4MT0nMCcgeTE9JzM1MCcgeDI9JzgwMCcgeTI9JzM1MCcvPjxsaW5lIHgxPScwJyB5MT0nNDAwJyB4Mj0nODAwJyB5Mj0nNDAwJy8+PGxpbmUgeDE9JzAnIHkxPSc0NTAnIHgyPSc4MDAnIHkyPSc0NTAnLz48bGluZSB4MT0nMCcgeTE9JzUwMCcgeDI9JzgwMCcgeTI9JzUwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTUwJyB4Mj0nODAwJyB5Mj0nNTUwJy8+PGxpbmUgeDE9JzAnIHkxPSc2MDAnIHgyPSc4MDAnIHkyPSc2MDAnLz48bGluZSB4MT0nMCcgeTE9JzY1MCcgeDI9JzgwMCcgeTI9JzY1MCcvPjxsaW5lIHgxPScwJyB5MT0nNzAwJyB4Mj0nODAwJyB5Mj0nNzAwJy8+PGxpbmUgeDE9JzAnIHkxPSc3NTAnIHgyPSc4MDAnIHkyPSc3NTAnLz48L2c+CjxyZWN0IHg9JzEwMCcgeT0nMTIwJyB3aWR0aD0nNDAnIGhlaWdodD0nNTYwJyBmaWxsPScjRjdGN0Y1Jy8+CjxyZWN0IHg9JzU2MCcgeT0nMTIwJyB3aWR0aD0nNDAnIGhlaWdodD0nNTYwJyBmaWxsPScjQ0ZEQ0UzJyBmaWxsLW9wYWNpdHk9Jy42JyBzdHJva2U9JyM3NDdDODMnIHN0cm9rZS13aWR0aD0nMS41Jy8+CjxyZWN0IHg9JzE0MCcgeT0nMzAwJyB3aWR0aD0nNDIwJyBoZWlnaHQ9JzIyJyByeD0nMTEnIGZpbGw9JyNGN0Y3RjUnLz4KPHJlY3QgeD0nMTQwJyB5PScyODYnIHdpZHRoPSczNicgaGVpZ2h0PSc1MCcgZmlsbD0nI0Y3RjdGNScvPgo8cmVjdCB4PSc1MzAnIHk9JzI4Micgd2lkdGg9JzYwJyBoZWlnaHQ9JzU4JyByeD0nNCcgZmlsbD0nI0Y3RjdGNScvPgo8Y2lyY2xlIGN4PScxNTgnIGN5PSczMTEnIHI9JzYnLz4KPGcgc3Ryb2tlPScjMzE1NjZCJyBzdHJva2Utd2lkdGg9JzEuMjUnPjxsaW5lIHgxPScxNDAnIHkxPSc0MjAnIHgyPSc1NjAnIHkyPSc0MjAnLz48bGluZSB4MT0nMTQwJyB5MT0nNDEyJyB4Mj0nMTQwJyB5Mj0nNDI4Jy8+PGxpbmUgeDE9JzU2MCcgeTE9JzQxMicgeDI9JzU2MCcgeTI9JzQyOCcvPjwvZz48dGV4dCB4PSczMDAnIHk9JzQ1NScgZmlsbD0nIzMxNTY2Qicgc3Ryb2tlPSdub25lJyBmb250LWZhbWlseT0nSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZicgZm9udC1zaXplPScxOCcgbGV0dGVyLXNwYWNpbmc9JzInPjEwMDAgTU08L3RleHQ+CjxnIHN0cm9rZT0nIzMxNTY2Qicgc3Ryb2tlLXdpZHRoPScxLjI1Jz48bGluZSB4MT0nNjcwJyB5MT0nMTIwJyB4Mj0nNjcwJyB5Mj0nNjgwJy8+PGxpbmUgeDE9JzY2MicgeTE9JzEyMCcgeDI9JzY3OCcgeTI9JzEyMCcvPjxsaW5lIHgxPSc2NjInIHkxPSc2ODAnIHgyPSc2NzgnIHkyPSc2ODAnLz48L2c+PHRleHQgeD0nNjg0JyB5PSc0MDUnIGZpbGw9JyMzMTU2NkInIHN0cm9rZT0nbm9uZScgZm9udC1mYW1pbHk9J0hlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTgnIGxldHRlci1zcGFjaW5nPScyJz444oCTMTA8L3RleHQ+Cjwvc3ZnPgo=",
+        "https://images.unsplash.com/photo-1584622650111-993a426fbf0a"
+      ],
+      "name": {
+        "en": "Magnetic Seal Profile Set",
+        "tr": "Mıknatıslı Fitil Seti",
+        "ar": "طقم موانع تسرّب مغناطيسية"
+      },
+      "summary": {
+        "en": "Clear PVC seals with magnetic closing for 180° and 90° doors.",
+        "tr": "180° ve 90° kapılar için mıknatıslı şeffaf PVC fitiller.",
+        "ar": "موانع تسرّب PVC شفافة بإغلاق مغناطيسي لأبواب 180° و90°."
+      },
+      "description": {
+        "en": "Co-extruded clear seals with integrated magnets and drip-deflector bottom seals, supplied in 2200 mm lengths.",
+        "tr": "Entegre mıknatıslı ve damlalıklı alt fitilli, 2200 mm boyda ko-ekstrüde şeffaf fitiller.",
+        "ar": "موانع تسرّب شفافة مبثوقة مع مغناطيس مدمج وموانع سفلية لصرف الماء، بطول 2200 مم."
+      },
+      "materials": [
+        "aluminium"
+      ],
+      "finishes": [
+        "anodised-silver"
+      ],
+      "glassThicknesses": [
+        8,
+        10
+      ],
+      "specs": [
+        {
+          "key": "length",
+          "value": "2200 mm"
+        },
+        {
+          "key": "glassThickness",
+          "value": "8 / 10 mm"
+        }
+      ]
+    },
+    {
+      "id": "acc-four-arm-spider-fitting",
+      "createdAt": "2026-08-24T07:12:00.000Z",
+      "updatedAt": "2026-09-13T07:12:00.000Z",
+      "kind": "accessory",
+      "status": "published",
+      "slug": "four-arm-spider-fitting",
+      "sku": "VA-MNT-710",
+      "category": "mounting",
+      "featured": false,
+      "images": [
+        "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgODAwJyBmaWxsPSdub25lJyBzdHJva2U9JyMxODE4MTgnIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz4KPHJlY3Qgd2lkdGg9JzgwMCcgaGVpZ2h0PSc4MDAnIGZpbGw9JyNFRUVFRUInIHN0cm9rZT0nbm9uZScvPgo8ZyBzdHJva2U9JyNENkQ4RDknIHN0cm9rZS13aWR0aD0nMSc+PGxpbmUgeDE9JzUwJyB5MT0nMCcgeDI9JzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzEwMCcgeTE9JzAnIHgyPScxMDAnIHkyPSc4MDAnLz48bGluZSB4MT0nMTUwJyB5MT0nMCcgeDI9JzE1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScyMDAnIHkxPScwJyB4Mj0nMjAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzI1MCcgeTE9JzAnIHgyPScyNTAnIHkyPSc4MDAnLz48bGluZSB4MT0nMzAwJyB5MT0nMCcgeDI9JzMwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSczNTAnIHkxPScwJyB4Mj0nMzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzQwMCcgeTE9JzAnIHgyPSc0MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNDUwJyB5MT0nMCcgeDI9JzQ1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc1MDAnIHkxPScwJyB4Mj0nNTAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzU1MCcgeTE9JzAnIHgyPSc1NTAnIHkyPSc4MDAnLz48bGluZSB4MT0nNjAwJyB5MT0nMCcgeDI9JzYwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc2NTAnIHkxPScwJyB4Mj0nNjUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzcwMCcgeTE9JzAnIHgyPSc3MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNzUwJyB5MT0nMCcgeDI9Jzc1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTAnIHgyPSc4MDAnIHkyPSc1MCcvPjxsaW5lIHgxPScwJyB5MT0nMTAwJyB4Mj0nODAwJyB5Mj0nMTAwJy8+PGxpbmUgeDE9JzAnIHkxPScxNTAnIHgyPSc4MDAnIHkyPScxNTAnLz48bGluZSB4MT0nMCcgeTE9JzIwMCcgeDI9JzgwMCcgeTI9JzIwMCcvPjxsaW5lIHgxPScwJyB5MT0nMjUwJyB4Mj0nODAwJyB5Mj0nMjUwJy8+PGxpbmUgeDE9JzAnIHkxPSczMDAnIHgyPSc4MDAnIHkyPSczMDAnLz48bGluZSB4MT0nMCcgeTE9JzM1MCcgeDI9JzgwMCcgeTI9JzM1MCcvPjxsaW5lIHgxPScwJyB5MT0nNDAwJyB4Mj0nODAwJyB5Mj0nNDAwJy8+PGxpbmUgeDE9JzAnIHkxPSc0NTAnIHgyPSc4MDAnIHkyPSc0NTAnLz48bGluZSB4MT0nMCcgeTE9JzUwMCcgeDI9JzgwMCcgeTI9JzUwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTUwJyB4Mj0nODAwJyB5Mj0nNTUwJy8+PGxpbmUgeDE9JzAnIHkxPSc2MDAnIHgyPSc4MDAnIHkyPSc2MDAnLz48bGluZSB4MT0nMCcgeTE9JzY1MCcgeDI9JzgwMCcgeTI9JzY1MCcvPjxsaW5lIHgxPScwJyB5MT0nNzAwJyB4Mj0nODAwJyB5Mj0nNzAwJy8+PGxpbmUgeDE9JzAnIHkxPSc3NTAnIHgyPSc4MDAnIHkyPSc3NTAnLz48L2c+CjxyZWN0IHg9JzE3MCcgeT0nMTcwJyB3aWR0aD0nNDYwJyBoZWlnaHQ9JzQ2MCcgZmlsbD0nI0NGRENFMycgZmlsbC1vcGFjaXR5PScuNicgc3Ryb2tlPScjNzQ3QzgzJyBzdHJva2Utd2lkdGg9JzEuNScvPgo8cGF0aCBkPSdNNDAwIDQwMCBMMjYwIDI2MCBNNDAwIDQwMCBMNTQwIDI2MCBNNDAwIDQwMCBMMjYwIDU0MCBNNDAwIDQwMCBMNTQwIDU0MCcgc3Ryb2tlLXdpZHRoPScxNicvPgo8cGF0aCBkPSdNNDAwIDQwMCBMMjYwIDI2MCBNNDAwIDQwMCBMNTQwIDI2MCBNNDAwIDQwMCBMMjYwIDU0MCBNNDAwIDQwMCBMNTQwIDU0MCcgc3Ryb2tlLXdpZHRoPScxMicgc3Ryb2tlPScjRjdGN0Y1Jy8+CjxjaXJjbGUgY3g9JzQwMCcgY3k9JzQwMCcgcj0nMzgnIGZpbGw9JyNGN0Y3RjUnLz48Y2lyY2xlIGN4PSc0MDAnIGN5PSc0MDAnIHI9JzE2Jy8+CjxjaXJjbGUgY3g9JzI2MCcgY3k9JzI2MCcgcj0nMjInIGZpbGw9JyNGN0Y3RjUnLz48Y2lyY2xlIGN4PSc1NDAnIGN5PScyNjAnIHI9JzIyJyBmaWxsPScjRjdGN0Y1Jy8+PGNpcmNsZSBjeD0nMjYwJyBjeT0nNTQwJyByPScyMicgZmlsbD0nI0Y3RjdGNScvPjxjaXJjbGUgY3g9JzU0MCcgY3k9JzU0MCcgcj0nMjInIGZpbGw9JyNGN0Y3RjUnLz4KPGNpcmNsZSBjeD0nMjYwJyBjeT0nMjYwJyByPSc4Jy8+PGNpcmNsZSBjeD0nNTQwJyBjeT0nMjYwJyByPSc4Jy8+PGNpcmNsZSBjeD0nMjYwJyBjeT0nNTQwJyByPSc4Jy8+PGNpcmNsZSBjeD0nNTQwJyBjeT0nNTQwJyByPSc4Jy8+CjxnIHN0cm9rZT0nIzMxNTY2Qicgc3Ryb2tlLXdpZHRoPScxLjI1Jz48bGluZSB4MT0nMjYwJyB5MT0nNjkwJyB4Mj0nNTQwJyB5Mj0nNjkwJy8+PGxpbmUgeDE9JzI2MCcgeTE9JzY4MicgeDI9JzI2MCcgeTI9JzY5OCcvPjxsaW5lIHgxPSc1NDAnIHkxPSc2ODInIHgyPSc1NDAnIHkyPSc2OTgnLz48L2c+PHRleHQgeD0nMzUyJyB5PSc3MjUnIGZpbGw9JyMzMTU2NkInIHN0cm9rZT0nbm9uZScgZm9udC1mYW1pbHk9J0hlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTgnIGxldHRlci1zcGFjaW5nPScyJz4yODAgTU08L3RleHQ+Cjwvc3ZnPgo=",
+        "https://images.unsplash.com/photo-1487958449943-2429e8be8625"
+      ],
+      "name": {
+        "en": "Four-Arm Spider Fitting",
+        "tr": "Dört Kollu Örümcek Bağlantı",
+        "ar": "وصلة عنكبوتية رباعية"
+      },
+      "summary": {
+        "en": "Point-fixing system for structural glass facades and canopies.",
+        "tr": "Yapısal cam cepheler ve sundurmalar için nokta tutucu sistem.",
+        "ar": "نظام تثبيت نقطي للواجهات الزجاجية الإنشائية والمظلات."
+      },
+      "description": {
+        "en": "Cast duplex stainless spider with articulated countersunk bolts that allow the glass to flex under wind load. Engineered per project with structural calculations.",
+        "tr": "Rüzgâr yükü altında camın esnemesine izin veren mafsallı havşa cıvatalı, döküm dubleks paslanmaz örümcek. Proje bazında statik hesaplarla tasarlanır.",
+        "ar": "وصلة عنكبوتية مصبوبة من الستانلس الدوبلكس مع براغٍ مفصلية غاطسة تسمح للزجاج بالانثناء تحت حمل الرياح. تُصمَّم لكل مشروع مع حسابات إنشائية."
+      },
+      "materials": [
+        "stainless-316"
+      ],
+      "finishes": [
+        "satin-stainless"
+      ],
+      "glassThicknesses": [
+        12,
+        16,
+        20
+      ],
+      "specs": [
+        {
+          "key": "material",
+          "value": "AISI 316 / 2205"
+        },
+        {
+          "key": "glassThickness",
+          "value": "12 – 25 mm"
+        },
+        {
+          "key": "loadCapacity",
+          "value": "≈ 3.0 kN"
+        }
+      ]
+    },
+    {
+      "id": "acc-glass-standoff-fixing",
+      "createdAt": "2026-11-02T07:12:00.000Z",
+      "updatedAt": "2026-11-22T07:12:00.000Z",
+      "kind": "accessory",
+      "status": "published",
+      "slug": "glass-standoff-fixing",
+      "sku": "VA-MNT-730",
+      "category": "mounting",
+      "featured": false,
+      "images": [
+        "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgODAwJyBmaWxsPSdub25lJyBzdHJva2U9JyMxODE4MTgnIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz4KPHJlY3Qgd2lkdGg9JzgwMCcgaGVpZ2h0PSc4MDAnIGZpbGw9JyNFRUVFRUInIHN0cm9rZT0nbm9uZScvPgo8ZyBzdHJva2U9JyNENkQ4RDknIHN0cm9rZS13aWR0aD0nMSc+PGxpbmUgeDE9JzUwJyB5MT0nMCcgeDI9JzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzEwMCcgeTE9JzAnIHgyPScxMDAnIHkyPSc4MDAnLz48bGluZSB4MT0nMTUwJyB5MT0nMCcgeDI9JzE1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScyMDAnIHkxPScwJyB4Mj0nMjAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzI1MCcgeTE9JzAnIHgyPScyNTAnIHkyPSc4MDAnLz48bGluZSB4MT0nMzAwJyB5MT0nMCcgeDI9JzMwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSczNTAnIHkxPScwJyB4Mj0nMzUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzQwMCcgeTE9JzAnIHgyPSc0MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNDUwJyB5MT0nMCcgeDI9JzQ1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc1MDAnIHkxPScwJyB4Mj0nNTAwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzU1MCcgeTE9JzAnIHgyPSc1NTAnIHkyPSc4MDAnLz48bGluZSB4MT0nNjAwJyB5MT0nMCcgeDI9JzYwMCcgeTI9JzgwMCcvPjxsaW5lIHgxPSc2NTAnIHkxPScwJyB4Mj0nNjUwJyB5Mj0nODAwJy8+PGxpbmUgeDE9JzcwMCcgeTE9JzAnIHgyPSc3MDAnIHkyPSc4MDAnLz48bGluZSB4MT0nNzUwJyB5MT0nMCcgeDI9Jzc1MCcgeTI9JzgwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTAnIHgyPSc4MDAnIHkyPSc1MCcvPjxsaW5lIHgxPScwJyB5MT0nMTAwJyB4Mj0nODAwJyB5Mj0nMTAwJy8+PGxpbmUgeDE9JzAnIHkxPScxNTAnIHgyPSc4MDAnIHkyPScxNTAnLz48bGluZSB4MT0nMCcgeTE9JzIwMCcgeDI9JzgwMCcgeTI9JzIwMCcvPjxsaW5lIHgxPScwJyB5MT0nMjUwJyB4Mj0nODAwJyB5Mj0nMjUwJy8+PGxpbmUgeDE9JzAnIHkxPSczMDAnIHgyPSc4MDAnIHkyPSczMDAnLz48bGluZSB4MT0nMCcgeTE9JzM1MCcgeDI9JzgwMCcgeTI9JzM1MCcvPjxsaW5lIHgxPScwJyB5MT0nNDAwJyB4Mj0nODAwJyB5Mj0nNDAwJy8+PGxpbmUgeDE9JzAnIHkxPSc0NTAnIHgyPSc4MDAnIHkyPSc0NTAnLz48bGluZSB4MT0nMCcgeTE9JzUwMCcgeDI9JzgwMCcgeTI9JzUwMCcvPjxsaW5lIHgxPScwJyB5MT0nNTUwJyB4Mj0nODAwJyB5Mj0nNTUwJy8+PGxpbmUgeDE9JzAnIHkxPSc2MDAnIHgyPSc4MDAnIHkyPSc2MDAnLz48bGluZSB4MT0nMCcgeTE9JzY1MCcgeDI9JzgwMCcgeTI9JzY1MCcvPjxsaW5lIHgxPScwJyB5MT0nNzAwJyB4Mj0nODAwJyB5Mj0nNzAwJy8+PGxpbmUgeDE9JzAnIHkxPSc3NTAnIHgyPSc4MDAnIHkyPSc3NTAnLz48L2c+CjxyZWN0IHg9JzE3MCcgeT0nMTcwJyB3aWR0aD0nNDYwJyBoZWlnaHQ9JzQ2MCcgZmlsbD0nI0NGRENFMycgZmlsbC1vcGFjaXR5PScuNicgc3Ryb2tlPScjNzQ3QzgzJyBzdHJva2Utd2lkdGg9JzEuNScvPgo8cGF0aCBkPSdNNDAwIDQwMCBMMjYwIDI2MCBNNDAwIDQwMCBMNTQwIDI2MCBNNDAwIDQwMCBMMjYwIDU0MCBNNDAwIDQwMCBMNTQwIDU0MCcgc3Ryb2tlLXdpZHRoPScxNicvPgo8cGF0aCBkPSdNNDAwIDQwMCBMMjYwIDI2MCBNNDAwIDQwMCBMNTQwIDI2MCBNNDAwIDQwMCBMMjYwIDU0MCBNNDAwIDQwMCBMNTQwIDU0MCcgc3Ryb2tlLXdpZHRoPScxMicgc3Ryb2tlPScjRjdGN0Y1Jy8+CjxjaXJjbGUgY3g9JzQwMCcgY3k9JzQwMCcgcj0nMzgnIGZpbGw9JyNGN0Y3RjUnLz48Y2lyY2xlIGN4PSc0MDAnIGN5PSc0MDAnIHI9JzE2Jy8+CjxjaXJjbGUgY3g9JzI2MCcgY3k9JzI2MCcgcj0nMjInIGZpbGw9JyNGN0Y3RjUnLz48Y2lyY2xlIGN4PSc1NDAnIGN5PScyNjAnIHI9JzIyJyBmaWxsPScjRjdGN0Y1Jy8+PGNpcmNsZSBjeD0nMjYwJyBjeT0nNTQwJyByPScyMicgZmlsbD0nI0Y3RjdGNScvPjxjaXJjbGUgY3g9JzU0MCcgY3k9JzU0MCcgcj0nMjInIGZpbGw9JyNGN0Y3RjUnLz4KPGNpcmNsZSBjeD0nMjYwJyBjeT0nMjYwJyByPSc4Jy8+PGNpcmNsZSBjeD0nNTQwJyBjeT0nMjYwJyByPSc4Jy8+PGNpcmNsZSBjeD0nMjYwJyBjeT0nNTQwJyByPSc4Jy8+PGNpcmNsZSBjeD0nNTQwJyBjeT0nNTQwJyByPSc4Jy8+CjxnIHN0cm9rZT0nIzMxNTY2Qicgc3Ryb2tlLXdpZHRoPScxLjI1Jz48bGluZSB4MT0nMjYwJyB5MT0nNjkwJyB4Mj0nNTQwJyB5Mj0nNjkwJy8+PGxpbmUgeDE9JzI2MCcgeTE9JzY4MicgeDI9JzI2MCcgeTI9JzY5OCcvPjxsaW5lIHgxPSc1NDAnIHkxPSc2ODInIHgyPSc1NDAnIHkyPSc2OTgnLz48L2c+PHRleHQgeD0nMzUyJyB5PSc3MjUnIGZpbGw9JyMzMTU2NkInIHN0cm9rZT0nbm9uZScgZm9udC1mYW1pbHk9J0hlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTgnIGxldHRlci1zcGFjaW5nPScyJz4yODAgTU08L3RleHQ+Cjwvc3ZnPgo=",
+        "https://images.unsplash.com/photo-1524758631624-e2822e304c36"
+      ],
+      "name": {
+        "en": "Glass Stand-Off Fixing",
+        "tr": "Cam Mesafe Tutucu",
+        "ar": "مثبت مسافة للزجاج"
+      },
+      "summary": {
+        "en": "Wall stand-offs for glass signage, cladding and balustrade panels.",
+        "tr": "Cam tabela, kaplama ve korkuluk panelleri için duvar mesafe tutucuları.",
+        "ar": "مثبتات مسافة جدارية للافتات الزجاجية والتكسية وألواح الدرابزين."
+      },
+      "description": {
+        "en": "Ø25 – 50 mm stand-offs in 20 – 60 mm projections. For side-fixed balustrades choose the heavy-duty Ø50 version with load certification.",
+        "tr": "20 – 60 mm çıkıntılı Ø25 – 50 mm mesafe tutucular. Yandan sabitlemeli korkuluklar için yük sertifikalı ağır hizmet Ø50 versiyonunu seçin.",
+        "ar": "مثبتات بقطر 25 – 50 مم وببروز 20 – 60 مم. للدرابزين المثبّت جانبيًا اختر النسخة الثقيلة بقطر 50 مم المعتمدة للأحمال."
+      },
+      "materials": [
+        "stainless-304",
+        "stainless-316"
+      ],
+      "finishes": [
+        "satin-stainless",
+        "polished-chrome",
+        "matte-black"
+      ],
+      "glassThicknesses": [
+        6,
+        8,
+        10,
+        12,
+        16,
+        20
+      ],
+      "specs": [
+        {
+          "key": "material",
+          "value": "AISI 304 / 316"
+        },
+        {
+          "key": "glassThickness",
+          "value": "6 – 21.5 mm"
+        }
+      ]
+    }
+  ],
+  "services": [
+    {
+      "id": "srv-manufacturing",
+      "createdAt": "2026-08-14T07:12:00.000Z",
+      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "slug": "custom-glass-manufacturing",
+      "icon": "factory",
+      "order": 1,
+      "status": "published",
+      "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158",
+      "name": {
+        "en": "Custom Glass Manufacturing",
+        "tr": "Özel Cam Üretimi",
+        "ar": "تصنيع الزجاج حسب الطلب"
+      },
+      "summary": {
+        "en": "Tempered, laminated and insulated glass produced to your exact specification.",
+        "tr": "Şartnamenize birebir uygun temperli, lamine ve ısıcam üretimi.",
+        "ar": "زجاج مقسّى ومصفّح وعازل يُنتج وفق مواصفاتك بدقة."
+      },
+      "description": {
+        "en": "Our production lines handle everything from a single tempered pane to thousands of square metres of insulated facade units. Every order is planned by our engineering team, produced in-house and checked against your drawings before dispatch.",
+        "tr": "Üretim hatlarımız tek bir temperli camdan binlerce metrekarelik cephe ısıcam ünitesine kadar her işi üstlenir. Her sipariş mühendislik ekibimizce planlanır, tesisimizde üretilir ve sevkiyattan önce çizimlerinize göre kontrol edilir.",
+        "ar": "تتولى خطوط إنتاجنا كل شيء من لوح مقسّى واحد إلى آلاف الأمتار المربعة من وحدات الواجهات العازلة. يخطط فريقنا الهندسي لكل طلب، ويُنتج داخل منشأتنا ويُفحص وفق مخططاتك قبل الشحن."
+      },
+      "capabilities": [
+        {
+          "en": "Horizontal tempering up to 3210 × 6000 mm",
+          "tr": "3210 × 6000 mm’ye kadar yatay temperleme",
+          "ar": "تقسية أفقية حتى 3210 × 6000 مم"
+        },
+        {
+          "en": "PVB and SGP lamination",
+          "tr": "PVB ve SGP laminasyon",
+          "ar": "تصفيح PVB وSGP"
+        },
+        {
+          "en": "Double and triple insulated units",
+          "tr": "Çift ve üçlü ısıcam üniteleri",
+          "ar": "وحدات عازلة مزدوجة وثلاثية"
+        },
+        {
+          "en": "Heat-soak testing to EN 14179",
+          "tr": "EN 14179’a göre heat-soak testi",
+          "ar": "اختبار النقع الحراري وفق EN 14179"
+        }
+      ]
+    },
+    {
+      "id": "srv-processing",
+      "createdAt": "2026-08-14T07:12:00.000Z",
+      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "slug": "glass-cutting-and-processing",
+      "icon": "scissors",
+      "order": 2,
+      "status": "published",
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64",
+      "name": {
+        "en": "Glass Cutting & Processing",
+        "tr": "Cam Kesim ve İşleme",
+        "ar": "قص الزجاج ومعالجته"
+      },
+      "summary": {
+        "en": "CNC cutting, edging, drilling and notching with ±0.5 mm tolerance.",
+        "tr": "±0,5 mm toleransla CNC kesim, rodaj, delme ve kertik açma.",
+        "ar": "قص وتشطيب حواف وثقب وتجويف بتقنية CNC بدقة ±0.5 مم."
+      },
+      "description": {
+        "en": "Automated cutting tables, CNC machining centres and waterjet cutting allow complex shapes, cut-outs and edge profiles. Ideal for fabricators, furniture makers and contractors who need processed glass ready to install.",
+        "tr": "Otomatik kesim masaları, CNC işleme merkezleri ve su jeti kesim; karmaşık şekiller, oyuklar ve kenar profilleri sağlar. Montaja hazır işlenmiş cama ihtiyaç duyan imalatçılar, mobilyacılar ve müteahhitler için idealdir.",
+        "ar": "تتيح طاولات القص الآلية ومراكز التشغيل CNC والقص بالماء أشكالًا معقدة وفتحات وملامح حواف. مثالية للمصنّعين وصانعي الأثاث والمقاولين الذين يحتاجون زجاجًا معالجًا جاهزًا للتركيب."
+      },
+      "capabilities": [
+        {
+          "en": "CNC edging: flat, pencil, bevel, mitre",
+          "tr": "CNC rodaj: düz, yuvarlak, bizote, gönye",
+          "ar": "تشطيب حواف CNC: مستقيم، مدوّر، مشطوف، مائل"
+        },
+        {
+          "en": "Waterjet shapes and cut-outs",
+          "tr": "Su jeti ile şekil ve oyuklar",
+          "ar": "أشكال وفتحات بالقص المائي"
+        },
+        {
+          "en": "Drilling and hardware notches",
+          "tr": "Delme ve aksesuar kertikleri",
+          "ar": "ثقب وتجاويف للإكسسوارات"
+        },
+        {
+          "en": "Sandblasting and digital printing",
+          "tr": "Kumlama ve dijital baskı",
+          "ar": "السفع الرملي والطباعة الرقمية"
+        }
+      ]
+    },
+    {
+      "id": "srv-installation",
+      "createdAt": "2026-08-14T07:12:00.000Z",
+      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "slug": "installation",
+      "icon": "hard-hat",
+      "order": 3,
+      "status": "published",
+      "image": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e",
+      "name": {
+        "en": "Installation",
+        "tr": "Montaj",
+        "ar": "التركيب"
+      },
+      "summary": {
+        "en": "Certified in-house teams for residential, commercial and high-rise work.",
+        "tr": "Konut, ticari ve yüksek yapılar için sertifikalı kendi montaj ekiplerimiz.",
+        "ar": "فرق داخلية معتمدة للأعمال السكنية والتجارية والأبراج."
+      },
+      "description": {
+        "en": "From shower enclosures to structural glass walls, our installers work to manufacturer guidelines and health and safety standards. Vacuum lifters, cranes and access equipment are managed by our own logistics team.",
+        "tr": "Duşakabinlerden yapısal cam duvarlara kadar montajcılarımız üretici talimatlarına ve iş sağlığı ve güvenliği standartlarına göre çalışır. Vakum kaldırıcılar, vinçler ve erişim ekipmanları kendi lojistik ekibimizce yönetilir.",
+        "ar": "من كبائن الاستحمام إلى الجدران الزجاجية الإنشائية، يعمل فنيّو التركيب لدينا وفق تعليمات المصنّعين ومعايير الصحة والسلامة. ويدير فريق الخدمات اللوجستية لدينا رافعات الشفط والرافعات ومعدات الوصول."
+      },
+      "capabilities": [
+        {
+          "en": "Laser site survey and measurement",
+          "tr": "Lazerle keşif ve ölçüm",
+          "ar": "معاينة وقياس الموقع بالليزر"
+        },
+        {
+          "en": "Structural and point-fixed glazing",
+          "tr": "Yapısal ve nokta tutucu cam montajı",
+          "ar": "تزجيج إنشائي ونقطي"
+        },
+        {
+          "en": "Balustrades, partitions and showers",
+          "tr": "Korkuluk, bölme ve duşakabinler",
+          "ar": "الدرابزين والفواصل وكبائن الاستحمام"
+        },
+        {
+          "en": "Aftercare and maintenance",
+          "tr": "Satış sonrası bakım",
+          "ar": "خدمة ما بعد البيع والصيانة"
+        }
+      ]
+    },
+    {
+      "id": "srv-architectural",
+      "createdAt": "2026-08-14T07:12:00.000Z",
+      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "slug": "architectural-glass-solutions",
+      "icon": "building",
+      "order": 4,
+      "status": "published",
+      "image": "https://images.unsplash.com/photo-1487958449943-2429e8be8625",
+      "name": {
+        "en": "Architectural Glass Solutions",
+        "tr": "Mimari Cam Çözümleri",
+        "ar": "حلول الزجاج المعماري"
+      },
+      "summary": {
+        "en": "Facades, skylights, canopies and structural glass engineered per project.",
+        "tr": "Projeye özel tasarlanan cepheler, ışıklıklar, sundurmalar ve yapısal cam.",
+        "ar": "واجهات ومناور ومظلات وزجاج إنشائي مصمّم لكل مشروع."
+      },
+      "description": {
+        "en": "We partner with architects and facade consultants from concept stage, providing glass build-ups, performance calculations, samples and mock-ups — then supply and install the complete system.",
+        "tr": "Konsept aşamasından itibaren mimarlar ve cephe danışmanlarıyla birlikte çalışır; cam kompozisyonları, performans hesapları, numuneler ve maketler sunar — ardından sistemin tamamını tedarik edip monte ederiz.",
+        "ar": "نتعاون مع المعماريين واستشاريي الواجهات منذ مرحلة الفكرة، فنقدّم تركيبات الزجاج وحسابات الأداء والعينات والنماذج — ثم نورّد النظام كاملًا ونركّبه."
+      },
+      "capabilities": [
+        {
+          "en": "Glass build-up and performance calculations",
+          "tr": "Cam kompozisyonu ve performans hesapları",
+          "ar": "تركيبات الزجاج وحسابات الأداء"
+        },
+        {
+          "en": "Structural glass fins and beams",
+          "tr": "Yapısal cam kanatlar ve kirişler",
+          "ar": "زعانف وعوارض زجاجية إنشائية"
+        },
+        {
+          "en": "Skylights and walk-on glass",
+          "tr": "Işıklıklar ve üzerinde yürünebilen cam",
+          "ar": "المناور والأرضيات الزجاجية"
+        },
+        {
+          "en": "Visual mock-ups and samples",
+          "tr": "Görsel maket ve numuneler",
+          "ar": "نماذج بصرية وعينات"
+        }
+      ]
+    },
+    {
+      "id": "srv-consultation",
+      "createdAt": "2026-08-14T07:12:00.000Z",
+      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "slug": "technical-consultation",
+      "icon": "compass",
+      "order": 5,
+      "status": "published",
+      "image": "https://images.unsplash.com/photo-1503387762-592deb58ef4e",
+      "name": {
+        "en": "Technical Consultation",
+        "tr": "Teknik Danışmanlık",
+        "ar": "الاستشارات الفنية"
+      },
+      "summary": {
+        "en": "Specification support, load calculations and compliance advice.",
+        "tr": "Şartname desteği, yük hesapları ve mevzuat danışmanlığı.",
+        "ar": "دعم المواصفات وحسابات الأحمال والمشورة في الامتثال."
+      },
+      "description": {
+        "en": "Not sure which glass you need? Our engineers help you choose the right build-up for safety, thermal, acoustic and aesthetic requirements, and prepare the documentation your project needs for approval.",
+        "tr": "Hangi cama ihtiyacınız olduğundan emin değil misiniz? Mühendislerimiz güvenlik, ısı, akustik ve estetik gereksinimler için doğru kompozisyonu seçmenize yardımcı olur ve projenizin onayı için gerekli belgeleri hazırlar.",
+        "ar": "لست متأكدًا من نوع الزجاج الذي تحتاجه؟ يساعدك مهندسونا على اختيار التركيبة المناسبة لمتطلبات السلامة والعزل الحراري والصوتي والجمالية، ويُعدّون الوثائق التي يحتاجها مشروعك للموافقة."
+      },
+      "capabilities": [
+        {
+          "en": "Glass thickness and load calculations",
+          "tr": "Cam kalınlığı ve yük hesapları",
+          "ar": "حسابات سماكة الزجاج والأحمال"
+        },
+        {
+          "en": "Thermal and acoustic simulations",
+          "tr": "Isı ve akustik simülasyonlar",
+          "ar": "محاكاة حرارية وصوتية"
+        },
+        {
+          "en": "Standards and code compliance",
+          "tr": "Standart ve yönetmelik uyumu",
+          "ar": "الامتثال للمعايير والأنظمة"
+        },
+        {
+          "en": "Shop drawings and technical submittals",
+          "tr": "İmalat çizimleri ve teknik dosyalar",
+          "ar": "مخططات تنفيذية وملفات فنية"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "prj-levent-office-tower",
+      "createdAt": "2026-10-13T07:12:00.000Z",
+      "updatedAt": "2026-11-02T07:12:00.000Z",
+      "status": "published",
+      "slug": "levent-office-tower",
+      "category": "office",
+      "featured": true,
+      "year": 2024,
+      "client": "Arkon Yapı",
+      "area": "18,400 m²",
+      "cover": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab",
+      "gallery": [
+        "https://images.unsplash.com/photo-1511818966892-d7d671e672a2",
+        "https://images.unsplash.com/photo-1462826303086-329426d1aef5",
+        "https://images.unsplash.com/photo-1497366216548-37526070297c"
+      ],
+      "products": [
+        "solar-control-glazing",
+        "laminated-safety-glass",
+        "clear-tempered-safety-glass"
+      ],
+      "title": {
+        "en": "Levent Office Tower",
+        "tr": "Levent Ofis Kulesi",
+        "ar": "برج ليفنت للمكاتب"
+      },
+      "location": {
+        "en": "Istanbul, Türkiye",
+        "tr": "İstanbul, Türkiye",
+        "ar": "إسطنبول، تركيا"
+      },
+      "summary": {
+        "en": "A 32-storey unitised curtain wall with solar-control insulated glass.",
+        "tr": "Güneş kontrollü ısıcamlı, 32 katlı modüler giydirme cephe.",
+        "ar": "جدار ستائري معياري من 32 طابقًا بزجاج عازل للتحكم الشمسي."
+      },
+      "description": {
+        "en": "We supplied and installed 18,400 m² of solar-control insulated units for a Grade-A office tower in Levent. Heat-soaked outer panes, a neutral appearance and a g-value of 0.28 kept the interiors bright without overheating. Ground-floor lobbies feature 6-metre laminated low-iron fins.",
+        "tr": "Levent’teki A sınıfı bir ofis kulesi için 18.400 m² güneş kontrollü ısıcam ünitesi tedarik edip monte ettik. Heat-soak uygulanmış dış camlar, nötr görünüm ve 0,28 g değeri iç mekânları aşırı ısınmadan aydınlık tuttu. Zemin kat lobilerinde 6 metrelik lamine ekstra şeffaf cam kanatlar yer alıyor.",
+        "ar": "ورّدنا وركّبنا 18,400 م² من وحدات الزجاج العازل للتحكم الشمسي لبرج مكاتب من الفئة الأولى في ليفنت. حافظت الألواح الخارجية المعالجة بالنقع الحراري والمظهر المحايد وقيمة g البالغة 0.28 على إضاءة الداخل دون ارتفاع الحرارة. وتتميّز ردهات الطابق الأرضي بزعانف زجاجية مصفّحة منخفضة الحديد بطول 6 أمتار."
+      },
+      "materials": [
+        {
+          "en": "Solar-control IGU 8T/16Ar/8.8",
+          "tr": "Güneş kontrollü ısıcam 8T/16Ar/8.8",
+          "ar": "زجاج عازل للتحكم الشمسي 8T/16Ar/8.8"
+        },
+        {
+          "en": "Low-iron laminated glass fins",
+          "tr": "Ekstra şeffaf lamine cam kanatlar",
+          "ar": "زعانف زجاج مصفّح منخفض الحديد"
+        },
+        {
+          "en": "Heat-soak tested outer panes",
+          "tr": "Heat-soak testli dış camlar",
+          "ar": "ألواح خارجية مختبرة بالنقع الحراري"
+        }
+      ]
+    },
+    {
+      "id": "prj-bodrum-cliff-villa",
+      "createdAt": "2026-08-14T07:12:00.000Z",
+      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "status": "published",
+      "slug": "bodrum-cliff-villa",
+      "category": "residential",
+      "featured": true,
+      "year": 2023,
+      "client": "",
+      "area": "640 m²",
+      "cover": "https://images.unsplash.com/photo-1613490493576-7fde63acd811",
+      "gallery": [
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750",
+        "https://images.unsplash.com/photo-1600573472592-401b489a3cdc",
+        "https://images.unsplash.com/photo-1604014237800-1c9102c219da"
+      ],
+      "products": [
+        "structural-sgp-laminated-glass",
+        "double-glazed-low-e-unit",
+        "low-iron-tempered-glass"
+      ],
+      "title": {
+        "en": "Cliffside Villa",
+        "tr": "Yalıkavak Villası",
+        "ar": "فيلا على المنحدر"
+      },
+      "location": {
+        "en": "Bodrum, Türkiye",
+        "tr": "Bodrum, Türkiye",
+        "ar": "بودروم، تركيا"
+      },
+      "summary": {
+        "en": "Frameless balustrades and floor-to-ceiling sliding glass facing the Aegean.",
+        "tr": "Ege’ye bakan çerçevesiz korkuluklar ve tavana kadar sürgülü camlar.",
+        "ar": "درابزين بدون إطار وزجاج منزلق من الأرض للسقف يطل على بحر إيجه."
+      },
+      "description": {
+        "en": "Low-iron SGP balustrades on a concealed base shoe frame the sea view from every terrace, while 3.2-metre sliding Low-E units open the living spaces to the pool. All glass was specified for coastal wind loads and salt exposure.",
+        "tr": "Gizli taban profilindeki ekstra şeffaf SGP korkuluklar her terastan deniz manzarasını çerçeveliyor; 3,2 metrelik sürgülü Low-E üniteler yaşam alanlarını havuza açıyor. Tüm camlar kıyı rüzgâr yükleri ve tuza maruziyet için seçildi.",
+        "ar": "يؤطّر الدرابزين المصنوع من زجاج SGP منخفض الحديد على قاعدة مخفية إطلالة البحر من كل شرفة، بينما تفتح وحدات Low-E المنزلقة بارتفاع 3.2 أمتار مساحات المعيشة على المسبح. تم اختيار كل الزجاج لتحمّل رياح الساحل والتعرّض للملح."
+      },
+      "materials": [
+        {
+          "en": "SGP laminated low-iron balustrades",
+          "tr": "SGP lamine ekstra şeffaf korkuluklar",
+          "ar": "درابزين SGP مصفّح منخفض الحديد"
+        },
+        {
+          "en": "Low-E sliding units, 3.2 m",
+          "tr": "3,2 m Low-E sürgülü üniteler",
+          "ar": "وحدات Low-E منزلقة بارتفاع 3.2 م"
+        },
+        {
+          "en": "Marine-grade 316 hardware",
+          "tr": "Deniz sınıfı 316 donanım",
+          "ar": "إكسسوارات بحرية 316"
+        }
+      ]
+    },
+    {
+      "id": "prj-maslak-tech-campus",
+      "createdAt": "2026-05-26T07:12:00.000Z",
+      "updatedAt": "2026-06-15T07:12:00.000Z",
+      "status": "published",
+      "slug": "maslak-tech-campus",
+      "category": "office",
+      "featured": true,
+      "year": 2023,
+      "client": "Nova Teknoloji",
+      "area": "2,150 m²",
+      "cover": "https://images.unsplash.com/photo-1497366811353-6870744d04b2",
+      "gallery": [
+        "https://images.unsplash.com/photo-1524758631624-e2822e304c36",
+        "https://images.unsplash.com/photo-1497215728101-856f4ea42174",
+        "https://images.unsplash.com/photo-1497366216548-37526070297c"
+      ],
+      "products": [
+        "acoustic-laminated-glass",
+        "fluted-glass",
+        "digital-printed-glass"
+      ],
+      "title": {
+        "en": "Tech Campus Interiors",
+        "tr": "Teknoloji Kampüsü İç Mekânları",
+        "ar": "التصميم الداخلي لحرم تقني"
+      },
+      "location": {
+        "en": "Maslak, Istanbul",
+        "tr": "Maslak, İstanbul",
+        "ar": "مسلك، إسطنبول"
+      },
+      "summary": {
+        "en": "Acoustic glass partitions and fluted meeting rooms across four floors.",
+        "tr": "Dört katta akustik cam bölmeler ve fluted cam toplantı odaları.",
+        "ar": "فواصل زجاجية عازلة للصوت وغرف اجتماعات من الزجاج المضلّع على أربعة طوابق."
+      },
+      "description": {
+        "en": "An open, light-filled workplace needed privacy where it mattered. We installed acoustic laminated partitions rated Rw 42 dB around meeting rooms, fluted glass in focus booths and digitally printed manifestation strips.",
+        "tr": "Açık ve aydınlık bir çalışma ortamı, gereken yerlerde mahremiyete ihtiyaç duyuyordu. Toplantı odalarının çevresine Rw 42 dB akustik lamine bölmeler, odak kabinlerine fluted cam ve dijital baskılı işaretleme bantları uyguladık.",
+        "ar": "احتاجت بيئة العمل المفتوحة والمضيئة إلى الخصوصية حيث يلزم. ركّبنا فواصل مصفّحة عازلة للصوت بتصنيف Rw 42 ديسيبل حول غرف الاجتماعات، وزجاجًا مضلّعًا في كبائن التركيز، وأشرطة تحذيرية مطبوعة رقميًا."
+      },
+      "materials": [
+        {
+          "en": "Acoustic laminated partitions, Rw 42 dB",
+          "tr": "Rw 42 dB akustik lamine bölmeler",
+          "ar": "فواصل مصفّحة عازلة للصوت Rw 42"
+        },
+        {
+          "en": "Fluted low-iron glass",
+          "tr": "Ekstra şeffaf fluted cam",
+          "ar": "زجاج مضلّع منخفض الحديد"
+        },
+        {
+          "en": "Digitally printed manifestation",
+          "tr": "Dijital baskılı işaretleme",
+          "ar": "علامات تحذيرية مطبوعة رقميًا"
+        }
+      ]
+    },
+    {
+      "id": "prj-bosphorus-residence",
+      "createdAt": "2026-09-13T07:12:00.000Z",
+      "updatedAt": "2026-10-03T07:12:00.000Z",
+      "status": "published",
+      "slug": "bosphorus-residence",
+      "category": "residential",
+      "featured": true,
+      "year": 2024,
+      "client": "",
+      "area": "410 m²",
+      "cover": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+      "gallery": [
+        "https://images.unsplash.com/photo-1600585154526-990dced4db0d",
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
+        "https://images.unsplash.com/photo-1600585152220-90363fe7e115"
+      ],
+      "products": [
+        "triple-glazed-unit",
+        "back-painted-glass",
+        "frameless-shower-screen"
+      ],
+      "title": {
+        "en": "Bosphorus Residence",
+        "tr": "Boğaz Konutu",
+        "ar": "منزل على البوسفور"
+      },
+      "location": {
+        "en": "Bebek, Istanbul",
+        "tr": "Bebek, İstanbul",
+        "ar": "بيبك، إسطنبول"
+      },
+      "summary": {
+        "en": "Full glazing package for a contemporary family home.",
+        "tr": "Çağdaş bir aile evi için eksiksiz cam paketi.",
+        "ar": "حزمة تزجيج كاملة لمنزل عائلي معاصر."
+      },
+      "description": {
+        "en": "Triple-glazed windows and corner glazing, back-painted kitchen splashbacks, frameless showers and mirrors — all produced and installed by Vitrea in a coordinated 10-week programme.",
+        "tr": "Üçlü ısıcam pencereler ve köşe camları, arkası boyalı mutfak tezgah araları, çerçevesiz duşlar ve aynalar — tümü Vitrea tarafından koordineli 10 haftalık bir programla üretildi ve monte edildi.",
+        "ar": "نوافذ وزوايا بزجاج ثلاثي، وخلفيات مطابخ مطلية، وكبائن استحمام بدون إطار ومرايا — كلها من إنتاج وتركيب فيتريا ضمن برنامج منسّق مدته 10 أسابيع."
+      },
+      "materials": [
+        {
+          "en": "Triple-glazed corner windows",
+          "tr": "Üçlü ısıcam köşe pencereleri",
+          "ar": "نوافذ زاوية بزجاج ثلاثي"
+        },
+        {
+          "en": "Back-painted glass splashbacks",
+          "tr": "Arkası boyalı cam tezgah araları",
+          "ar": "خلفيات مطبخ من الزجاج المطلي"
+        },
+        {
+          "en": "Frameless shower enclosures",
+          "tr": "Çerçevesiz duşakabinler",
+          "ar": "كبائن استحمام بدون إطار"
+        }
+      ]
+    },
+    {
+      "id": "prj-galata-boutique-hotel",
+      "createdAt": "2026-07-15T07:12:00.000Z",
+      "updatedAt": "2026-08-04T07:12:00.000Z",
+      "status": "published",
+      "slug": "galata-boutique-hotel",
+      "category": "interior",
+      "featured": true,
+      "year": 2022,
+      "client": "Karaköy Hospitality",
+      "area": "860 m²",
+      "cover": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a",
+      "gallery": [
+        "https://images.unsplash.com/photo-1600566752355-35792bedcfea",
+        "https://images.unsplash.com/photo-1564540583246-934409427776",
+        "https://images.unsplash.com/photo-1620626011761-996317b8d101"
+      ],
+      "products": [
+        "frameless-shower-screen",
+        "silver-mirror",
+        "antique-mirror"
+      ],
+      "title": {
+        "en": "Galata Boutique Hotel",
+        "tr": "Galata Butik Otel",
+        "ar": "فندق غلطة البوتيك"
+      },
+      "location": {
+        "en": "Galata, Istanbul",
+        "tr": "Galata, İstanbul",
+        "ar": "غلطة، إسطنبول"
+      },
+      "summary": {
+        "en": "48 guest bathrooms with frameless showers and bespoke mirrors.",
+        "tr": "48 misafir banyosunda çerçevesiz duşlar ve özel aynalar.",
+        "ar": "48 حمامًا للضيوف بكبائن استحمام بدون إطار ومرايا مخصّصة."
+      },
+      "description": {
+        "en": "Working room by room inside an occupied listed building, our team installed 48 frameless shower enclosures with brushed-brass hardware and shaped vanity mirrors, plus antique mirror cladding for the lobby bar.",
+        "tr": "Kısmen faaliyette olan tescilli bir binada oda oda çalışan ekibimiz, fırçalanmış pirinç donanımlı 48 çerçevesiz duşakabin ve şekilli lavabo aynaları ile lobi barı için antik ayna kaplama uyguladı.",
+        "ar": "عمل فريقنا غرفةً غرفة داخل مبنى تاريخي مشغول، فركّب 48 كابينة استحمام بدون إطار مع إكسسوارات من النحاس المصقول ومرايا مغاسل مشكّلة، إضافة إلى تكسية بالمرايا العتيقة لبار الردهة."
+      },
+      "materials": [
+        {
+          "en": "10 mm low-iron shower glass",
+          "tr": "10 mm ekstra şeffaf duş camı",
+          "ar": "زجاج استحمام منخفض الحديد 10 مم"
+        },
+        {
+          "en": "Brushed-brass hinges and clamps",
+          "tr": "Fırçalanmış pirinç menteşe ve kıskaçlar",
+          "ar": "مفصلات ومشابك من النحاس المصقول"
+        },
+        {
+          "en": "Shaped and antique mirrors",
+          "tr": "Şekilli ve antik aynalar",
+          "ar": "مرايا مشكّلة وعتيقة"
+        }
+      ]
+    },
+    {
+      "id": "prj-atasehir-retail-atrium",
+      "createdAt": "2026-03-27T07:12:00.000Z",
+      "updatedAt": "2026-04-16T07:12:00.000Z",
+      "status": "published",
+      "slug": "atasehir-retail-atrium",
+      "category": "commercial",
+      "featured": false,
+      "year": 2022,
+      "client": "Merkez Gayrimenkul",
+      "area": "3,200 m²",
+      "cover": "https://images.unsplash.com/photo-1487958449943-2429e8be8625",
+      "gallery": [
+        "https://images.unsplash.com/photo-1460574283810-2aab119d8511",
+        "https://images.unsplash.com/photo-1431576901776-e539bd916ba2",
+        "https://images.unsplash.com/photo-1479839672679-a46483c0e7c8"
+      ],
+      "products": [
+        "laminated-safety-glass",
+        "structural-sgp-laminated-glass",
+        "bent-curved-glass"
+      ],
+      "title": {
+        "en": "Retail Atrium & Skylight",
+        "tr": "Alışveriş Merkezi Atriyumu",
+        "ar": "ردهة ومنور مركز تجاري"
+      },
+      "location": {
+        "en": "Ataşehir, Istanbul",
+        "tr": "Ataşehir, İstanbul",
+        "ar": "أتاشهير، إسطنبول"
+      },
+      "summary": {
+        "en": "A 1,100 m² laminated skylight and curved glass balustrades.",
+        "tr": "1.100 m² lamine ışıklık ve kavisli cam korkuluklar.",
+        "ar": "منور مصفّح بمساحة 1,100 م² ودرابزين زجاجي منحنٍ."
+      },
+      "description": {
+        "en": "The atrium roof uses fritted laminated insulated units to control glare, while curved SGP balustrades follow the sweep of each gallery level. Installation was completed at night to keep the centre open.",
+        "tr": "Atriyum çatısında kamaşmayı kontrol eden seramik baskılı lamine ısıcam üniteler kullanıldı; kavisli SGP korkuluklar her galeri katının kıvrımını takip ediyor. Merkezin açık kalması için montaj gece yapıldı.",
+        "ar": "استخدم سقف الردهة وحدات عازلة مصفّحة بطباعة خزفية للتحكم في الوهج، بينما يتبع الدرابزين المنحني من زجاج SGP انحناء كل طابق. وتم التركيب ليلًا لإبقاء المركز مفتوحًا."
+      },
+      "materials": [
+        {
+          "en": "Fritted laminated skylight units",
+          "tr": "Seramik baskılı lamine ışıklık üniteleri",
+          "ar": "وحدات منور مصفّحة بطباعة خزفية"
+        },
+        {
+          "en": "Curved SGP balustrades",
+          "tr": "Kavisli SGP korkuluklar",
+          "ar": "درابزين SGP منحنٍ"
+        }
+      ]
+    },
+    {
+      "id": "prj-forest-house",
+      "createdAt": "2026-11-12T07:12:00.000Z",
+      "updatedAt": "2026-12-02T07:12:00.000Z",
+      "status": "published",
+      "slug": "forest-house",
+      "category": "residential",
+      "featured": false,
+      "year": 2025,
+      "client": "",
+      "area": "290 m²",
+      "cover": "https://images.unsplash.com/photo-1600607688969-a5bfcd646154",
+      "gallery": [
+        "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3",
+        "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea",
+        "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6"
+      ],
+      "products": [
+        "triple-glazed-unit",
+        "structural-sgp-laminated-glass"
+      ],
+      "title": {
+        "en": "Forest House",
+        "tr": "Orman Evi",
+        "ar": "بيت الغابة"
+      },
+      "location": {
+        "en": "Sarıyer, Istanbul",
+        "tr": "Sarıyer, İstanbul",
+        "ar": "صارِيَر، إسطنبول"
+      },
+      "summary": {
+        "en": "Triple glazing and a glass stair in a timber-framed home.",
+        "tr": "Ahşap karkas bir evde üçlü ısıcam ve cam merdiven.",
+        "ar": "زجاج ثلاثي ودرج زجاجي في منزل بهيكل خشبي."
+      },
+      "description": {
+        "en": "Large triple-glazed openings bring the surrounding forest inside while meeting near-passive-house performance. A frameless SGP balustrade lines the open timber stair.",
+        "tr": "Büyük üçlü ısıcam açıklıklar, pasif eve yakın performansı karşılarken çevredeki ormanı içeri taşıyor. Açık ahşap merdiveni çerçevesiz bir SGP korkuluk çevreliyor.",
+        "ar": "تُدخل الفتحات الكبيرة بالزجاج الثلاثي الغابة المحيطة إلى الداخل مع تحقيق أداء قريب من البيوت السلبية. ويحاذي درابزين SGP بدون إطار الدرج الخشبي المفتوح."
+      },
+      "materials": [
+        {
+          "en": "Triple-glazed units, U 0.6",
+          "tr": "Üçlü ısıcam, U 0,6",
+          "ar": "زجاج ثلاثي بقيمة U 0.6"
+        },
+        {
+          "en": "Frameless stair balustrade",
+          "tr": "Çerçevesiz merdiven korkuluğu",
+          "ar": "درابزين درج بدون إطار"
+        }
+      ]
+    },
+    {
+      "id": "prj-nisantasi-apartment",
+      "createdAt": "2026-09-28T07:12:00.000Z",
+      "updatedAt": "2026-10-18T07:12:00.000Z",
+      "status": "published",
+      "slug": "nisantasi-apartment",
+      "category": "interior",
+      "featured": false,
+      "year": 2024,
+      "client": "Studio Ada",
+      "area": "180 m²",
+      "cover": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6",
+      "gallery": [
+        "https://images.unsplash.com/photo-1618220179428-22790b461013",
+        "https://images.unsplash.com/photo-1507089947368-19c1da9775ae",
+        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7"
+      ],
+      "products": [
+        "fluted-glass",
+        "antique-mirror",
+        "back-painted-glass"
+      ],
+      "title": {
+        "en": "Nişantaşı Apartment",
+        "tr": "Nişantaşı Dairesi",
+        "ar": "شقة نيشانتاشي"
+      },
+      "location": {
+        "en": "Nişantaşı, Istanbul",
+        "tr": "Nişantaşı, İstanbul",
+        "ar": "نيشانتاشي، إسطنبول"
+      },
+      "summary": {
+        "en": "Fluted glass screens and mirrored joinery for a 1920s apartment.",
+        "tr": "1920’lerden kalma bir daire için fluted cam paravanlar ve aynalı mobilyalar.",
+        "ar": "حواجز من الزجاج المضلّع ونجارة بالمرايا لشقة من عشرينيات القرن الماضي."
+      },
+      "description": {
+        "en": "Working with the interior designers at Studio Ada, we produced fluted glass screens in black steel frames, antique mirror panels and a back-painted kitchen wall that respect the building’s original character.",
+        "tr": "Studio Ada iç mimarlarıyla birlikte, binanın özgün karakterine saygı duyan siyah çelik çerçeveli fluted cam paravanlar, antik ayna panelleri ve arkası boyalı bir mutfak duvarı ürettik.",
+        "ar": "بالتعاون مع مصممي Studio Ada، أنتجنا حواجز من الزجاج المضلّع بإطارات فولاذية سوداء، وألواح مرايا عتيقة، وجدار مطبخ من الزجاج المطلي تحترم الطابع الأصلي للمبنى."
+      },
+      "materials": [
+        {
+          "en": "Fluted glass in steel frames",
+          "tr": "Çelik çerçevede fluted cam",
+          "ar": "زجاج مضلّع في إطارات فولاذية"
+        },
+        {
+          "en": "Antique mirror panels",
+          "tr": "Antik ayna panelleri",
+          "ar": "ألواح مرايا عتيقة"
+        },
+        {
+          "en": "Back-painted kitchen wall",
+          "tr": "Arkası boyalı mutfak duvarı",
+          "ar": "جدار مطبخ من الزجاج المطلي"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-1",
+      "group": "products",
+      "question": {
+        "en": "What is the difference between tempered and laminated glass?",
+        "tr": "Temperli cam ile lamine cam arasındaki fark nedir?",
+        "ar": "ما الفرق بين الزجاج المقسّى والزجاج المصفّح؟"
+      },
+      "answer": {
+        "en": "Tempered glass is heat-treated to be four to five times stronger and breaks into small blunt pieces. Laminated glass bonds two or more panes with an interlayer, so fragments stay in place when broken. For overhead glazing and balustrades we usually combine both: tempered laminated glass.",
+        "tr": "Temperli cam ısıl işlemle dört-beş kat dayanıklı hâle getirilir ve küçük, keskin olmayan parçalara ayrılır. Lamine cam iki veya daha fazla camı bir ara katmanla birleştirir; kırıldığında parçalar yerinde kalır. Tavan camları ve korkuluklarda genellikle ikisini birlikte kullanırız: temperli lamine cam.",
+        "ar": "يُعالَج الزجاج المقسّى حراريًا ليصبح أقوى بأربع إلى خمس مرات ويتفتت إلى قطع صغيرة غير حادة. أما الزجاج المصفّح فيربط لوحين أو أكثر بطبقة وسيطة فتبقى الشظايا في مكانها عند الكسر. وللتزجيج العلوي والدرابزين نجمع عادةً بين الاثنين: زجاج مقسّى مصفّح."
+      }
+    },
+    {
+      "id": "faq-2",
+      "group": "products",
+      "question": {
+        "en": "Can tempered glass be cut after production?",
+        "tr": "Temperli cam üretimden sonra kesilebilir mi?",
+        "ar": "هل يمكن قص الزجاج المقسّى بعد إنتاجه؟"
+      },
+      "answer": {
+        "en": "No. All cutting, drilling and edgework must be completed before tempering. That is why accurate measurements are essential — our surveyors can measure on site if needed.",
+        "tr": "Hayır. Tüm kesim, delme ve kenar işlemleri temperlemeden önce yapılmalıdır. Bu nedenle doğru ölçü çok önemlidir — gerekirse keşif ekibimiz sahada ölçüm alır.",
+        "ar": "لا. يجب إنجاز كل أعمال القص والثقب والحواف قبل التقسية. لذلك فإن دقة القياس ضرورية — ويمكن لمسّاحينا القياس في الموقع عند الحاجة."
+      }
+    },
+    {
+      "id": "faq-3",
+      "group": "products",
+      "question": {
+        "en": "Which glass is best for thermal insulation?",
+        "tr": "Isı yalıtımı için en iyi cam hangisidir?",
+        "ar": "ما أفضل زجاج للعزل الحراري؟"
+      },
+      "answer": {
+        "en": "A double-glazed unit with a Low-E coating and argon fill achieves U-values around 1.0 W/m²K. For colder climates or passive-house targets, triple glazing reaches 0.5 – 0.7 W/m²K.",
+        "tr": "Low-E kaplamalı ve argon dolgulu çift ısıcam ünitesi yaklaşık 1,0 W/m²K U değerine ulaşır. Daha soğuk iklimler veya pasif ev hedefleri için üçlü ısıcam 0,5 – 0,7 W/m²K değerlerine ulaşır.",
+        "ar": "تحقق وحدة الزجاج المزدوج بطلاء Low-E وتعبئة الأرجون قيمة U تقارب 1.0 واط/م²كلفن. وللمناخات الأبرد أو أهداف البيوت السلبية يصل الزجاج الثلاثي إلى 0.5 – 0.7."
+      }
+    },
+    {
+      "id": "faq-4",
+      "group": "orders",
+      "question": {
+        "en": "How do I get a price?",
+        "tr": "Nasıl fiyat alabilirim?",
+        "ar": "كيف أحصل على السعر؟"
+      },
+      "answer": {
+        "en": "Because every pane is produced to order, prices depend on dimensions, processing and quantity. Use our quote form or add products to your quote list — we reply with a detailed proposal within 48 hours.",
+        "tr": "Her cam siparişe göre üretildiğinden fiyatlar ölçülere, işlemlere ve adede bağlıdır. Teklif formumuzu kullanın veya ürünleri teklif listenize ekleyin — 48 saat içinde ayrıntılı bir teklifle dönüyoruz.",
+        "ar": "نظرًا لأن كل لوح يُنتج حسب الطلب، تعتمد الأسعار على المقاسات والمعالجة والكمية. استخدم نموذج طلب العرض أو أضف المنتجات إلى قائمتك — وسنرد بعرض مفصّل خلال 48 ساعة."
+      }
+    },
+    {
+      "id": "faq-5",
+      "group": "orders",
+      "question": {
+        "en": "What are your lead times?",
+        "tr": "Teslim süreleriniz nedir?",
+        "ar": "ما هي مدد التسليم لديكم؟"
+      },
+      "answer": {
+        "en": "Standard tempered glass ships in 3 – 5 working days. Laminated and insulated units take 7 – 12 working days. Large architectural projects are scheduled individually.",
+        "tr": "Standart temperli cam 3 – 5 iş gününde sevk edilir. Lamine ve ısıcam üniteler 7 – 12 iş günü sürer. Büyük mimari projeler ayrıca planlanır.",
+        "ar": "يُشحن الزجاج المقسّى القياسي خلال 3 – 5 أيام عمل. وتستغرق الوحدات المصفّحة والعازلة 7 – 12 يوم عمل. أما المشاريع المعمارية الكبيرة فتُجدول بشكل منفصل."
+      }
+    },
+    {
+      "id": "faq-6",
+      "group": "orders",
+      "question": {
+        "en": "Which files can I send with my request?",
+        "tr": "Talebimle hangi dosyaları gönderebilirim?",
+        "ar": "ما الملفات التي يمكنني إرسالها مع طلبي؟"
+      },
+      "answer": {
+        "en": "PDF, DWG and DXF drawings or photos (JPG, PNG) of the opening are all welcome. Even a hand sketch with dimensions helps our team prepare an accurate quote.",
+        "tr": "PDF, DWG ve DXF çizimleri veya açıklığın fotoğrafları (JPG, PNG) kabul edilir. Ölçülü bir el çizimi bile ekibimizin doğru teklif hazırlamasına yardımcı olur.",
+        "ar": "نرحّب بمخططات PDF وDWG وDXF أو صور الفتحة (JPG وPNG). وحتى الرسم اليدوي مع المقاسات يساعد فريقنا على إعداد عرض دقيق."
+      }
+    },
+    {
+      "id": "faq-7",
+      "group": "installation",
+      "question": {
+        "en": "Do you install outside Istanbul?",
+        "tr": "İstanbul dışında montaj yapıyor musunuz?",
+        "ar": "هل تقومون بالتركيب خارج إسطنبول؟"
+      },
+      "answer": {
+        "en": "Yes. Our teams work throughout Türkiye, and we manage supply-and-install projects in the Gulf and Southeast Europe with local partners.",
+        "tr": "Evet. Ekiplerimiz Türkiye genelinde çalışır; Körfez ve Güneydoğu Avrupa’daki tedarik ve montaj projelerini yerel iş ortaklarımızla yürütürüz.",
+        "ar": "نعم. تعمل فرقنا في جميع أنحاء تركيا، وندير مشاريع التوريد والتركيب في الخليج وجنوب شرق أوروبا مع شركاء محليين."
+      }
+    },
+    {
+      "id": "faq-8",
+      "group": "installation",
+      "question": {
+        "en": "How long does a shower enclosure installation take?",
+        "tr": "Duşakabin montajı ne kadar sürer?",
+        "ar": "كم يستغرق تركيب كابينة الاستحمام؟"
+      },
+      "answer": {
+        "en": "Most enclosures are installed in two to three hours. We measure after tiling is complete, and installation follows roughly one week later.",
+        "tr": "Çoğu duşakabin iki-üç saatte monte edilir. Fayans işleri bittikten sonra ölçü alırız; montaj yaklaşık bir hafta sonra yapılır.",
+        "ar": "تُركَّب معظم الكبائن خلال ساعتين إلى ثلاث ساعات. نأخذ القياسات بعد الانتهاء من التبليط، ويتم التركيب بعد نحو أسبوع."
+      }
+    },
+    {
+      "id": "faq-9",
+      "group": "general",
+      "question": {
+        "en": "Is there a warranty?",
+        "tr": "Garanti var mı?",
+        "ar": "هل يوجد ضمان؟"
+      },
+      "answer": {
+        "en": "All glass products carry a 10-year warranty against manufacturing defects; insulated units are covered against seal failure. Hardware warranties follow the manufacturer, typically 5 – 10 years.",
+        "tr": "Tüm cam ürünlerimiz üretim hatalarına karşı 10 yıl garantilidir; ısıcam üniteleri sızdırmazlık kaybına karşı da garanti kapsamındadır. Donanım garantileri üreticiye göre genellikle 5 – 10 yıldır.",
+        "ar": "تحمل جميع منتجات الزجاج ضمانًا لمدة 10 سنوات ضد عيوب التصنيع، وتشمل الوحدات العازلة ضمانًا ضد فشل الإحكام. أما ضمان الإكسسوارات فيتبع المصنّع، وعادةً 5 – 10 سنوات."
+      }
+    },
+    {
+      "id": "faq-10",
+      "group": "general",
+      "question": {
+        "en": "Can I visit your showroom?",
+        "tr": "Showroomunuzu ziyaret edebilir miyim?",
+        "ar": "هل يمكنني زيارة صالة العرض؟"
+      },
+      "answer": {
+        "en": "Of course. Our Tuzla showroom displays glass samples, finishes and hardware. We recommend booking an appointment so a specialist can prepare samples for your project.",
+        "tr": "Elbette. Tuzla showroomumuzda cam numuneleri, yüzeyler ve donanımlar sergilenir. Bir uzmanın projeniz için numune hazırlayabilmesi için randevu almanızı öneririz.",
+        "ar": "بالتأكيد. تعرض صالتنا في توزلا عينات الزجاج والتشطيبات والإكسسوارات. ننصح بحجز موعد ليُجهّز أحد المختصين عينات لمشروعك."
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "id": "quo-1",
+      "reference": "VQ-24037",
+      "createdAt": "2026-12-11T07:12:00.000Z",
+      "updatedAt": "2026-12-12T07:12:00.000Z",
+      "status": "new",
+      "internalNote": "",
+      "data": {
+        "glassType": "shower",
+        "thickness": "8",
+        "color": "low-iron",
+        "finish": "polished",
+        "edge": "flat-polished",
+        "width": "900",
+        "height": "2000",
+        "quantity": "2",
+        "installation": "install",
+        "city": "Istanbul",
+        "timeline": "month",
+        "notes": "Corner enclosure with brushed brass hinges. Tiles are finished.",
+        "attachments": [
+          {
+            "name": "bathroom-plan.pdf",
+            "size": 412000,
+            "type": "application/pdf"
+          }
+        ],
+        "name": "Elif Kaya",
+        "company": "",
+        "email": "elif.kaya@example.com",
+        "phone": "+90 532 000 1122",
+        "contactMethod": "email",
+        "items": []
+      }
+    },
+    {
+      "id": "quo-2",
+      "reference": "VQ-24074",
+      "createdAt": "2026-12-10T08:12:00.000Z",
+      "updatedAt": "2026-12-11T07:12:00.000Z",
+      "status": "new",
+      "internalNote": "",
+      "data": {
+        "glassType": "laminated",
+        "thickness": "16",
+        "color": "low-iron",
+        "finish": "polished",
+        "edge": "flat-polished",
+        "width": "1000",
+        "height": "1100",
+        "quantity": "14",
+        "installation": "supply",
+        "city": "Istanbul",
+        "timeline": "quarter",
+        "notes": "Terrace balustrade, base shoe system. Please include structural calculation.",
+        "attachments": [
+          {
+            "name": "terrace-balustrade.dwg",
+            "size": 1820000,
+            "type": "application/acad"
+          }
+        ],
+        "name": "Murat Demir",
+        "company": "Demir Mimarlık",
+        "email": "murat@demirmimarlik.example",
+        "phone": "+90 216 000 3344",
+        "contactMethod": "phone",
+        "items": []
+      }
+    },
+    {
+      "id": "quo-3",
+      "reference": "VQ-24111",
+      "createdAt": "2026-12-07T09:12:00.000Z",
+      "updatedAt": "2026-12-08T07:12:00.000Z",
+      "status": "reviewing",
+      "internalNote": "",
+      "data": {
+        "glassType": "decorative",
+        "thickness": "10",
+        "color": "clear",
+        "finish": "fluted",
+        "edge": "flat-polished",
+        "width": "1200",
+        "height": "2700",
+        "quantity": "22",
+        "installation": "install",
+        "city": "Dubai",
+        "timeline": "month",
+        "notes": "Office partitions for a 2-floor fit-out.",
+        "attachments": [],
+        "name": "Sara Al-Mansouri",
+        "company": "Gulf Interiors",
+        "email": "sara@gulfinteriors.example",
+        "phone": "+971 50 000 7788",
+        "contactMethod": "whatsapp",
+        "items": []
+      }
+    },
+    {
+      "id": "quo-4",
+      "reference": "VQ-24148",
+      "createdAt": "2026-11-30T10:12:00.000Z",
+      "updatedAt": "2026-12-01T07:12:00.000Z",
+      "status": "quoted",
+      "internalNote": "Sent proposal v2 with triple-glazed option.",
+      "data": {
+        "glassType": "insulated",
+        "thickness": "28",
+        "color": "clear",
+        "finish": "low-e",
+        "edge": "flat-polished",
+        "width": "2400",
+        "height": "2600",
+        "quantity": "6",
+        "installation": "install",
+        "city": "Istanbul",
+        "timeline": "quarter",
+        "notes": "",
+        "attachments": [],
+        "name": "Can Öztürk",
+        "company": "",
+        "email": "can.ozturk@example.com",
+        "phone": "+90 533 000 5566",
+        "contactMethod": "email",
+        "items": []
+      }
+    },
+    {
+      "id": "quo-5",
+      "reference": "VQ-24185",
+      "createdAt": "2026-11-18T11:12:00.000Z",
+      "updatedAt": "2026-11-19T07:12:00.000Z",
+      "status": "won",
+      "internalNote": "PO received. Production week 47.",
+      "data": {
+        "glassType": "tempered",
+        "thickness": "12",
+        "color": "clear",
+        "finish": "polished",
+        "edge": "flat-polished",
+        "width": "1500",
+        "height": "3000",
+        "quantity": "40",
+        "installation": "install",
+        "city": "Istanbul",
+        "timeline": "month",
+        "notes": "",
+        "attachments": [],
+        "name": "Zeynep Arslan",
+        "company": "Arslan İnşaat",
+        "email": "zeynep@arslan.example",
+        "phone": "+90 212 000 9900",
+        "contactMethod": "email",
+        "items": []
+      }
+    },
+    {
+      "id": "quo-6",
+      "reference": "VQ-24222",
+      "createdAt": "2026-11-04T12:12:00.000Z",
+      "updatedAt": "2026-11-05T07:12:00.000Z",
+      "status": "quoted",
+      "internalNote": "",
+      "data": {
+        "glassType": "mirrors",
+        "thickness": "5",
+        "color": "silver",
+        "finish": "polished",
+        "edge": "flat-polished",
+        "width": "1800",
+        "height": "900",
+        "quantity": "3",
+        "installation": "supply",
+        "city": "Istanbul",
+        "timeline": "month",
+        "notes": "",
+        "attachments": [],
+        "name": "Ahmet Yılmaz",
+        "company": "",
+        "email": "ahmet.y@example.com",
+        "phone": "+90 535 000 2211",
+        "contactMethod": "email",
+        "items": []
+      }
+    },
+    {
+      "id": "quo-7",
+      "reference": "VQ-24259",
+      "createdAt": "2026-10-21T13:12:00.000Z",
+      "updatedAt": "2026-10-22T07:12:00.000Z",
+      "status": "won",
+      "internalNote": "",
+      "data": {
+        "glassType": "custom",
+        "thickness": "12",
+        "color": "clear",
+        "finish": "polished",
+        "edge": "flat-polished",
+        "width": "2000",
+        "height": "3200",
+        "quantity": "4",
+        "installation": "install",
+        "city": "Milan",
+        "timeline": "month",
+        "notes": "",
+        "attachments": [],
+        "name": "Laura Bianchi",
+        "company": "Studio LB",
+        "email": "laura@studiolb.example",
+        "phone": "+39 02 0000 3030",
+        "contactMethod": "email",
+        "items": []
+      }
+    },
+    {
+      "id": "quo-8",
+      "reference": "VQ-24296",
+      "createdAt": "2026-10-03T06:12:00.000Z",
+      "updatedAt": "2026-10-04T07:12:00.000Z",
+      "status": "closed",
+      "internalNote": "Customer chose another supplier.",
+      "data": {
+        "glassType": "decorative",
+        "thickness": "6",
+        "color": "white",
+        "finish": "back-painted",
+        "edge": "flat-polished",
+        "width": "3000",
+        "height": "650",
+        "quantity": "1",
+        "installation": "install",
+        "city": "Istanbul",
+        "timeline": "month",
+        "notes": "",
+        "attachments": [],
+        "name": "Kerem Şahin",
+        "company": "",
+        "email": "kerem@example.com",
+        "phone": "+90 530 000 4545",
+        "contactMethod": "email",
+        "items": []
+      }
+    },
+    {
+      "id": "quo-9",
+      "reference": "VQ-24333",
+      "createdAt": "2026-09-18T07:12:00.000Z",
+      "updatedAt": "2026-09-19T07:12:00.000Z",
+      "status": "won",
+      "internalNote": "",
+      "data": {
+        "glassType": "tempered",
+        "thickness": "10",
+        "color": "clear",
+        "finish": "polished",
+        "edge": "flat-polished",
+        "width": "1200",
+        "height": "2100",
+        "quantity": "12",
+        "installation": "install",
+        "city": "Istanbul",
+        "timeline": "month",
+        "notes": "",
+        "attachments": [],
+        "name": "Hakan Çelik",
+        "company": "",
+        "email": "hakan@example.com",
+        "phone": "+90 531 000 8080",
+        "contactMethod": "email",
+        "items": []
+      }
+    },
+    {
+      "id": "quo-10",
+      "reference": "VQ-24370",
+      "createdAt": "2026-09-07T08:12:00.000Z",
+      "updatedAt": "2026-09-08T07:12:00.000Z",
+      "status": "closed",
+      "internalNote": "",
+      "data": {
+        "glassType": "tempered",
+        "thickness": "10",
+        "color": "clear",
+        "finish": "polished",
+        "edge": "flat-polished",
+        "width": "1200",
+        "height": "2100",
+        "quantity": "1",
+        "installation": "install",
+        "city": "Istanbul",
+        "timeline": "month",
+        "notes": "",
+        "attachments": [],
+        "name": "Deniz Aksoy",
+        "company": "",
+        "email": "deniz@example.com",
+        "phone": "+90 534 000 1010",
+        "contactMethod": "email",
+        "items": []
+      }
+    },
+    {
+      "id": "quo-11",
+      "reference": "VQ-24407",
+      "createdAt": "2026-08-24T09:12:00.000Z",
+      "updatedAt": "2026-08-25T07:12:00.000Z",
+      "status": "won",
+      "internalNote": "",
+      "data": {
+        "glassType": "tempered",
+        "thickness": "10",
+        "color": "clear",
+        "finish": "polished",
+        "edge": "flat-polished",
+        "width": "1200",
+        "height": "2100",
+        "quantity": "1",
+        "installation": "install",
+        "city": "Amman",
+        "timeline": "month",
+        "notes": "",
+        "attachments": [],
+        "name": "Omar Haddad",
+        "company": "",
+        "email": "omar@example.com",
+        "phone": "+962 7 0000 1212",
+        "contactMethod": "email",
+        "items": []
+      }
+    },
+    {
+      "id": "quo-12",
+      "reference": "VQ-24444",
+      "createdAt": "2026-08-16T10:12:00.000Z",
+      "updatedAt": "2026-08-17T07:12:00.000Z",
+      "status": "closed",
+      "internalNote": "",
+      "data": {
+        "glassType": "tempered",
+        "thickness": "10",
+        "color": "clear",
+        "finish": "polished",
+        "edge": "flat-polished",
+        "width": "1200",
+        "height": "2100",
+        "quantity": "1",
+        "installation": "install",
+        "city": "Istanbul",
+        "timeline": "month",
+        "notes": "",
+        "attachments": [],
+        "name": "Selin Koç",
+        "company": "",
+        "email": "selin@example.com",
+        "phone": "+90 536 000 1313",
+        "contactMethod": "email",
+        "items": []
+      }
+    },
+    {
+      "id": "quo-13",
+      "reference": "VQ-24481",
+      "createdAt": "2026-08-03T11:12:00.000Z",
+      "updatedAt": "2026-08-04T07:12:00.000Z",
+      "status": "won",
+      "internalNote": "",
+      "data": {
+        "glassType": "tempered",
+        "thickness": "10",
+        "color": "clear",
+        "finish": "polished",
+        "edge": "flat-polished",
+        "width": "1200",
+        "height": "2100",
+        "quantity": "1",
+        "installation": "install",
+        "city": "Istanbul",
+        "timeline": "month",
+        "notes": "",
+        "attachments": [],
+        "name": "Burak Aydın",
+        "company": "",
+        "email": "burak@example.com",
+        "phone": "+90 537 000 1414",
+        "contactMethod": "email",
+        "items": []
+      }
+    },
+    {
+      "id": "quo-14",
+      "reference": "VQ-24518",
+      "createdAt": "2026-07-20T12:12:00.000Z",
+      "updatedAt": "2026-07-21T07:12:00.000Z",
+      "status": "won",
+      "internalNote": "",
+      "data": {
+        "glassType": "tempered",
+        "thickness": "10",
+        "color": "clear",
+        "finish": "polished",
+        "edge": "flat-polished",
+        "width": "1200",
+        "height": "2100",
+        "quantity": "1",
+        "installation": "install",
+        "city": "Istanbul",
+        "timeline": "month",
+        "notes": "",
+        "attachments": [],
+        "name": "Ayşe Polat",
+        "company": "",
+        "email": "ayse@example.com",
+        "phone": "+90 538 000 1515",
+        "contactMethod": "email",
+        "items": []
+      }
+    },
+    {
+      "id": "quo-15",
+      "reference": "VQ-24555",
+      "createdAt": "2026-07-05T13:12:00.000Z",
+      "updatedAt": "2026-07-06T07:12:00.000Z",
+      "status": "closed",
+      "internalNote": "",
+      "data": {
+        "glassType": "tempered",
+        "thickness": "10",
+        "color": "clear",
+        "finish": "polished",
+        "edge": "flat-polished",
+        "width": "1200",
+        "height": "2100",
+        "quantity": "1",
+        "installation": "install",
+        "city": "Istanbul",
+        "timeline": "month",
+        "notes": "",
+        "attachments": [],
+        "name": "Mehmet Er",
+        "company": "",
+        "email": "mehmet@example.com",
+        "phone": "+90 539 000 1616",
+        "contactMethod": "email",
+        "items": []
+      }
+    },
+    {
+      "id": "quo-16",
+      "reference": "VQ-24592",
+      "createdAt": "2026-11-27T06:12:00.000Z",
+      "updatedAt": "2026-11-28T07:12:00.000Z",
+      "status": "reviewing",
+      "internalNote": "",
+      "data": {
+        "glassType": "tempered",
+        "thickness": "10",
+        "color": "clear",
+        "finish": "polished",
+        "edge": "flat-polished",
+        "width": "1200",
+        "height": "2100",
+        "quantity": "1",
+        "installation": "install",
+        "city": "Riyadh",
+        "timeline": "month",
+        "notes": "",
+        "attachments": [],
+        "name": "Nour Saleh",
+        "company": "",
+        "email": "nour@example.com",
+        "phone": "+966 5 0000 1717",
+        "contactMethod": "email",
+        "items": []
+      }
+    },
+    {
+      "id": "quo-17",
+      "reference": "VQ-24629",
+      "createdAt": "2026-10-29T07:12:00.000Z",
+      "updatedAt": "2026-10-30T07:12:00.000Z",
+      "status": "quoted",
+      "internalNote": "",
+      "data": {
+        "glassType": "tempered",
+        "thickness": "10",
+        "color": "clear",
+        "finish": "polished",
+        "edge": "flat-polished",
+        "width": "1200",
+        "height": "2100",
+        "quantity": "1",
+        "installation": "install",
+        "city": "Istanbul",
+        "timeline": "month",
+        "notes": "",
+        "attachments": [],
+        "name": "Emre Kurt",
+        "company": "",
+        "email": "emre@example.com",
+        "phone": "+90 540 000 1818",
+        "contactMethod": "email",
+        "items": []
+      }
+    },
+    {
+      "id": "quo-18",
+      "reference": "VQ-24666",
+      "createdAt": "2026-10-10T08:12:00.000Z",
+      "updatedAt": "2026-10-11T07:12:00.000Z",
+      "status": "won",
+      "internalNote": "",
+      "data": {
+        "glassType": "tempered",
+        "thickness": "10",
+        "color": "clear",
+        "finish": "polished",
+        "edge": "flat-polished",
+        "width": "1200",
+        "height": "2100",
+        "quantity": "1",
+        "installation": "install",
+        "city": "Istanbul",
+        "timeline": "month",
+        "notes": "",
+        "attachments": [],
+        "name": "Gizem Tan",
+        "company": "",
+        "email": "gizem@example.com",
+        "phone": "+90 541 000 1919",
+        "contactMethod": "email",
+        "items": []
+      }
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-1",
+      "createdAt": "2026-12-12T08:12:00.000Z",
+      "updatedAt": "2026-12-12T08:12:00.000Z",
+      "status": "unread",
+      "name": "Hande Yücel",
+      "email": "hande.yucel@example.com",
+      "phone": "+90 532 000 2323",
+      "subject": "project",
+      "message": "Hello, we are planning a glass extension for a restaurant terrace in Kadıköy (approx. 60 m²). Could we arrange a site visit next week?"
+    },
+    {
+      "id": "msg-2",
+      "createdAt": "2026-12-11T12:12:00.000Z",
+      "updatedAt": "2026-12-11T12:12:00.000Z",
+      "status": "unread",
+      "name": "Yusuf Karaca",
+      "email": "yusuf.k@example.com",
+      "phone": "",
+      "subject": "product",
+      "message": "Do you stock 12 mm low-iron tempered glass in large sizes (3000 × 2500)? What is the current lead time?"
+    },
+    {
+      "id": "msg-3",
+      "createdAt": "2026-12-09T06:12:00.000Z",
+      "updatedAt": "2026-12-09T06:12:00.000Z",
+      "status": "read",
+      "name": "Rana Khalil",
+      "email": "rana@example.com",
+      "phone": "+961 3 000 444",
+      "subject": "general",
+      "message": "Do you export to Lebanon? We are interested in back-painted glass for a residential project."
+    },
+    {
+      "id": "msg-4",
+      "createdAt": "2026-12-06T14:12:00.000Z",
+      "updatedAt": "2026-12-06T14:12:00.000Z",
+      "status": "read",
+      "name": "Oğuz Tekin",
+      "email": "oguz@example.com",
+      "phone": "+90 533 000 6767",
+      "subject": "installation",
+      "message": "The shower door installed last year needs a hinge adjustment. Can a technician come by?"
+    },
+    {
+      "id": "msg-5",
+      "createdAt": "2026-11-28T07:12:00.000Z",
+      "updatedAt": "2026-11-28T07:12:00.000Z",
+      "status": "archived",
+      "name": "Melis Ateş",
+      "email": "melis@example.com",
+      "phone": "",
+      "subject": "careers",
+      "message": "I am an architecture graduate interested in a role in your technical department. Is there an opening?"
+    }
+  ],
+  "content": {
+    "id": "content",
+    "createdAt": "2026-11-12T07:12:00.000Z",
+    "updatedAt": "2026-12-02T07:12:00.000Z",
+    "heroTitle": {
+      "en": "",
+      "tr": "",
+      "ar": ""
+    },
+    "heroIntro": {
+      "en": "",
+      "tr": "",
+      "ar": ""
+    },
+    "aboutIntro": {
+      "en": "",
+      "tr": "",
+      "ar": ""
+    },
+    "announcement": {
+      "en": "New: structural SGP balustrades now produced in-house — ask for samples.",
+      "tr": "Yeni: yapısal SGP korkuluklar artık kendi tesisimizde üretiliyor — numune isteyin.",
+      "ar": "جديد: درابزين SGP الإنشائي يُنتج الآن في مصنعنا — اطلب العينات."
+    },
+    "showAnnouncement": false
+  },
+  "settings": {
+    "id": "settings",
+    "createdAt": "2026-11-12T07:12:00.000Z",
+    "updatedAt": "2026-12-02T07:12:00.000Z",
+    "companyName": "Vitrea Glass Works",
+    "legalName": "Vitrea Cam Sanayi ve Ticaret A.Ş.",
+    "email": "info@vitrea-glass.example",
+    "phone": "+90 216 555 01 42",
+    "whatsapp": "+90 532 555 01 42",
+    "address": {
+      "en": "Organize Sanayi Bölgesi, 4. Cadde No:12, 34956 Tuzla, Istanbul, Türkiye",
+      "tr": "Organize Sanayi Bölgesi, 4. Cadde No:12, 34956 Tuzla, İstanbul, Türkiye",
+      "ar": "المنطقة الصناعية المنظمة، الشارع الرابع رقم 12، 34956 توزلا، إسطنبول، تركيا"
+    },
+    "hours": {
+      "en": "Mon – Fri 08:30 – 18:00 · Sat 09:00 – 14:00",
+      "tr": "Pzt – Cum 08:30 – 18:00 · Cmt 09:00 – 14:00",
+      "ar": "الإثنين – الجمعة 08:30 – 18:00 · السبت 09:00 – 14:00"
+    },
+    "mapUrl": "https://www.openstreetmap.org/search?query=Tuzla%20Organize%20Sanayi%20B%C3%B6lgesi",
+    "social": {
+      "instagram": "https://instagram.com/",
+      "linkedin": "https://www.linkedin.com/",
+      "facebook": "https://facebook.com/",
+      "youtube": "https://youtube.com/"
+    },
+    "defaultLanguage": "en",
+    "quoteNotificationEmail": "quotes@vitrea-glass.example"
+  }
+}
