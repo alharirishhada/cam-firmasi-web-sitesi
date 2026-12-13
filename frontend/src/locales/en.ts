@@ -553,6 +553,17 @@ const en = {
     panel: 'Control panel',
     viewSite: 'View website',
     mockNotice: 'Demo mode — changes are stored in this browser until the API is connected.',
+    auth: {
+      title: 'Sign in',
+      intro: 'Enter your admin email and password to manage the website.',
+      email: 'Email',
+      password: 'Password',
+      submit: 'Sign in',
+      invalid: 'Incorrect email or password.',
+      tooMany: 'Too many attempts. Please wait a few minutes and try again.',
+      failed: 'Could not reach the server. Please try again.',
+      logout: 'Sign out',
+    },
     nav: {
       dashboard: 'Overview',
       products: 'Products',

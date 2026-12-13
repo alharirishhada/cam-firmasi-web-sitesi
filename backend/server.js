@@ -1,12 +1,21 @@
-require('dotenv').config();
 const express = require('express');
 const cors = require('cors');
+const cookieParser = require('cookie-parser');
+const multer = require('multer');
 const pool = require('./db');
+const { loadAdmin } = require('./middleware/auth');
 
 const app = express();
 
-app.use(cors());          // allow the frontend to call the API
-app.use(express.json());  // parse JSON request bodies
+// In production the app runs behind the host's proxy (Render/Railway);
+// this makes req.ip the visitor's real IP, which the rate limiters rely on
+if (process.env.NODE_ENV === 'production') app.set('trust proxy', 1);
+
+// Allow only our frontend; credentials: true is required because apiClient sends credentials: 'include'
+app.use(cors({ origin: process.env.CLIENT_URL || 'http://localhost:5173', credentials: true }));
+app.use(express.json()); // parse JSON request bodies
+app.use(cookieParser());  // read cookies (the login token lives in one)
+app.use(loadAdmin);       // sets req.admin when a valid login token is present
 
 // health check: confirms the server and database are running
 app.get('/api/health', async (req, res) => {
@@ -18,7 +27,59 @@ app.get('/api/health', async (req, res) => {
   }
 });
 
+// ---- API routes ----
+app.use('/api/products', require('./routes/products'));
+app.use('/api/accessories', require('./routes/accessories'));
+app.use('/api/categories', require('./routes/categories'));
+app.use('/api/quotes', require('./routes/quotes'));
+app.use('/api/messages', require('./routes/messages'));
+app.use('/api/auth', require('./routes/auth'));
+
+// Unknown API paths get JSON instead of Express's HTML page
+app.use('/api', (req, res) => res.status(404).json({ message: 'Not found' }));
+
+// ---- Error handler (must come after the routes) ----
+// Express 5 forwards errors thrown in async handlers here automatically.
+// Known Postgres error codes become clear 4xx responses instead of a generic 500.
+const PG_ERRORS = {
+  '23505': [409, 'Already exists (duplicate value)'],
+  '23503': [409, 'Related record is missing or still in use'],
+  '23514': [400, 'Invalid value'],
+  '23502': [400, 'Missing required field'],
+  '22P02': [400, 'Invalid data format'],
+};
+
+// Upload problems (file too large, too many files...) are the visitor's mistake: 400
+const UPLOAD_ERRORS = {
+  LIMIT_FILE_SIZE: 'File is too large (max 10 MB)',
+  LIMIT_FILE_COUNT: 'Too many files (max 5)',
+  LIMIT_UNEXPECTED_FILE: 'Unexpected file field',
+};
+
+app.use((err, req, res, next) => {
+  if (err instanceof multer.MulterError) {
+    return res.status(400).json({ message: UPLOAD_ERRORS[err.code] || 'Upload error' });
+  }
+  // Errors we created on purpose (status set), or invalid JSON in the request body
+  if (err.status >= 400 && err.status < 500) {
+    return res.status(err.status).json({ message: err.expose === false ? 'Bad request' : err.message });
+  }
+  const known = PG_ERRORS[err.code];
+  if (known) {
+    // Only key-related details are safe to show; others (e.g. CHECK) would expose the whole row
+    const detail = err.code === '23505' || err.code === '23503' ? err.detail : err.constraint;
+    return res.status(known[0]).json({ message: known[1], detail });
+  }
+  console.error(err);
+  res.status(500).json({ message: 'Server error' });
+});
+
 const PORT = process.env.PORT || 5000;
-app.listen(PORT, () => {
+// Express 5 passes listen errors (e.g. port already in use) to this callback instead of throwing
+app.listen(PORT, (err) => {
+  if (err) {
+    console.error(`Could not start server on port ${PORT}: ${err.message}`);
+    process.exit(1);
+  }
   console.log(`Server running at http://localhost:${PORT}`);
 });

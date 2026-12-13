@@ -1,6 +1,7 @@
 -- Drop existing tables so this file can be re-run from scratch
 DROP TABLE IF EXISTS products, accessories, categories, services, projects,
-  quotes, messages, faqs, site_content, site_settings CASCADE;
+  quotes, messages, faqs, site_content, site_settings, admins CASCADE;
+DROP SEQUENCE IF EXISTS quote_ref_seq;
 
 -- ========== Categories ==========
 CREATE TABLE categories (
@@ -158,4 +159,16 @@ CREATE TABLE site_settings (
   quote_notification_email TEXT NOT NULL DEFAULT '',
   created_at               TIMESTAMPTZ NOT NULL DEFAULT now(),
   updated_at               TIMESTAMPTZ NOT NULL DEFAULT now()
+);
+
+-- ========== Quote reference numbers ==========
+-- A sequence gives each new quote a unique number, even when two requests arrive at the same time
+CREATE SEQUENCE quote_ref_seq;
+
+-- ========== Admin users ==========
+CREATE TABLE admins (
+  id            UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  email         TEXT NOT NULL UNIQUE,
+  password_hash TEXT NOT NULL,                 -- bcrypt hash, never the plain password
+  created_at    TIMESTAMPTZ NOT NULL DEFAULT now()
 );

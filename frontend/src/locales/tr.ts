@@ -555,6 +555,17 @@ const tr: Dictionary = {
     panel: 'Kontrol paneli',
     viewSite: 'Siteyi görüntüle',
     mockNotice: 'Demo modu — API bağlanana kadar değişiklikler bu tarayıcıda saklanır.',
+    auth: {
+      title: 'Giriş yap',
+      intro: 'Web sitesini yönetmek için yönetici e-posta adresinizi ve şifrenizi girin.',
+      email: 'E-posta',
+      password: 'Şifre',
+      submit: 'Giriş yap',
+      invalid: 'E-posta veya şifre hatalı.',
+      tooMany: 'Çok fazla deneme yapıldı. Lütfen birkaç dakika bekleyip tekrar deneyin.',
+      failed: 'Sunucuya ulaşılamadı. Lütfen tekrar deneyin.',
+      logout: 'Çıkış yap',
+    },
     nav: {
       dashboard: 'Genel bakış',
       products: 'Ürünler',

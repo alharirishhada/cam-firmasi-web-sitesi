@@ -6,6 +6,7 @@ import {
   Inbox,
   LayoutDashboard,
   Layers,
+  LogOut,
   Mail,
   Menu,
   Package,
@@ -14,14 +15,16 @@ import {
   X,
   type LucideIcon,
 } from 'lucide-react'
-import { Suspense, useState } from 'react'
+import { Suspense, useEffect, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { LanguageSwitcher } from '@/components/layout/LanguageSwitcher'
 import { LogoMark } from '@/components/layout/Logo'
 import { PageLoader } from '@/components/ui/States'
 import { useDocumentMeta } from '@/hooks/useDocumentMeta'
+import { AdminLogin } from '@/features/admin/AdminLogin'
 import { useI18n } from '@/hooks/useI18n'
 import { isApiEnabled } from '@/services/apiClient'
+import { authApi, type AdminUser } from '@/services/authService'
 import { cn } from '@/utils/cn'
 
 type NavKey = 'dashboard' | 'products' | 'categories' | 'accessories' | 'services' | 'projects' | 'quotes' | 'messages' | 'content' | 'settings'
@@ -55,7 +58,30 @@ const NAV: { group?: GroupKey; items: { key: NavKey; to: string; icon: LucideIco
   { group: 'system', items: [{ key: 'settings', to: '/admin/settings', icon: Settings }] },
 ]
 
+/**
+ * With the API connected, the panel is only shown after the server confirms an
+ * admin session; otherwise the sign-in screen is shown. Demo mode has no login.
+ */
 export function AdminLayout() {
+  const [session, setSession] = useState<AdminUser | null | 'checking'>(isApiEnabled ? 'checking' : null)
+
+  useEffect(() => {
+    if (!isApiEnabled) return
+    authApi.me().then(setSession, () => setSession(null))
+  }, [])
+
+  if (!isApiEnabled) return <AdminPanel />
+  if (session === 'checking') return <PageLoader />
+  if (!session) return <AdminLogin onSuccess={setSession} />
+
+  const logout = async () => {
+    await authApi.logout().catch(() => undefined)
+    setSession(null)
+  }
+  return <AdminPanel admin={session} onLogout={logout} />
+}
+
+function AdminPanel({ admin, onLogout }: { admin?: AdminUser; onLogout?: () => void }) {
   const { t } = useI18n()
   const { pathname } = useLocation()
   const [open, setOpen] = useState(false)
@@ -161,9 +187,24 @@ export function AdminLayout() {
               </span>
             )}
             <LanguageSwitcher />
-            <span className="flex size-9 items-center justify-center bg-steel text-xs font-medium text-white" aria-hidden>
-              VA
+            <span
+              className="flex size-9 items-center justify-center bg-steel text-xs font-medium text-white uppercase"
+              title={admin?.email}
+              aria-hidden
+            >
+              {admin ? admin.email.slice(0, 2) : 'VA'}
             </span>
+            {onLogout && (
+              <button
+                type="button"
+                onClick={onLogout}
+                className="flex items-center gap-2 p-2 text-xs text-stone hover:text-ink"
+                title={t.admin.auth.logout}
+              >
+                <LogOut className="size-4 rtl:-scale-x-100" aria-hidden />
+                <span className="hidden sm:inline">{t.admin.auth.logout}</span>
+              </button>
+            )}
           </div>
         </header>
         <main className="px-4 py-8 sm:px-8 lg:py-10">
