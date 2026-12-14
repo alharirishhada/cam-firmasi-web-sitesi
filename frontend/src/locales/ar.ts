@@ -619,6 +619,8 @@ const ar: Dictionary = {
       imageUrl: 'أو الصق رابط صورة',
       addUrl: 'إضافة',
       imageTooLarge: 'يجب أن تكون الصور أصغر من 1.5 ميغابايت في الوضع التجريبي.',
+      imageTooLargeApi: 'يجب أن يكون حجم الصورة أقل من 10 ميغابايت.',
+      uploadFailed: 'تعذّر رفع الصورة. يرجى المحاولة مرة أخرى.',
       imageType: 'يرجى اختيار صورة JPG أو PNG أو WebP.',
       removeImage: 'إزالة الصورة',
       commaHint: 'افصل القيم بفواصل.',

@@ -618,6 +618,8 @@ const en = {
       imageUrl: 'or paste an image URL',
       addUrl: 'Add',
       imageTooLarge: 'Images must be smaller than 1.5 MB in demo mode.',
+      imageTooLargeApi: 'Images must be smaller than 10 MB.',
+      uploadFailed: 'The image could not be uploaded. Please try again.',
       imageType: 'Please choose a JPG, PNG or WebP image.',
       removeImage: 'Remove image',
       commaHint: 'Separate values with commas.',

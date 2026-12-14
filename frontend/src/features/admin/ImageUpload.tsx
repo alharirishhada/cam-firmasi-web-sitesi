@@ -1,11 +1,17 @@
-import { ImagePlus, Link2, X } from 'lucide-react'
+import { ImagePlus, Link2, Loader2, X } from 'lucide-react'
 import { useId, useState, type DragEvent } from 'react'
 import { Img } from '@/components/ui/Img'
 import { useI18n } from '@/hooks/useI18n'
+import { isApiEnabled } from '@/services/apiClient'
+import { uploadImages } from '@/services/uploadService'
 import { cn } from '@/utils/cn'
 
-const MAX_BYTES = 1.5 * 1024 * 1024
-const TYPES = ['image/jpeg', 'image/png', 'image/webp', 'image/svg+xml']
+// Demo mode keeps images in the browser as data URLs, so they must stay small.
+// With the API, images are uploaded to the server (SVG is refused there for safety).
+const MAX_BYTES = isApiEnabled ? 10 * 1024 * 1024 : 1.5 * 1024 * 1024
+const TYPES = isApiEnabled
+  ? ['image/jpeg', 'image/png', 'image/webp']
+  : ['image/jpeg', 'image/png', 'image/webp', 'image/svg+xml']
 
 function readAsDataUrl(file: File) {
   return new Promise<string>((resolve, reject) => {
@@ -24,8 +30,8 @@ interface ImageUploadProps {
 }
 
 /**
- * Image picker for admin forms. In demo mode files are stored as data URLs;
- * once the backend exists this should upload to `/uploads` and store the returned URL.
+ * Image picker for admin forms. With the API connected, files are uploaded to
+ * `/uploads` and the returned URLs are stored; in demo mode they become data URLs.
  */
 export function ImageUpload({ value, onChange, multiple = false, invalid }: ImageUploadProps) {
   const { t } = useI18n()
@@ -33,24 +39,39 @@ export function ImageUpload({ value, onChange, multiple = false, invalid }: Imag
   const [error, setError] = useState('')
   const [url, setUrl] = useState('')
   const [dragging, setDragging] = useState(false)
+  const [uploading, setUploading] = useState(false)
 
   const add = (images: string[]) => onChange(multiple ? [...value, ...images] : images.slice(0, 1))
 
   const handleFiles = async (files: FileList | File[]) => {
     setError('')
-    const accepted: string[] = []
+    const accepted: File[] = []
     for (const file of Array.from(files)) {
       if (!TYPES.includes(file.type)) {
         setError(t.admin.common.imageType)
         continue
       }
       if (file.size > MAX_BYTES) {
-        setError(t.admin.common.imageTooLarge)
+        setError(isApiEnabled ? t.admin.common.imageTooLargeApi : t.admin.common.imageTooLarge)
         continue
       }
-      accepted.push(await readAsDataUrl(file))
+      accepted.push(file)
     }
-    if (accepted.length) add(accepted)
+    if (!accepted.length) return
+
+    const selected = multiple ? accepted : accepted.slice(0, 1)
+    if (!isApiEnabled) {
+      add(await Promise.all(selected.map(readAsDataUrl)))
+      return
+    }
+    setUploading(true)
+    try {
+      add(await uploadImages(selected))
+    } catch {
+      setError(t.admin.common.uploadFailed)
+    } finally {
+      setUploading(false)
+    }
   }
 
   const onDrop = (event: DragEvent) => {
@@ -104,7 +125,11 @@ export function ImageUpload({ value, onChange, multiple = false, invalid }: Imag
             dragging ? 'border-steel bg-steel/5' : invalid ? 'border-danger' : 'border-ink/25 bg-paper',
           )}
         >
-          <ImagePlus className="size-5" strokeWidth={1.5} aria-hidden />
+          {uploading ? (
+            <Loader2 className="size-5 animate-spin" aria-hidden />
+          ) : (
+            <ImagePlus className="size-5" strokeWidth={1.5} aria-hidden />
+          )}
           <p>
             {t.admin.common.dropImage}{' '}
             <label htmlFor={inputId} className="cursor-pointer text-steel underline underline-offset-2">
@@ -116,6 +141,7 @@ export function ImageUpload({ value, onChange, multiple = false, invalid }: Imag
             type="file"
             accept={TYPES.join(',')}
             multiple={multiple}
+            disabled={uploading}
             className="sr-only"
             onChange={(event) => {
               if (event.target.files) void handleFiles(event.target.files)

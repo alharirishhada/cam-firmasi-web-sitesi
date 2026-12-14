@@ -1,14 +1,18 @@
-import clampSvg from '@/assets/hardware/clamp.svg'
-import handleSvg from '@/assets/hardware/handle.svg'
-import hingeSvg from '@/assets/hardware/hinge.svg'
-import knobSvg from '@/assets/hardware/knob.svg'
-import mountingSvg from '@/assets/hardware/mounting.svg'
-import profileSvg from '@/assets/hardware/profile.svg'
-import showerSvg from '@/assets/hardware/shower.svg'
-import slidingSvg from '@/assets/hardware/sliding.svg'
 import type { Accessory } from '@/types'
 import { seedMeta, t3 } from './helpers'
 import { IMG } from './images'
+
+// Line drawings are served from public/hardware, so the same short path works
+// in demo mode, in the database and on the deployed site
+const hw = (name: string) => `/hardware/${name}.svg`
+const hingeSvg = hw('hinge')
+const handleSvg = hw('handle')
+const knobSvg = hw('knob')
+const clampSvg = hw('clamp')
+const profileSvg = hw('profile')
+const slidingSvg = hw('sliding')
+const showerSvg = hw('shower')
+const mountingSvg = hw('mounting')
 
 type AccessorySeed = Omit<Accessory, 'id' | 'createdAt' | 'updatedAt' | 'kind' | 'status'> & { age: number }
 

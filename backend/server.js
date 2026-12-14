@@ -4,6 +4,7 @@ const cookieParser = require('cookie-parser');
 const multer = require('multer');
 const pool = require('./db');
 const { loadAdmin } = require('./middleware/auth');
+const { LOCAL_DIR } = require('./utils/storage');
 
 const app = express();
 
@@ -17,6 +18,15 @@ app.use(express.json()); // parse JSON request bodies
 app.use(cookieParser());  // read cookies (the login token lives in one)
 app.use(loadAdmin);       // sets req.admin when a valid login token is present
 
+// The API has no web page: point visitors of the root URL to the website and the API base
+app.get('/', (req, res) => {
+  res.json({
+    message: 'This is the API server. The website runs on the frontend address.',
+    website: process.env.CLIENT_URL || 'http://localhost:5173',
+    api: '/api',
+  });
+});
+
 // health check: confirms the server and database are running
 app.get('/api/health', async (req, res) => {
   try {
@@ -26,6 +36,13 @@ app.get('/api/health', async (req, res) => {
     res.status(500).json({ status: 'error', message: err.message });
   }
 });
+
+// Locally stored website images (only used when Cloudinary is not configured).
+// Only the images folder is public: quote attachments stay private.
+// nosniff: the browser must trust the file type we send and never guess another one.
+app.use('/uploads/images', express.static(LOCAL_DIR, {
+  setHeaders: (res) => res.set('X-Content-Type-Options', 'nosniff'),
+}));
 
 // ---- API routes ----
 app.use('/api/products', require('./routes/products'));
@@ -39,6 +56,7 @@ app.use('/api/faqs', require('./routes/faqs'));
 app.use('/api/quotes', require('./routes/quotes'));
 app.use('/api/messages', require('./routes/messages'));
 app.use('/api/auth', require('./routes/auth'));
+app.use('/api/uploads', require('./routes/uploads'));
 
 // Unknown API paths get JSON instead of Express's HTML page
 app.use('/api', (req, res) => res.status(404).json({ message: 'Not found' }));

@@ -620,6 +620,8 @@ const tr: Dictionary = {
       imageUrl: 'veya görsel bağlantısı yapıştırın',
       addUrl: 'Ekle',
       imageTooLarge: 'Demo modunda görseller 1,5 MB’tan küçük olmalıdır.',
+      imageTooLargeApi: 'Görseller 10 MB’tan küçük olmalıdır.',
+      uploadFailed: 'Görsel yüklenemedi. Lütfen tekrar deneyin.',
       imageType: 'Lütfen JPG, PNG veya WebP görsel seçin.',
       removeImage: 'Görseli kaldır',
       commaHint: 'Değerleri virgülle ayırın.',
