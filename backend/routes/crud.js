@@ -1,12 +1,11 @@
 const express = require('express');
 const pool = require('../db');
 const { requireAdmin } = require('../middleware/auth');
+const createMapper = require('../utils/mapper');
 
 // Builds the 5 standard CRUD endpoints for one table.
 //
-// fields: { apiName: { column, json, readOnly } }. It also works as a whitelist:
-//   properties not listed here are ignored, so clients cannot set id or created_at.
-//   readOnly fields are returned to the client but can never be written through the API.
+// fields: { apiName: { column, json, readOnly } }, described in utils/mapper.js.
 // Options:
 //   hasSlug      - the table has a slug column, so GET /:id also accepts a slug
 //   allowCreate  - add POST / (tables with their own public POST turn this off)
@@ -29,27 +28,8 @@ function createCrudRouter({
 
   if (adminOnly) router.use(requireAdmin);
 
-  // Database row (snake_case) -> API object (camelCase, as the frontend expects)
-  function toApi(row) {
-    const item = { id: row.id, ...extra };
-    for (const [key, def] of Object.entries(fields)) item[key] = row[def.column];
-    item.createdAt = row.created_at;
-    item.updatedAt = row.updated_at;
-    return item;
-  }
-
-  // Request body -> columns + values (only known, writable fields that were actually sent)
-  function fromApi(body) {
-    const columns = [];
-    const values = [];
-    for (const [key, def] of Object.entries(fields)) {
-      if (def.readOnly || body[key] === undefined) continue;
-      columns.push(def.column);
-      // JSONB columns need a JSON string; otherwise pg would send JS arrays as Postgres arrays
-      values.push(def.json ? JSON.stringify(body[key]) : body[key]);
-    }
-    return { columns, values };
-  }
+  // Row <-> API conversion (see utils/mapper.js)
+  const { toApi, fromApi } = createMapper(fields, extra);
 
   // Extra WHERE condition for visitors (admins see everything)
   const visibility = (req) => (publicFilter && !req.admin ? ` AND (${publicFilter})` : '');

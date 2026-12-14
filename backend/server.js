@@ -31,6 +31,11 @@ app.get('/api/health', async (req, res) => {
 app.use('/api/products', require('./routes/products'));
 app.use('/api/accessories', require('./routes/accessories'));
 app.use('/api/categories', require('./routes/categories'));
+app.use('/api/services', require('./routes/services'));
+app.use('/api/projects', require('./routes/projects'));
+app.use('/api/content', require('./routes/content'));
+app.use('/api/settings', require('./routes/settings'));
+app.use('/api/faqs', require('./routes/faqs'));
 app.use('/api/quotes', require('./routes/quotes'));
 app.use('/api/messages', require('./routes/messages'));
 app.use('/api/auth', require('./routes/auth'));
