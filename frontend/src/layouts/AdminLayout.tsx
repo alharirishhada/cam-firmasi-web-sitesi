@@ -23,6 +23,7 @@ import { PageLoader } from '@/components/ui/States'
 import { useDocumentMeta } from '@/hooks/useDocumentMeta'
 import { AdminLogin } from '@/features/admin/AdminLogin'
 import { useI18n } from '@/hooks/useI18n'
+import { useSiteData } from '@/hooks/useSiteData'
 import { isApiEnabled } from '@/services/apiClient'
 import { authApi, type AdminUser } from '@/services/authService'
 import { cn } from '@/utils/cn'
@@ -64,11 +65,19 @@ const NAV: { group?: GroupKey; items: { key: NavKey; to: string; icon: LucideIco
  */
 export function AdminLayout() {
   const [session, setSession] = useState<AdminUser | null | 'checking'>(isApiEnabled ? 'checking' : null)
+  const { refresh: refreshSiteData } = useSiteData()
+  const loggedIn = session !== null && session !== 'checking'
 
   useEffect(() => {
     if (!isApiEnabled) return
     authApi.me().then(setSession, () => setSession(null))
   }, [])
+
+  // Company settings are first loaded as a visitor, without admin-only fields
+  // (e.g. the quote notification email). Reload them once the admin is signed in.
+  useEffect(() => {
+    if (loggedIn) refreshSiteData()
+  }, [loggedIn, refreshSiteData])
 
   if (!isApiEnabled) return <AdminPanel />
   if (session === 'checking') return <PageLoader />

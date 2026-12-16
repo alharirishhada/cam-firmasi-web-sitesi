@@ -37,6 +37,7 @@ export function ProjectDetailPage() {
     return (
       <div className="container-x pt-32 pb-20">
         <EmptyState
+          as="h1"
           title={t.projects.notFoundTitle}
           body={t.projects.notFoundBody}
           action={

@@ -14,19 +14,22 @@ export function EmptyState({
   action,
   icon,
   className,
+  as: Heading = 'h3',
 }: {
   title: string
   body?: string
   action?: ReactNode
   icon?: ReactNode
   className?: string
+  /** Use 'h1' when the empty state replaces a whole page (e.g. "not found"). */
+  as?: 'h1' | 'h2' | 'h3'
 }) {
   return (
     <div className={cn('flex flex-col items-center border border-dashed border-line px-6 py-16 text-center', className)}>
       <span className="flex size-12 items-center justify-center border border-line bg-white text-stone">
         {icon ?? <SearchX className="size-5" aria-hidden />}
       </span>
-      <h3 className="mt-6 text-lg font-medium text-ink">{title}</h3>
+      <Heading className="mt-6 text-lg font-medium text-ink">{title}</Heading>
       {body && <p className="mt-2 max-w-sm text-sm leading-relaxed text-stone">{body}</p>}
       {action && <div className="mt-8">{action}</div>}
     </div>

@@ -72,6 +72,7 @@ export function CatalogDetail({ kind, slug }: { kind: CatalogKind; slug: string 
     return (
       <div className="container-x pt-32 pb-20">
         <EmptyState
+          as="h1"
           title={t.product.notFoundTitle}
           body={t.product.notFoundBody}
           action={
