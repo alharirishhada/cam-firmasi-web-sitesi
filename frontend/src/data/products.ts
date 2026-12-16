@@ -2,6 +2,10 @@ import type { Product } from '@/types'
 import { seedMeta, t3 } from './helpers'
 import { IMG } from './images'
 
+/** Paths of the mirror photos stored in public/photos/mirrors (<slug>-1.jpg, <slug>-2.jpg, …) */
+const mirrorPhotos = (slug: string, count: number) =>
+  Array.from({ length: count }, (_, i) => `/photos/mirrors/${slug}-${i + 1}.jpg`)
+
 type ProductSeed = Omit<Product, 'id' | 'createdAt' | 'updatedAt' | 'kind' | 'status'> & { age: number }
 
 const product = ({ age, ...seed }: ProductSeed): Product => ({
@@ -546,6 +550,181 @@ export const productSeed: Product[] = [
       { key: 'thickness', value: '4 – 19 mm' },
       { key: 'edgeWork', value: '± 0.5 mm' },
       { key: 'maxSize', value: '3210 × 6000 mm' },
+    ],
+  }),
+  /* ---- Decorative & LED mirrors (photos in public/photos/mirrors) ---- */
+  product({
+    age: 12,
+    slug: 'led-backlit-round-mirror',
+    sku: 'VT-MIR-700',
+    category: 'mirrors',
+    featured: true,
+    images: mirrorPhotos('led-backlit-round-mirror', 5),
+    name: t3('Round LED Backlit Mirror', 'Yuvarlak LED Arka Aydınlatmalı Ayna', 'مرآة دائرية بإضاءة LED خلفية'),
+    summary: t3(
+      'Round silver mirror with a soft LED halo for bathrooms, entrances and dressing areas.',
+      'Banyo, giriş ve giyinme alanları için yumuşak LED haleli yuvarlak gümüş ayna.',
+      'مرآة فضية دائرية بهالة LED ناعمة للحمامات والمداخل وغرف الملابس.',
+    ),
+    description: t3(
+      'A copper-free silver mirror mounted on a recessed frame with a warm or neutral LED strip behind it, so the light washes the wall evenly. Available with a touch switch, dimmer and anti-fog heating pad, in diameters from 50 to 120 cm.',
+      'Arkasında sıcak veya nötr LED şerit bulunan gömme çerçeveye monte edilmiş bakırsız gümüş ayna; ışık duvara eşit şekilde yayılır. Dokunmatik anahtar, dimmer ve buğu önleyici ısıtıcı ile 50–120 cm çaplarda üretilir.',
+      'مرآة فضية خالية من النحاس مثبتة على إطار غائر خلفه شريط LED بإضاءة دافئة أو محايدة، فينتشر الضوء على الجدار بشكل متساوٍ. متوفرة بمفتاح لمس ومخفّت إضاءة ووسادة تدفئة مانعة للضباب، بأقطار من 50 إلى 120 سم.',
+    ),
+    thicknesses: [4, 5],
+    colors: ['silver'],
+    finishes: ['polished'],
+    applications: ['interiors', 'furniture'],
+    customizations: ['cut-to-size', 'shapes', 'edge-work'],
+    specs: [
+      { key: 'thickness', value: '4 – 5 mm' },
+      { key: 'maxSize', value: 'Ø 1200 mm' },
+      { key: 'warranty', value: '2 years (LED)' },
+    ],
+  }),
+  product({
+    age: 18,
+    slug: 'laser-cut-frame-mirror',
+    sku: 'VT-MIR-710',
+    category: 'mirrors',
+    featured: true,
+    images: mirrorPhotos('laser-cut-frame-mirror', 7),
+    name: t3('Laser-Cut Decorative Frame Mirror', 'Lazer Kesim Dekoratif Çerçeveli Ayna', 'مرآة بإطار زخرفي مقصوص بالليزر'),
+    summary: t3(
+      'Mirror with a laser-cut patterned border, lit from behind to make the design glow.',
+      'Desenin parlaması için arkadan aydınlatılan, lazer kesim desenli çerçeveli ayna.',
+      'مرآة بإطار منقوش مقصوص بالليزر، مضاءة من الخلف ليتوهّج التصميم.',
+    ),
+    description: t3(
+      'The decorative border is cut from mirror or acrylic with a laser, then layered over a second mirror and backlit. Choose a geometric, floral or custom pattern — even a clock face. Round, oval and rectangular shapes are made to measure.',
+      'Dekoratif çerçeve ayna veya akrilikten lazerle kesilir, ikinci bir aynanın üzerine yerleştirilip arkadan aydınlatılır. Geometrik, çiçekli ya da özel bir desen — hatta saat kadranı — seçebilirsiniz. Yuvarlak, oval ve dikdörtgen formlar ölçüye göre üretilir.',
+      'يُقص الإطار الزخرفي من المرآة أو الأكريليك بالليزر، ثم يُركّب فوق مرآة ثانية ويُضاء من الخلف. اختر نقشاً هندسياً أو نباتياً أو تصميماً خاصاً — حتى وجه ساعة. تُصنع الأشكال الدائرية والبيضاوية والمستطيلة حسب المقاس.',
+    ),
+    thicknesses: [4, 5, 6],
+    colors: ['silver', 'bronze'],
+    finishes: ['polished', 'patterned'],
+    applications: ['interiors', 'furniture'],
+    customizations: ['cut-to-size', 'shapes', 'edge-work'],
+    specs: [
+      { key: 'thickness', value: '4 – 6 mm' },
+      { key: 'maxSize', value: '1800 × 1200 mm' },
+      { key: 'warranty', value: '2 years (LED)' },
+    ],
+  }),
+  product({
+    age: 25,
+    slug: 'illuminated-pattern-mirror',
+    sku: 'VT-MIR-720',
+    category: 'mirrors',
+    featured: false,
+    images: mirrorPhotos('illuminated-pattern-mirror', 5),
+    name: t3('Illuminated Pattern Mirror', 'Aydınlatmalı Desenli Ayna', 'مرآة مستطيلة بنقش مضيء'),
+    summary: t3(
+      'Rectangular mirror with a sandblasted, light-up motif such as a Greek key or butterflies.',
+      'Grek motifi veya kelebek gibi kumlanmış, ışıklı desenli dikdörtgen ayna.',
+      'مرآة مستطيلة بنقش مُسنفر مضيء مثل الزخرفة الإغريقية أو الفراشات.',
+    ),
+    description: t3(
+      'The motif is sandblasted into the silver coating, so light from the LED strip behind the mirror shines through only where the pattern is. A clean, frameless look for bathrooms, hotel rooms and salons.',
+      'Desen gümüş kaplamaya kumlanır; böylece aynanın arkasındaki LED şeritten gelen ışık yalnızca desenden geçer. Banyolar, otel odaları ve salonlar için sade, çerçevesiz bir görünüm.',
+      'يُسنفر النقش في الطبقة الفضية، فيمر ضوء شريط LED خلف المرآة من خلال النقش فقط. مظهر نظيف بدون إطار للحمامات وغرف الفنادق والصالونات.',
+    ),
+    thicknesses: [5],
+    colors: ['silver'],
+    finishes: ['sandblasted', 'polished'],
+    applications: ['interiors'],
+    customizations: ['cut-to-size', 'holes', 'edge-work'],
+    specs: [
+      { key: 'thickness', value: '5 mm' },
+      { key: 'maxSize', value: '1600 × 1000 mm' },
+      { key: 'warranty', value: '2 years (LED)' },
+    ],
+  }),
+  product({
+    age: 8,
+    slug: 'organic-shape-led-mirror',
+    sku: 'VT-MIR-730',
+    category: 'mirrors',
+    featured: true,
+    images: mirrorPhotos('organic-shape-led-mirror', 6),
+    name: t3('Organic-Shape LED Mirror', 'Organik Formlu LED Ayna', 'مرآة بشكل حر مع إضاءة LED'),
+    summary: t3(
+      'Free-form mirrors cut from your template, with hidden LED lighting around the edge.',
+      'Şablonunuzdan kesilen, kenarında gizli LED aydınlatma bulunan serbest formlu aynalar.',
+      'مرايا بأشكال حرة تُقص حسب قالبك، مع إضاءة LED مخفية حول الحواف.',
+    ),
+    description: t3(
+      'Pebble, wave and asymmetric shapes are cut on a CNC table and finished with a polished edge. They can be set into wall panels, stone or plaster, or mounted floating with an LED glow. We work from a drawing, a paper template or a site measurement.',
+      'Çakıl, dalga ve asimetrik formlar CNC tezgâhta kesilip parlak kenarla bitirilir. Duvar panellerine, taşa veya alçıya gömülebilir ya da LED ışıltılı yüzer montajla asılabilir. Çizim, kâğıt şablon veya yerinde ölçüye göre çalışırız.',
+      'تُقص أشكال الحصى والموج والأشكال غير المتناظرة على طاولة CNC وتُنهى بحافة مصقولة. يمكن تركيبها داخل ألواح الجدران أو الحجر أو الجبس، أو تعليقها بشكل عائم مع توهّج LED. نعمل من رسمة أو قالب ورقي أو قياس في الموقع.',
+    ),
+    thicknesses: [4, 5, 6],
+    colors: ['silver', 'bronze', 'grey'],
+    finishes: ['polished'],
+    applications: ['interiors', 'furniture'],
+    customizations: ['shapes', 'cut-to-size', 'edge-work'],
+    specs: [
+      { key: 'thickness', value: '4 – 6 mm' },
+      { key: 'maxSize', value: '2400 × 1400 mm' },
+      { key: 'edgeWork', value: 'Polished (CNC)' },
+    ],
+  }),
+  product({
+    age: 35,
+    slug: 'bevelled-mirror-wall-panels',
+    sku: 'VT-MIR-740',
+    category: 'mirrors',
+    featured: false,
+    images: mirrorPhotos('bevelled-mirror-wall-panels', 6),
+    name: t3('Bevelled Mirror Wall Panels', 'Bizoteli Ayna Duvar Panelleri', 'ألواح جدران من المرايا المشطوفة'),
+    summary: t3(
+      'Diamond, grid and diagonal mirror cladding that makes rooms feel larger and brighter.',
+      'Mekânları daha geniş ve aydınlık gösteren baklava, ızgara ve çapraz ayna kaplamalar.',
+      'تكسية جدران بالمرايا بنقوش معيّنة وشبكية ومائلة تجعل المساحات أوسع وأكثر إشراقاً.',
+    ),
+    description: t3(
+      'Individual mirror tiles with bevelled edges are cut to a layout drawing and fixed to the wall with mirror adhesive, optionally with brass or steel joint strips. Clear, bronze and grey mirror can be combined in one wall.',
+      'Bizote kenarlı tekil ayna karolar yerleşim çizimine göre kesilir ve ayna yapıştırıcısıyla, isteğe bağlı pirinç veya çelik derz profilleriyle duvara sabitlenir. Tek duvarda şeffaf, bronz ve füme ayna birlikte kullanılabilir.',
+      'تُقص بلاطات مرايا منفصلة بحواف مشطوفة حسب مخطط التوزيع، وتُثبّت على الجدار بلاصق المرايا، مع فواصل نحاسية أو فولاذية اختيارية. يمكن الجمع بين المرآة الشفافة والبرونزية والرمادية في جدار واحد.',
+    ),
+    thicknesses: [4, 5, 6],
+    colors: ['silver', 'bronze', 'grey'],
+    finishes: ['polished', 'antique'],
+    applications: ['interiors'],
+    customizations: ['cut-to-size', 'shapes', 'edge-work'],
+    specs: [
+      { key: 'thickness', value: '4 – 6 mm' },
+      { key: 'edgeWork', value: 'Bevelled 10 – 25 mm' },
+      { key: 'maxSize', value: '2550 × 1600 mm' },
+    ],
+  }),
+  product({
+    age: 40,
+    slug: 'salon-vanity-led-mirror',
+    sku: 'VT-MIR-750',
+    category: 'mirrors',
+    featured: false,
+    images: mirrorPhotos('salon-vanity-led-mirror', 3),
+    name: t3('Salon & Vanity LED Mirror', 'Kuaför ve Lavabo LED Aynası', 'مرآة LED للصالونات والمغاسل'),
+    summary: t3(
+      'Bright, even front lighting for hair salons, make-up stations and bathroom vanities.',
+      'Kuaförler, makyaj istasyonları ve banyo lavaboları için parlak ve eşit ön aydınlatma.',
+      'إضاءة أمامية ساطعة ومتساوية لصالونات الشعر ومحطات المكياج ومغاسل الحمامات.',
+    ),
+    description: t3(
+      'A frosted light band around the mirror gives shadow-free light on the face. Pill, rectangular and rounded shapes are available, with optional anti-fog pad, touch switch and colour-temperature control. Series production for salons and hotels.',
+      'Aynanın çevresindeki buzlu ışık bandı yüzde gölgesiz ışık sağlar. Kapsül, dikdörtgen ve yuvarlatılmış formlar; isteğe bağlı buğu önleyici, dokunmatik anahtar ve renk sıcaklığı kontrolüyle. Salon ve oteller için seri üretim.',
+      'شريط ضوئي مُثلّج حول المرآة يعطي إضاءة على الوجه بدون ظلال. متوفرة بأشكال كبسولة ومستطيلة ومستديرة الزوايا، مع وسادة مانعة للضباب ومفتاح لمس والتحكم بدرجة حرارة اللون كخيارات. إنتاج بالجملة للصالونات والفنادق.',
+    ),
+    thicknesses: [5],
+    colors: ['silver'],
+    finishes: ['sandblasted', 'polished'],
+    applications: ['interiors', 'furniture'],
+    customizations: ['cut-to-size', 'holes'],
+    specs: [
+      { key: 'thickness', value: '5 mm' },
+      { key: 'maxSize', value: '1800 × 900 mm' },
+      { key: 'warranty', value: '2 years (LED)' },
     ],
   }),
 ]

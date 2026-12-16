@@ -2,8 +2,8 @@
   "categories": [
     {
       "id": "cat-tempered",
-      "createdAt": "2026-08-14T07:12:00.000Z",
-      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "createdAt": "2026-08-18T07:12:00.000Z",
+      "updatedAt": "2026-09-07T07:12:00.000Z",
       "slug": "tempered",
       "kind": "product",
       "order": 1,
@@ -22,8 +22,8 @@
     },
     {
       "id": "cat-laminated",
-      "createdAt": "2026-08-14T07:12:00.000Z",
-      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "createdAt": "2026-08-18T07:12:00.000Z",
+      "updatedAt": "2026-09-07T07:12:00.000Z",
       "slug": "laminated",
       "kind": "product",
       "order": 2,
@@ -42,8 +42,8 @@
     },
     {
       "id": "cat-insulated",
-      "createdAt": "2026-08-14T07:12:00.000Z",
-      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "createdAt": "2026-08-18T07:12:00.000Z",
+      "updatedAt": "2026-09-07T07:12:00.000Z",
       "slug": "insulated",
       "kind": "product",
       "order": 3,
@@ -62,8 +62,8 @@
     },
     {
       "id": "cat-decorative",
-      "createdAt": "2026-08-14T07:12:00.000Z",
-      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "createdAt": "2026-08-18T07:12:00.000Z",
+      "updatedAt": "2026-09-07T07:12:00.000Z",
       "slug": "decorative",
       "kind": "product",
       "order": 4,
@@ -82,8 +82,8 @@
     },
     {
       "id": "cat-shower",
-      "createdAt": "2026-08-14T07:12:00.000Z",
-      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "createdAt": "2026-08-18T07:12:00.000Z",
+      "updatedAt": "2026-09-07T07:12:00.000Z",
       "slug": "shower",
       "kind": "product",
       "order": 5,
@@ -102,8 +102,8 @@
     },
     {
       "id": "cat-mirrors",
-      "createdAt": "2026-08-14T07:12:00.000Z",
-      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "createdAt": "2026-08-18T07:12:00.000Z",
+      "updatedAt": "2026-09-07T07:12:00.000Z",
       "slug": "mirrors",
       "kind": "product",
       "order": 6,
@@ -122,8 +122,8 @@
     },
     {
       "id": "cat-accessories",
-      "createdAt": "2026-08-14T07:12:00.000Z",
-      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "createdAt": "2026-08-18T07:12:00.000Z",
+      "updatedAt": "2026-09-07T07:12:00.000Z",
       "slug": "accessories",
       "kind": "product",
       "order": 7,
@@ -142,8 +142,8 @@
     },
     {
       "id": "cat-custom",
-      "createdAt": "2026-08-14T07:12:00.000Z",
-      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "createdAt": "2026-08-18T07:12:00.000Z",
+      "updatedAt": "2026-09-07T07:12:00.000Z",
       "slug": "custom",
       "kind": "product",
       "order": 8,
@@ -162,8 +162,8 @@
     },
     {
       "id": "cat-hinges",
-      "createdAt": "2026-08-14T07:12:00.000Z",
-      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "createdAt": "2026-08-18T07:12:00.000Z",
+      "updatedAt": "2026-09-07T07:12:00.000Z",
       "slug": "hinges",
       "kind": "accessory",
       "order": 1,
@@ -182,8 +182,8 @@
     },
     {
       "id": "cat-handles",
-      "createdAt": "2026-08-14T07:12:00.000Z",
-      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "createdAt": "2026-08-18T07:12:00.000Z",
+      "updatedAt": "2026-09-07T07:12:00.000Z",
       "slug": "handles",
       "kind": "accessory",
       "order": 2,
@@ -202,8 +202,8 @@
     },
     {
       "id": "cat-clamps",
-      "createdAt": "2026-08-14T07:12:00.000Z",
-      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "createdAt": "2026-08-18T07:12:00.000Z",
+      "updatedAt": "2026-09-07T07:12:00.000Z",
       "slug": "clamps",
       "kind": "accessory",
       "order": 3,
@@ -222,8 +222,8 @@
     },
     {
       "id": "cat-profiles",
-      "createdAt": "2026-08-14T07:12:00.000Z",
-      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "createdAt": "2026-08-18T07:12:00.000Z",
+      "updatedAt": "2026-09-07T07:12:00.000Z",
       "slug": "profiles",
       "kind": "accessory",
       "order": 4,
@@ -242,8 +242,8 @@
     },
     {
       "id": "cat-sliding",
-      "createdAt": "2026-08-14T07:12:00.000Z",
-      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "createdAt": "2026-08-18T07:12:00.000Z",
+      "updatedAt": "2026-09-07T07:12:00.000Z",
       "slug": "sliding",
       "kind": "accessory",
       "order": 5,
@@ -262,8 +262,8 @@
     },
     {
       "id": "cat-shower-accessories",
-      "createdAt": "2026-08-14T07:12:00.000Z",
-      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "createdAt": "2026-08-18T07:12:00.000Z",
+      "updatedAt": "2026-09-07T07:12:00.000Z",
       "slug": "shower-accessories",
       "kind": "accessory",
       "order": 6,
@@ -282,8 +282,8 @@
     },
     {
       "id": "cat-mounting",
-      "createdAt": "2026-08-14T07:12:00.000Z",
-      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "createdAt": "2026-08-18T07:12:00.000Z",
+      "updatedAt": "2026-09-07T07:12:00.000Z",
       "slug": "mounting",
       "kind": "accessory",
       "order": 7,
@@ -304,8 +304,8 @@
   "products": [
     {
       "id": "prd-clear-tempered-safety-glass",
-      "createdAt": "2026-02-15T07:12:00.000Z",
-      "updatedAt": "2026-03-07T07:12:00.000Z",
+      "createdAt": "2026-02-19T07:12:00.000Z",
+      "updatedAt": "2026-03-11T07:12:00.000Z",
       "kind": "product",
       "status": "published",
       "slug": "clear-tempered-safety-glass",
@@ -396,8 +396,8 @@
     },
     {
       "id": "prd-low-iron-tempered-glass",
-      "createdAt": "2026-05-16T07:12:00.000Z",
-      "updatedAt": "2026-06-05T07:12:00.000Z",
+      "createdAt": "2026-05-20T07:12:00.000Z",
+      "updatedAt": "2026-06-09T07:12:00.000Z",
       "kind": "product",
       "status": "published",
       "slug": "low-iron-tempered-glass",
@@ -476,8 +476,8 @@
     },
     {
       "id": "prd-laminated-safety-glass",
-      "createdAt": "2026-03-07T07:12:00.000Z",
-      "updatedAt": "2026-03-27T07:12:00.000Z",
+      "createdAt": "2026-03-11T07:12:00.000Z",
+      "updatedAt": "2026-03-31T07:12:00.000Z",
       "kind": "product",
       "status": "published",
       "slug": "laminated-safety-glass",
@@ -562,8 +562,8 @@
     },
     {
       "id": "prd-structural-sgp-laminated-glass",
-      "createdAt": "2026-07-15T07:12:00.000Z",
-      "updatedAt": "2026-08-04T07:12:00.000Z",
+      "createdAt": "2026-07-19T07:12:00.000Z",
+      "updatedAt": "2026-08-08T07:12:00.000Z",
       "kind": "product",
       "status": "published",
       "slug": "structural-sgp-laminated-glass",
@@ -634,8 +634,8 @@
     },
     {
       "id": "prd-acoustic-laminated-glass",
-      "createdAt": "2026-09-13T07:12:00.000Z",
-      "updatedAt": "2026-10-03T07:12:00.000Z",
+      "createdAt": "2026-09-17T07:12:00.000Z",
+      "updatedAt": "2026-10-07T07:12:00.000Z",
       "kind": "product",
       "status": "published",
       "slug": "acoustic-laminated-glass",
@@ -706,8 +706,8 @@
     },
     {
       "id": "prd-double-glazed-low-e-unit",
-      "createdAt": "2026-03-27T07:12:00.000Z",
-      "updatedAt": "2026-04-16T07:12:00.000Z",
+      "createdAt": "2026-03-31T07:12:00.000Z",
+      "updatedAt": "2026-04-20T07:12:00.000Z",
       "kind": "product",
       "status": "published",
       "slug": "double-glazed-low-e-unit",
@@ -788,8 +788,8 @@
     },
     {
       "id": "prd-triple-glazed-unit",
-      "createdAt": "2026-08-14T07:12:00.000Z",
-      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "createdAt": "2026-08-18T07:12:00.000Z",
+      "updatedAt": "2026-09-07T07:12:00.000Z",
       "kind": "product",
       "status": "published",
       "slug": "triple-glazed-unit",
@@ -860,8 +860,8 @@
     },
     {
       "id": "prd-solar-control-glazing",
-      "createdAt": "2026-10-13T07:12:00.000Z",
-      "updatedAt": "2026-11-02T07:12:00.000Z",
+      "createdAt": "2026-10-17T07:12:00.000Z",
+      "updatedAt": "2026-11-06T07:12:00.000Z",
       "kind": "product",
       "status": "published",
       "slug": "solar-control-glazing",
@@ -934,8 +934,8 @@
     },
     {
       "id": "prd-fluted-glass",
-      "createdAt": "2026-10-28T07:12:00.000Z",
-      "updatedAt": "2026-11-17T07:12:00.000Z",
+      "createdAt": "2026-11-01T07:12:00.000Z",
+      "updatedAt": "2026-11-21T07:12:00.000Z",
       "kind": "product",
       "status": "published",
       "slug": "fluted-glass",
@@ -1007,8 +1007,8 @@
     },
     {
       "id": "prd-acid-etched-satin-glass",
-      "createdAt": "2026-05-26T07:12:00.000Z",
-      "updatedAt": "2026-06-15T07:12:00.000Z",
+      "createdAt": "2026-05-30T07:12:00.000Z",
+      "updatedAt": "2026-06-19T07:12:00.000Z",
       "kind": "product",
       "status": "published",
       "slug": "acid-etched-satin-glass",
@@ -1081,8 +1081,8 @@
     },
     {
       "id": "prd-back-painted-glass",
-      "createdAt": "2026-06-25T07:12:00.000Z",
-      "updatedAt": "2026-07-15T07:12:00.000Z",
+      "createdAt": "2026-06-29T07:12:00.000Z",
+      "updatedAt": "2026-07-19T07:12:00.000Z",
       "kind": "product",
       "status": "published",
       "slug": "back-painted-glass",
@@ -1150,8 +1150,8 @@
     },
     {
       "id": "prd-digital-printed-glass",
-      "createdAt": "2026-11-12T07:12:00.000Z",
-      "updatedAt": "2026-12-02T07:12:00.000Z",
+      "createdAt": "2026-11-16T07:12:00.000Z",
+      "updatedAt": "2026-12-06T07:12:00.000Z",
       "kind": "product",
       "status": "published",
       "slug": "digital-printed-glass",
@@ -1219,8 +1219,8 @@
     },
     {
       "id": "prd-frameless-shower-screen",
-      "createdAt": "2026-04-16T07:12:00.000Z",
-      "updatedAt": "2026-05-06T07:12:00.000Z",
+      "createdAt": "2026-04-20T07:12:00.000Z",
+      "updatedAt": "2026-05-10T07:12:00.000Z",
       "kind": "product",
       "status": "published",
       "slug": "frameless-shower-screen",
@@ -1288,8 +1288,8 @@
     },
     {
       "id": "prd-walk-in-shower-panel",
-      "createdAt": "2026-09-03T07:12:00.000Z",
-      "updatedAt": "2026-09-23T07:12:00.000Z",
+      "createdAt": "2026-09-07T07:12:00.000Z",
+      "updatedAt": "2026-09-27T07:12:00.000Z",
       "kind": "product",
       "status": "published",
       "slug": "walk-in-shower-panel",
@@ -1353,8 +1353,8 @@
     },
     {
       "id": "prd-silver-mirror",
-      "createdAt": "2026-05-06T07:12:00.000Z",
-      "updatedAt": "2026-05-26T07:12:00.000Z",
+      "createdAt": "2026-05-10T07:12:00.000Z",
+      "updatedAt": "2026-05-30T07:12:00.000Z",
       "kind": "product",
       "status": "published",
       "slug": "silver-mirror",
@@ -1423,8 +1423,8 @@
     },
     {
       "id": "prd-antique-mirror",
-      "createdAt": "2026-09-28T07:12:00.000Z",
-      "updatedAt": "2026-10-18T07:12:00.000Z",
+      "createdAt": "2026-10-02T07:12:00.000Z",
+      "updatedAt": "2026-10-22T07:12:00.000Z",
       "kind": "product",
       "status": "published",
       "slug": "antique-mirror",
@@ -1484,8 +1484,8 @@
     },
     {
       "id": "prd-bent-curved-glass",
-      "createdAt": "2026-07-25T07:12:00.000Z",
-      "updatedAt": "2026-08-14T07:12:00.000Z",
+      "createdAt": "2026-07-29T07:12:00.000Z",
+      "updatedAt": "2026-08-18T07:12:00.000Z",
       "kind": "product",
       "status": "published",
       "slug": "bent-curved-glass",
@@ -1554,8 +1554,8 @@
     },
     {
       "id": "prd-custom-processed-glass",
-      "createdAt": "2026-11-22T07:12:00.000Z",
-      "updatedAt": "2026-12-12T07:12:00.000Z",
+      "createdAt": "2026-11-26T07:12:00.000Z",
+      "updatedAt": "2026-12-16T07:12:00.000Z",
       "kind": "product",
       "status": "published",
       "slug": "custom-processed-glass",
@@ -1633,13 +1633,418 @@
           "value": "3210 × 6000 mm"
         }
       ]
+    },
+    {
+      "id": "prd-led-backlit-round-mirror",
+      "createdAt": "2026-12-04T07:12:00.000Z",
+      "updatedAt": "2026-12-16T07:12:00.000Z",
+      "kind": "product",
+      "status": "published",
+      "slug": "led-backlit-round-mirror",
+      "sku": "VT-MIR-700",
+      "category": "mirrors",
+      "featured": true,
+      "images": [
+        "/photos/mirrors/led-backlit-round-mirror-1.jpg",
+        "/photos/mirrors/led-backlit-round-mirror-2.jpg",
+        "/photos/mirrors/led-backlit-round-mirror-3.jpg",
+        "/photos/mirrors/led-backlit-round-mirror-4.jpg",
+        "/photos/mirrors/led-backlit-round-mirror-5.jpg"
+      ],
+      "name": {
+        "en": "Round LED Backlit Mirror",
+        "tr": "Yuvarlak LED Arka Aydınlatmalı Ayna",
+        "ar": "مرآة دائرية بإضاءة LED خلفية"
+      },
+      "summary": {
+        "en": "Round silver mirror with a soft LED halo for bathrooms, entrances and dressing areas.",
+        "tr": "Banyo, giriş ve giyinme alanları için yumuşak LED haleli yuvarlak gümüş ayna.",
+        "ar": "مرآة فضية دائرية بهالة LED ناعمة للحمامات والمداخل وغرف الملابس."
+      },
+      "description": {
+        "en": "A copper-free silver mirror mounted on a recessed frame with a warm or neutral LED strip behind it, so the light washes the wall evenly. Available with a touch switch, dimmer and anti-fog heating pad, in diameters from 50 to 120 cm.",
+        "tr": "Arkasında sıcak veya nötr LED şerit bulunan gömme çerçeveye monte edilmiş bakırsız gümüş ayna; ışık duvara eşit şekilde yayılır. Dokunmatik anahtar, dimmer ve buğu önleyici ısıtıcı ile 50–120 cm çaplarda üretilir.",
+        "ar": "مرآة فضية خالية من النحاس مثبتة على إطار غائر خلفه شريط LED بإضاءة دافئة أو محايدة، فينتشر الضوء على الجدار بشكل متساوٍ. متوفرة بمفتاح لمس ومخفّت إضاءة ووسادة تدفئة مانعة للضباب، بأقطار من 50 إلى 120 سم."
+      },
+      "thicknesses": [
+        4,
+        5
+      ],
+      "colors": [
+        "silver"
+      ],
+      "finishes": [
+        "polished"
+      ],
+      "applications": [
+        "interiors",
+        "furniture"
+      ],
+      "customizations": [
+        "cut-to-size",
+        "shapes",
+        "edge-work"
+      ],
+      "specs": [
+        {
+          "key": "thickness",
+          "value": "4 – 5 mm"
+        },
+        {
+          "key": "maxSize",
+          "value": "Ø 1200 mm"
+        },
+        {
+          "key": "warranty",
+          "value": "2 years (LED)"
+        }
+      ]
+    },
+    {
+      "id": "prd-laser-cut-frame-mirror",
+      "createdAt": "2026-11-28T07:12:00.000Z",
+      "updatedAt": "2026-12-16T07:12:00.000Z",
+      "kind": "product",
+      "status": "published",
+      "slug": "laser-cut-frame-mirror",
+      "sku": "VT-MIR-710",
+      "category": "mirrors",
+      "featured": true,
+      "images": [
+        "/photos/mirrors/laser-cut-frame-mirror-1.jpg",
+        "/photos/mirrors/laser-cut-frame-mirror-2.jpg",
+        "/photos/mirrors/laser-cut-frame-mirror-3.jpg",
+        "/photos/mirrors/laser-cut-frame-mirror-4.jpg",
+        "/photos/mirrors/laser-cut-frame-mirror-5.jpg",
+        "/photos/mirrors/laser-cut-frame-mirror-6.jpg",
+        "/photos/mirrors/laser-cut-frame-mirror-7.jpg"
+      ],
+      "name": {
+        "en": "Laser-Cut Decorative Frame Mirror",
+        "tr": "Lazer Kesim Dekoratif Çerçeveli Ayna",
+        "ar": "مرآة بإطار زخرفي مقصوص بالليزر"
+      },
+      "summary": {
+        "en": "Mirror with a laser-cut patterned border, lit from behind to make the design glow.",
+        "tr": "Desenin parlaması için arkadan aydınlatılan, lazer kesim desenli çerçeveli ayna.",
+        "ar": "مرآة بإطار منقوش مقصوص بالليزر، مضاءة من الخلف ليتوهّج التصميم."
+      },
+      "description": {
+        "en": "The decorative border is cut from mirror or acrylic with a laser, then layered over a second mirror and backlit. Choose a geometric, floral or custom pattern — even a clock face. Round, oval and rectangular shapes are made to measure.",
+        "tr": "Dekoratif çerçeve ayna veya akrilikten lazerle kesilir, ikinci bir aynanın üzerine yerleştirilip arkadan aydınlatılır. Geometrik, çiçekli ya da özel bir desen — hatta saat kadranı — seçebilirsiniz. Yuvarlak, oval ve dikdörtgen formlar ölçüye göre üretilir.",
+        "ar": "يُقص الإطار الزخرفي من المرآة أو الأكريليك بالليزر، ثم يُركّب فوق مرآة ثانية ويُضاء من الخلف. اختر نقشاً هندسياً أو نباتياً أو تصميماً خاصاً — حتى وجه ساعة. تُصنع الأشكال الدائرية والبيضاوية والمستطيلة حسب المقاس."
+      },
+      "thicknesses": [
+        4,
+        5,
+        6
+      ],
+      "colors": [
+        "silver",
+        "bronze"
+      ],
+      "finishes": [
+        "polished",
+        "patterned"
+      ],
+      "applications": [
+        "interiors",
+        "furniture"
+      ],
+      "customizations": [
+        "cut-to-size",
+        "shapes",
+        "edge-work"
+      ],
+      "specs": [
+        {
+          "key": "thickness",
+          "value": "4 – 6 mm"
+        },
+        {
+          "key": "maxSize",
+          "value": "1800 × 1200 mm"
+        },
+        {
+          "key": "warranty",
+          "value": "2 years (LED)"
+        }
+      ]
+    },
+    {
+      "id": "prd-illuminated-pattern-mirror",
+      "createdAt": "2026-11-21T07:12:00.000Z",
+      "updatedAt": "2026-12-11T07:12:00.000Z",
+      "kind": "product",
+      "status": "published",
+      "slug": "illuminated-pattern-mirror",
+      "sku": "VT-MIR-720",
+      "category": "mirrors",
+      "featured": false,
+      "images": [
+        "/photos/mirrors/illuminated-pattern-mirror-1.jpg",
+        "/photos/mirrors/illuminated-pattern-mirror-2.jpg",
+        "/photos/mirrors/illuminated-pattern-mirror-3.jpg",
+        "/photos/mirrors/illuminated-pattern-mirror-4.jpg",
+        "/photos/mirrors/illuminated-pattern-mirror-5.jpg"
+      ],
+      "name": {
+        "en": "Illuminated Pattern Mirror",
+        "tr": "Aydınlatmalı Desenli Ayna",
+        "ar": "مرآة مستطيلة بنقش مضيء"
+      },
+      "summary": {
+        "en": "Rectangular mirror with a sandblasted, light-up motif such as a Greek key or butterflies.",
+        "tr": "Grek motifi veya kelebek gibi kumlanmış, ışıklı desenli dikdörtgen ayna.",
+        "ar": "مرآة مستطيلة بنقش مُسنفر مضيء مثل الزخرفة الإغريقية أو الفراشات."
+      },
+      "description": {
+        "en": "The motif is sandblasted into the silver coating, so light from the LED strip behind the mirror shines through only where the pattern is. A clean, frameless look for bathrooms, hotel rooms and salons.",
+        "tr": "Desen gümüş kaplamaya kumlanır; böylece aynanın arkasındaki LED şeritten gelen ışık yalnızca desenden geçer. Banyolar, otel odaları ve salonlar için sade, çerçevesiz bir görünüm.",
+        "ar": "يُسنفر النقش في الطبقة الفضية، فيمر ضوء شريط LED خلف المرآة من خلال النقش فقط. مظهر نظيف بدون إطار للحمامات وغرف الفنادق والصالونات."
+      },
+      "thicknesses": [
+        5
+      ],
+      "colors": [
+        "silver"
+      ],
+      "finishes": [
+        "sandblasted",
+        "polished"
+      ],
+      "applications": [
+        "interiors"
+      ],
+      "customizations": [
+        "cut-to-size",
+        "holes",
+        "edge-work"
+      ],
+      "specs": [
+        {
+          "key": "thickness",
+          "value": "5 mm"
+        },
+        {
+          "key": "maxSize",
+          "value": "1600 × 1000 mm"
+        },
+        {
+          "key": "warranty",
+          "value": "2 years (LED)"
+        }
+      ]
+    },
+    {
+      "id": "prd-organic-shape-led-mirror",
+      "createdAt": "2026-12-08T07:12:00.000Z",
+      "updatedAt": "2026-12-16T07:12:00.000Z",
+      "kind": "product",
+      "status": "published",
+      "slug": "organic-shape-led-mirror",
+      "sku": "VT-MIR-730",
+      "category": "mirrors",
+      "featured": true,
+      "images": [
+        "/photos/mirrors/organic-shape-led-mirror-1.jpg",
+        "/photos/mirrors/organic-shape-led-mirror-2.jpg",
+        "/photos/mirrors/organic-shape-led-mirror-3.jpg",
+        "/photos/mirrors/organic-shape-led-mirror-4.jpg",
+        "/photos/mirrors/organic-shape-led-mirror-5.jpg",
+        "/photos/mirrors/organic-shape-led-mirror-6.jpg"
+      ],
+      "name": {
+        "en": "Organic-Shape LED Mirror",
+        "tr": "Organik Formlu LED Ayna",
+        "ar": "مرآة بشكل حر مع إضاءة LED"
+      },
+      "summary": {
+        "en": "Free-form mirrors cut from your template, with hidden LED lighting around the edge.",
+        "tr": "Şablonunuzdan kesilen, kenarında gizli LED aydınlatma bulunan serbest formlu aynalar.",
+        "ar": "مرايا بأشكال حرة تُقص حسب قالبك، مع إضاءة LED مخفية حول الحواف."
+      },
+      "description": {
+        "en": "Pebble, wave and asymmetric shapes are cut on a CNC table and finished with a polished edge. They can be set into wall panels, stone or plaster, or mounted floating with an LED glow. We work from a drawing, a paper template or a site measurement.",
+        "tr": "Çakıl, dalga ve asimetrik formlar CNC tezgâhta kesilip parlak kenarla bitirilir. Duvar panellerine, taşa veya alçıya gömülebilir ya da LED ışıltılı yüzer montajla asılabilir. Çizim, kâğıt şablon veya yerinde ölçüye göre çalışırız.",
+        "ar": "تُقص أشكال الحصى والموج والأشكال غير المتناظرة على طاولة CNC وتُنهى بحافة مصقولة. يمكن تركيبها داخل ألواح الجدران أو الحجر أو الجبس، أو تعليقها بشكل عائم مع توهّج LED. نعمل من رسمة أو قالب ورقي أو قياس في الموقع."
+      },
+      "thicknesses": [
+        4,
+        5,
+        6
+      ],
+      "colors": [
+        "silver",
+        "bronze",
+        "grey"
+      ],
+      "finishes": [
+        "polished"
+      ],
+      "applications": [
+        "interiors",
+        "furniture"
+      ],
+      "customizations": [
+        "shapes",
+        "cut-to-size",
+        "edge-work"
+      ],
+      "specs": [
+        {
+          "key": "thickness",
+          "value": "4 – 6 mm"
+        },
+        {
+          "key": "maxSize",
+          "value": "2400 × 1400 mm"
+        },
+        {
+          "key": "edgeWork",
+          "value": "Polished (CNC)"
+        }
+      ]
+    },
+    {
+      "id": "prd-bevelled-mirror-wall-panels",
+      "createdAt": "2026-11-11T07:12:00.000Z",
+      "updatedAt": "2026-12-01T07:12:00.000Z",
+      "kind": "product",
+      "status": "published",
+      "slug": "bevelled-mirror-wall-panels",
+      "sku": "VT-MIR-740",
+      "category": "mirrors",
+      "featured": false,
+      "images": [
+        "/photos/mirrors/bevelled-mirror-wall-panels-1.jpg",
+        "/photos/mirrors/bevelled-mirror-wall-panels-2.jpg",
+        "/photos/mirrors/bevelled-mirror-wall-panels-3.jpg",
+        "/photos/mirrors/bevelled-mirror-wall-panels-4.jpg",
+        "/photos/mirrors/bevelled-mirror-wall-panels-5.jpg",
+        "/photos/mirrors/bevelled-mirror-wall-panels-6.jpg"
+      ],
+      "name": {
+        "en": "Bevelled Mirror Wall Panels",
+        "tr": "Bizoteli Ayna Duvar Panelleri",
+        "ar": "ألواح جدران من المرايا المشطوفة"
+      },
+      "summary": {
+        "en": "Diamond, grid and diagonal mirror cladding that makes rooms feel larger and brighter.",
+        "tr": "Mekânları daha geniş ve aydınlık gösteren baklava, ızgara ve çapraz ayna kaplamalar.",
+        "ar": "تكسية جدران بالمرايا بنقوش معيّنة وشبكية ومائلة تجعل المساحات أوسع وأكثر إشراقاً."
+      },
+      "description": {
+        "en": "Individual mirror tiles with bevelled edges are cut to a layout drawing and fixed to the wall with mirror adhesive, optionally with brass or steel joint strips. Clear, bronze and grey mirror can be combined in one wall.",
+        "tr": "Bizote kenarlı tekil ayna karolar yerleşim çizimine göre kesilir ve ayna yapıştırıcısıyla, isteğe bağlı pirinç veya çelik derz profilleriyle duvara sabitlenir. Tek duvarda şeffaf, bronz ve füme ayna birlikte kullanılabilir.",
+        "ar": "تُقص بلاطات مرايا منفصلة بحواف مشطوفة حسب مخطط التوزيع، وتُثبّت على الجدار بلاصق المرايا، مع فواصل نحاسية أو فولاذية اختيارية. يمكن الجمع بين المرآة الشفافة والبرونزية والرمادية في جدار واحد."
+      },
+      "thicknesses": [
+        4,
+        5,
+        6
+      ],
+      "colors": [
+        "silver",
+        "bronze",
+        "grey"
+      ],
+      "finishes": [
+        "polished",
+        "antique"
+      ],
+      "applications": [
+        "interiors"
+      ],
+      "customizations": [
+        "cut-to-size",
+        "shapes",
+        "edge-work"
+      ],
+      "specs": [
+        {
+          "key": "thickness",
+          "value": "4 – 6 mm"
+        },
+        {
+          "key": "edgeWork",
+          "value": "Bevelled 10 – 25 mm"
+        },
+        {
+          "key": "maxSize",
+          "value": "2550 × 1600 mm"
+        }
+      ]
+    },
+    {
+      "id": "prd-salon-vanity-led-mirror",
+      "createdAt": "2026-11-06T07:12:00.000Z",
+      "updatedAt": "2026-11-26T07:12:00.000Z",
+      "kind": "product",
+      "status": "published",
+      "slug": "salon-vanity-led-mirror",
+      "sku": "VT-MIR-750",
+      "category": "mirrors",
+      "featured": false,
+      "images": [
+        "/photos/mirrors/salon-vanity-led-mirror-1.jpg",
+        "/photos/mirrors/salon-vanity-led-mirror-2.jpg",
+        "/photos/mirrors/salon-vanity-led-mirror-3.jpg"
+      ],
+      "name": {
+        "en": "Salon & Vanity LED Mirror",
+        "tr": "Kuaför ve Lavabo LED Aynası",
+        "ar": "مرآة LED للصالونات والمغاسل"
+      },
+      "summary": {
+        "en": "Bright, even front lighting for hair salons, make-up stations and bathroom vanities.",
+        "tr": "Kuaförler, makyaj istasyonları ve banyo lavaboları için parlak ve eşit ön aydınlatma.",
+        "ar": "إضاءة أمامية ساطعة ومتساوية لصالونات الشعر ومحطات المكياج ومغاسل الحمامات."
+      },
+      "description": {
+        "en": "A frosted light band around the mirror gives shadow-free light on the face. Pill, rectangular and rounded shapes are available, with optional anti-fog pad, touch switch and colour-temperature control. Series production for salons and hotels.",
+        "tr": "Aynanın çevresindeki buzlu ışık bandı yüzde gölgesiz ışık sağlar. Kapsül, dikdörtgen ve yuvarlatılmış formlar; isteğe bağlı buğu önleyici, dokunmatik anahtar ve renk sıcaklığı kontrolüyle. Salon ve oteller için seri üretim.",
+        "ar": "شريط ضوئي مُثلّج حول المرآة يعطي إضاءة على الوجه بدون ظلال. متوفرة بأشكال كبسولة ومستطيلة ومستديرة الزوايا، مع وسادة مانعة للضباب ومفتاح لمس والتحكم بدرجة حرارة اللون كخيارات. إنتاج بالجملة للصالونات والفنادق."
+      },
+      "thicknesses": [
+        5
+      ],
+      "colors": [
+        "silver"
+      ],
+      "finishes": [
+        "sandblasted",
+        "polished"
+      ],
+      "applications": [
+        "interiors",
+        "furniture"
+      ],
+      "customizations": [
+        "cut-to-size",
+        "holes"
+      ],
+      "specs": [
+        {
+          "key": "thickness",
+          "value": "5 mm"
+        },
+        {
+          "key": "maxSize",
+          "value": "1800 × 900 mm"
+        },
+        {
+          "key": "warranty",
+          "value": "2 years (LED)"
+        }
+      ]
     }
   ],
   "accessories": [
     {
       "id": "acc-wall-to-glass-shower-hinge",
-      "createdAt": "2026-03-27T07:12:00.000Z",
-      "updatedAt": "2026-04-16T07:12:00.000Z",
+      "createdAt": "2026-03-31T07:12:00.000Z",
+      "updatedAt": "2026-04-20T07:12:00.000Z",
       "kind": "accessory",
       "status": "published",
       "slug": "wall-to-glass-shower-hinge",
@@ -1705,8 +2110,8 @@
     },
     {
       "id": "acc-glass-to-glass-hinge-180",
-      "createdAt": "2026-06-15T07:12:00.000Z",
-      "updatedAt": "2026-07-05T07:12:00.000Z",
+      "createdAt": "2026-06-19T07:12:00.000Z",
+      "updatedAt": "2026-07-09T07:12:00.000Z",
       "kind": "accessory",
       "status": "published",
       "slug": "glass-to-glass-hinge-180",
@@ -1766,8 +2171,8 @@
     },
     {
       "id": "acc-back-to-back-pull-handle",
-      "createdAt": "2026-04-26T07:12:00.000Z",
-      "updatedAt": "2026-05-16T07:12:00.000Z",
+      "createdAt": "2026-04-30T07:12:00.000Z",
+      "updatedAt": "2026-05-20T07:12:00.000Z",
       "kind": "accessory",
       "status": "published",
       "slug": "back-to-back-pull-handle",
@@ -1825,8 +2230,8 @@
     },
     {
       "id": "acc-round-knob-handle",
-      "createdAt": "2026-09-13T07:12:00.000Z",
-      "updatedAt": "2026-10-03T07:12:00.000Z",
+      "createdAt": "2026-09-17T07:12:00.000Z",
+      "updatedAt": "2026-10-07T07:12:00.000Z",
       "kind": "accessory",
       "status": "published",
       "slug": "round-knob-handle",
@@ -1880,8 +2285,8 @@
     },
     {
       "id": "acc-balustrade-glass-clamp",
-      "createdAt": "2026-05-16T07:12:00.000Z",
-      "updatedAt": "2026-06-05T07:12:00.000Z",
+      "createdAt": "2026-05-20T07:12:00.000Z",
+      "updatedAt": "2026-06-09T07:12:00.000Z",
       "kind": "accessory",
       "status": "published",
       "slug": "balustrade-glass-clamp",
@@ -1938,8 +2343,8 @@
     },
     {
       "id": "acc-glass-shelf-clamp",
-      "createdAt": "2026-08-14T07:12:00.000Z",
-      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "createdAt": "2026-08-18T07:12:00.000Z",
+      "updatedAt": "2026-09-07T07:12:00.000Z",
       "kind": "accessory",
       "status": "published",
       "slug": "glass-shelf-clamp",
@@ -1992,8 +2397,8 @@
     },
     {
       "id": "acc-balustrade-base-shoe-profile",
-      "createdAt": "2026-07-05T07:12:00.000Z",
-      "updatedAt": "2026-07-25T07:12:00.000Z",
+      "createdAt": "2026-07-09T07:12:00.000Z",
+      "updatedAt": "2026-07-29T07:12:00.000Z",
       "kind": "accessory",
       "status": "published",
       "slug": "balustrade-base-shoe-profile",
@@ -2052,8 +2457,8 @@
     },
     {
       "id": "acc-aluminium-u-channel",
-      "createdAt": "2026-09-23T07:12:00.000Z",
-      "updatedAt": "2026-10-13T07:12:00.000Z",
+      "createdAt": "2026-09-27T07:12:00.000Z",
+      "updatedAt": "2026-10-17T07:12:00.000Z",
       "kind": "accessory",
       "status": "published",
       "slug": "aluminium-u-channel",
@@ -2110,8 +2515,8 @@
     },
     {
       "id": "acc-top-hung-sliding-system",
-      "createdAt": "2026-07-25T07:12:00.000Z",
-      "updatedAt": "2026-08-14T07:12:00.000Z",
+      "createdAt": "2026-07-29T07:12:00.000Z",
+      "updatedAt": "2026-08-18T07:12:00.000Z",
       "kind": "accessory",
       "status": "published",
       "slug": "top-hung-sliding-system",
@@ -2171,8 +2576,8 @@
     },
     {
       "id": "acc-exposed-barn-sliding-kit",
-      "createdAt": "2026-10-23T07:12:00.000Z",
-      "updatedAt": "2026-11-12T07:12:00.000Z",
+      "createdAt": "2026-10-27T07:12:00.000Z",
+      "updatedAt": "2026-11-16T07:12:00.000Z",
       "kind": "accessory",
       "status": "published",
       "slug": "exposed-barn-sliding-kit",
@@ -2226,8 +2631,8 @@
     },
     {
       "id": "acc-shower-stabiliser-bar",
-      "createdAt": "2026-06-05T07:12:00.000Z",
-      "updatedAt": "2026-06-25T07:12:00.000Z",
+      "createdAt": "2026-06-09T07:12:00.000Z",
+      "updatedAt": "2026-06-29T07:12:00.000Z",
       "kind": "accessory",
       "status": "published",
       "slug": "shower-stabiliser-bar",
@@ -2284,8 +2689,8 @@
     },
     {
       "id": "acc-magnetic-seal-profile",
-      "createdAt": "2026-10-03T07:12:00.000Z",
-      "updatedAt": "2026-10-23T07:12:00.000Z",
+      "createdAt": "2026-10-07T07:12:00.000Z",
+      "updatedAt": "2026-10-27T07:12:00.000Z",
       "kind": "accessory",
       "status": "published",
       "slug": "magnetic-seal-profile",
@@ -2334,8 +2739,8 @@
     },
     {
       "id": "acc-four-arm-spider-fitting",
-      "createdAt": "2026-08-24T07:12:00.000Z",
-      "updatedAt": "2026-09-13T07:12:00.000Z",
+      "createdAt": "2026-08-28T07:12:00.000Z",
+      "updatedAt": "2026-09-17T07:12:00.000Z",
       "kind": "accessory",
       "status": "published",
       "slug": "four-arm-spider-fitting",
@@ -2389,8 +2794,8 @@
     },
     {
       "id": "acc-glass-standoff-fixing",
-      "createdAt": "2026-11-02T07:12:00.000Z",
-      "updatedAt": "2026-11-22T07:12:00.000Z",
+      "createdAt": "2026-11-06T07:12:00.000Z",
+      "updatedAt": "2026-11-26T07:12:00.000Z",
       "kind": "accessory",
       "status": "published",
       "slug": "glass-standoff-fixing",
@@ -2448,8 +2853,8 @@
   "services": [
     {
       "id": "srv-manufacturing",
-      "createdAt": "2026-08-14T07:12:00.000Z",
-      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "createdAt": "2026-08-18T07:12:00.000Z",
+      "updatedAt": "2026-09-07T07:12:00.000Z",
       "slug": "custom-glass-manufacturing",
       "icon": "factory",
       "order": 1,
@@ -2495,8 +2900,8 @@
     },
     {
       "id": "srv-processing",
-      "createdAt": "2026-08-14T07:12:00.000Z",
-      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "createdAt": "2026-08-18T07:12:00.000Z",
+      "updatedAt": "2026-09-07T07:12:00.000Z",
       "slug": "glass-cutting-and-processing",
       "icon": "scissors",
       "order": 2,
@@ -2542,8 +2947,8 @@
     },
     {
       "id": "srv-installation",
-      "createdAt": "2026-08-14T07:12:00.000Z",
-      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "createdAt": "2026-08-18T07:12:00.000Z",
+      "updatedAt": "2026-09-07T07:12:00.000Z",
       "slug": "installation",
       "icon": "hard-hat",
       "order": 3,
@@ -2589,8 +2994,8 @@
     },
     {
       "id": "srv-architectural",
-      "createdAt": "2026-08-14T07:12:00.000Z",
-      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "createdAt": "2026-08-18T07:12:00.000Z",
+      "updatedAt": "2026-09-07T07:12:00.000Z",
       "slug": "architectural-glass-solutions",
       "icon": "building",
       "order": 4,
@@ -2636,8 +3041,8 @@
     },
     {
       "id": "srv-consultation",
-      "createdAt": "2026-08-14T07:12:00.000Z",
-      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "createdAt": "2026-08-18T07:12:00.000Z",
+      "updatedAt": "2026-09-07T07:12:00.000Z",
       "slug": "technical-consultation",
       "icon": "compass",
       "order": 5,
@@ -2685,8 +3090,8 @@
   "projects": [
     {
       "id": "prj-levent-office-tower",
-      "createdAt": "2026-10-13T07:12:00.000Z",
-      "updatedAt": "2026-11-02T07:12:00.000Z",
+      "createdAt": "2026-10-17T07:12:00.000Z",
+      "updatedAt": "2026-11-06T07:12:00.000Z",
       "status": "published",
       "slug": "levent-office-tower",
       "category": "office",
@@ -2745,8 +3150,8 @@
     },
     {
       "id": "prj-bodrum-cliff-villa",
-      "createdAt": "2026-08-14T07:12:00.000Z",
-      "updatedAt": "2026-09-03T07:12:00.000Z",
+      "createdAt": "2026-08-18T07:12:00.000Z",
+      "updatedAt": "2026-09-07T07:12:00.000Z",
       "status": "published",
       "slug": "bodrum-cliff-villa",
       "category": "residential",
@@ -2805,8 +3210,8 @@
     },
     {
       "id": "prj-maslak-tech-campus",
-      "createdAt": "2026-05-26T07:12:00.000Z",
-      "updatedAt": "2026-06-15T07:12:00.000Z",
+      "createdAt": "2026-05-30T07:12:00.000Z",
+      "updatedAt": "2026-06-19T07:12:00.000Z",
       "status": "published",
       "slug": "maslak-tech-campus",
       "category": "office",
@@ -2865,8 +3270,8 @@
     },
     {
       "id": "prj-bosphorus-residence",
-      "createdAt": "2026-09-13T07:12:00.000Z",
-      "updatedAt": "2026-10-03T07:12:00.000Z",
+      "createdAt": "2026-09-17T07:12:00.000Z",
+      "updatedAt": "2026-10-07T07:12:00.000Z",
       "status": "published",
       "slug": "bosphorus-residence",
       "category": "residential",
@@ -2925,8 +3330,8 @@
     },
     {
       "id": "prj-galata-boutique-hotel",
-      "createdAt": "2026-07-15T07:12:00.000Z",
-      "updatedAt": "2026-08-04T07:12:00.000Z",
+      "createdAt": "2026-07-19T07:12:00.000Z",
+      "updatedAt": "2026-08-08T07:12:00.000Z",
       "status": "published",
       "slug": "galata-boutique-hotel",
       "category": "interior",
@@ -2985,8 +3390,8 @@
     },
     {
       "id": "prj-atasehir-retail-atrium",
-      "createdAt": "2026-03-27T07:12:00.000Z",
-      "updatedAt": "2026-04-16T07:12:00.000Z",
+      "createdAt": "2026-03-31T07:12:00.000Z",
+      "updatedAt": "2026-04-20T07:12:00.000Z",
       "status": "published",
       "slug": "atasehir-retail-atrium",
       "category": "commercial",
@@ -3040,8 +3445,8 @@
     },
     {
       "id": "prj-forest-house",
-      "createdAt": "2026-11-12T07:12:00.000Z",
-      "updatedAt": "2026-12-02T07:12:00.000Z",
+      "createdAt": "2026-11-16T07:12:00.000Z",
+      "updatedAt": "2026-12-06T07:12:00.000Z",
       "status": "published",
       "slug": "forest-house",
       "category": "residential",
@@ -3094,8 +3499,8 @@
     },
     {
       "id": "prj-nisantasi-apartment",
-      "createdAt": "2026-09-28T07:12:00.000Z",
-      "updatedAt": "2026-10-18T07:12:00.000Z",
+      "createdAt": "2026-10-02T07:12:00.000Z",
+      "updatedAt": "2026-10-22T07:12:00.000Z",
       "status": "published",
       "slug": "nisantasi-apartment",
       "category": "interior",
@@ -3149,6 +3554,180 @@
           "en": "Back-painted kitchen wall",
           "tr": "Arkası boyalı mutfak duvarı",
           "ar": "جدار مطبخ من الزجاج المطلي"
+        }
+      ]
+    },
+    {
+      "id": "prj-beauty-salon-mirrors",
+      "createdAt": "2026-11-26T07:12:00.000Z",
+      "updatedAt": "2026-12-16T07:12:00.000Z",
+      "status": "published",
+      "slug": "beauty-salon-mirrors",
+      "category": "commercial",
+      "featured": true,
+      "year": 2026,
+      "client": "Lumière Beauty",
+      "area": "140 m²",
+      "cover": "/photos/mirrors/project-beauty-salon-1.jpg",
+      "gallery": [
+        "/photos/mirrors/project-beauty-salon-4.jpg",
+        "/photos/mirrors/project-beauty-salon-3.jpg",
+        "/photos/mirrors/project-beauty-salon-2.jpg"
+      ],
+      "products": [
+        "organic-shape-led-mirror",
+        "salon-vanity-led-mirror"
+      ],
+      "title": {
+        "en": "Beauty Salon Mirror Fit-Out",
+        "tr": "Güzellik Salonu Ayna Uygulaması",
+        "ar": "تجهيز صالون تجميل بالمرايا"
+      },
+      "location": {
+        "en": "Kadıköy, Istanbul",
+        "tr": "Kadıköy, İstanbul",
+        "ar": "كاديكوي، إسطنبول"
+      },
+      "summary": {
+        "en": "Organic LED mirrors set into textured plaster walls for every styling station.",
+        "tr": "Her kuaför istasyonu için dokulu sıva duvarlara gömülü organik LED aynalar.",
+        "ar": "مرايا LED بأشكال حرة مدمجة في جدران جبسية محفورة لكل محطة تصفيف."
+      },
+      "description": {
+        "en": "We measured each station on site, cut free-form mirrors to match the sculpted plaster and installed hidden LED strips behind them. Glass shelves under each mirror and pill-shaped vanity mirrors complete the salon.",
+        "tr": "Her istasyonu yerinde ölçtük, heykelsi sıvaya uygun serbest formlu aynalar kestik ve arkalarına gizli LED şeritler monte ettik. Her aynanın altındaki cam raflar ve kapsül formlu aynalar salonu tamamlıyor.",
+        "ar": "قسنا كل محطة في الموقع، وقصصنا مرايا بأشكال حرة تطابق الجبس المنحوت، وركّبنا خلفها شرائط LED مخفية. وتكتمل الصالة برفوف زجاجية تحت كل مرآة ومرايا بشكل كبسولة."
+      },
+      "materials": [
+        {
+          "en": "Free-form silver mirrors, 5 mm",
+          "tr": "Serbest formlu gümüş aynalar, 5 mm",
+          "ar": "مرايا فضية بأشكال حرة، 5 مم"
+        },
+        {
+          "en": "Hidden warm-white LED strips",
+          "tr": "Gizli sıcak beyaz LED şeritler",
+          "ar": "شرائط LED بيضاء دافئة مخفية"
+        },
+        {
+          "en": "Tempered glass shelves",
+          "tr": "Temperli cam raflar",
+          "ar": "رفوف من الزجاج المقسّى"
+        }
+      ]
+    },
+    {
+      "id": "prj-residence-entrance-mirror-wall",
+      "createdAt": "2026-11-01T07:12:00.000Z",
+      "updatedAt": "2026-11-21T07:12:00.000Z",
+      "status": "published",
+      "slug": "residence-entrance-mirror-wall",
+      "category": "residential",
+      "featured": true,
+      "year": 2025,
+      "client": "Private residence",
+      "area": "35 m²",
+      "cover": "/photos/mirrors/project-entrance-mirror-wall-4.jpg",
+      "gallery": [
+        "/photos/mirrors/project-entrance-mirror-wall-2.jpg",
+        "/photos/mirrors/project-entrance-mirror-wall-3.jpg",
+        "/photos/mirrors/project-entrance-mirror-wall-1.jpg"
+      ],
+      "products": [
+        "organic-shape-led-mirror",
+        "led-backlit-round-mirror",
+        "laser-cut-frame-mirror"
+      ],
+      "title": {
+        "en": "Residence Entrance Mirror Wall",
+        "tr": "Konut Girişi Ayna Duvarı",
+        "ar": "جدار مرايا لمدخل منزل"
+      },
+      "location": {
+        "en": "Beylikdüzü, Istanbul",
+        "tr": "Beylikdüzü, İstanbul",
+        "ar": "بيليك دوزو، إسطنبول"
+      },
+      "summary": {
+        "en": "A backlit free-form mirror set into a timber slat wall, with a floating round mirror.",
+        "tr": "Ahşap çıtalı duvara gömülü arkadan aydınlatmalı serbest form ayna ve yüzer yuvarlak ayna.",
+        "ar": "مرآة بشكل حر مضاءة من الخلف داخل جدار من الشرائح الخشبية، مع مرآة دائرية عائمة."
+      },
+      "description": {
+        "en": "The client wanted the entrance to feel larger and welcoming. We templated the timber wall, cut a full-height organic mirror to fit the opening and added a round LED mirror above the console. The lighting runs on the hallway switch.",
+        "tr": "Müşteri girişin daha geniş ve davetkâr görünmesini istedi. Ahşap duvarın şablonunu çıkardık, açıklığa uygun boy aynası kestik ve konsolun üstüne yuvarlak bir LED ayna ekledik. Aydınlatma koridor anahtarına bağlı.",
+        "ar": "أراد العميل أن يبدو المدخل أوسع وأكثر ترحيباً. أخذنا قالب الجدار الخشبي، وقصصنا مرآة بطول الجدار بشكل حر تناسب الفتحة، وأضفنا مرآة LED دائرية فوق الطاولة. والإضاءة موصولة بمفتاح الممر."
+      },
+      "materials": [
+        {
+          "en": "Full-height free-form mirror",
+          "tr": "Boy boyu serbest form ayna",
+          "ar": "مرآة بطول الجدار بشكل حر"
+        },
+        {
+          "en": "Round LED backlit mirror, Ø 600 mm",
+          "tr": "Yuvarlak LED aydınlatmalı ayna, Ø 600 mm",
+          "ar": "مرآة دائرية بإضاءة LED، قطر 600 مم"
+        }
+      ]
+    },
+    {
+      "id": "prj-luxury-bathrooms-led-mirrors",
+      "createdAt": "2026-10-07T07:12:00.000Z",
+      "updatedAt": "2026-10-27T07:12:00.000Z",
+      "status": "published",
+      "slug": "luxury-bathrooms-led-mirrors",
+      "category": "interior",
+      "featured": false,
+      "year": 2025,
+      "client": "Marmara Residences",
+      "area": "12 bathrooms",
+      "cover": "/photos/mirrors/project-luxury-bathrooms-5.jpg",
+      "gallery": [
+        "/photos/mirrors/project-luxury-bathrooms-2.jpg",
+        "/photos/mirrors/project-luxury-bathrooms-3.jpg",
+        "/photos/mirrors/project-luxury-bathrooms-4.jpg",
+        "/photos/mirrors/project-luxury-bathrooms-1.jpg"
+      ],
+      "products": [
+        "led-backlit-round-mirror",
+        "organic-shape-led-mirror"
+      ],
+      "title": {
+        "en": "Luxury Bathrooms with LED Mirrors",
+        "tr": "LED Aynalı Lüks Banyolar",
+        "ar": "حمامات فاخرة بمرايا LED"
+      },
+      "location": {
+        "en": "Ataşehir, Istanbul",
+        "tr": "Ataşehir, İstanbul",
+        "ar": "أتاشهير، إسطنبول"
+      },
+      "summary": {
+        "en": "Backlit round, pebble and multi-circle mirrors for twelve show-flat bathrooms.",
+        "tr": "On iki örnek daire banyosu için arkadan aydınlatmalı yuvarlak, çakıl ve çoklu daire aynalar.",
+        "ar": "مرايا دائرية وبشكل الحصى ومتعددة الدوائر مضاءة من الخلف لاثني عشر حماماً في شقق نموذجية."
+      },
+      "description": {
+        "en": "Each bathroom received a different mirror concept to match its stone and joinery. All mirrors have anti-fog pads and warm LED lighting, and were installed with concealed fixings so they appear to float on the wall.",
+        "tr": "Her banyoya taşına ve mobilyasına uygun farklı bir ayna konsepti uygulandı. Tüm aynalarda buğu önleyici ısıtıcı ve sıcak LED aydınlatma bulunur; duvarda yüzüyormuş gibi görünmeleri için gizli bağlantılarla monte edildi.",
+        "ar": "حصل كل حمام على تصميم مرآة مختلف يناسب الحجر والخزائن فيه. كل المرايا مزودة بوسادات مانعة للضباب وإضاءة LED دافئة، ورُكّبت بتثبيت مخفي فتبدو كأنها عائمة على الجدار."
+      },
+      "materials": [
+        {
+          "en": "Round and pebble LED mirrors",
+          "tr": "Yuvarlak ve çakıl formlu LED aynalar",
+          "ar": "مرايا LED دائرية وبشكل الحصى"
+        },
+        {
+          "en": "Anti-fog heating pads",
+          "tr": "Buğu önleyici ısıtıcılar",
+          "ar": "وسادات تدفئة مانعة للضباب"
+        },
+        {
+          "en": "Concealed wall fixings",
+          "tr": "Gizli duvar bağlantıları",
+          "ar": "تثبيت جداري مخفي"
         }
       ]
     }
@@ -3299,8 +3878,8 @@
     {
       "id": "quo-1",
       "reference": "VQ-24037",
-      "createdAt": "2026-12-11T07:12:00.000Z",
-      "updatedAt": "2026-12-12T07:12:00.000Z",
+      "createdAt": "2026-12-15T07:12:00.000Z",
+      "updatedAt": "2026-12-16T07:12:00.000Z",
       "status": "new",
       "internalNote": "",
       "data": {
@@ -3334,8 +3913,8 @@
     {
       "id": "quo-2",
       "reference": "VQ-24074",
-      "createdAt": "2026-12-10T08:12:00.000Z",
-      "updatedAt": "2026-12-11T07:12:00.000Z",
+      "createdAt": "2026-12-14T08:12:00.000Z",
+      "updatedAt": "2026-12-15T07:12:00.000Z",
       "status": "new",
       "internalNote": "",
       "data": {
@@ -3369,8 +3948,8 @@
     {
       "id": "quo-3",
       "reference": "VQ-24111",
-      "createdAt": "2026-12-07T09:12:00.000Z",
-      "updatedAt": "2026-12-08T07:12:00.000Z",
+      "createdAt": "2026-12-11T09:12:00.000Z",
+      "updatedAt": "2026-12-12T07:12:00.000Z",
       "status": "reviewing",
       "internalNote": "",
       "data": {
@@ -3398,8 +3977,8 @@
     {
       "id": "quo-4",
       "reference": "VQ-24148",
-      "createdAt": "2026-11-30T10:12:00.000Z",
-      "updatedAt": "2026-12-01T07:12:00.000Z",
+      "createdAt": "2026-12-04T10:12:00.000Z",
+      "updatedAt": "2026-12-05T07:12:00.000Z",
       "status": "quoted",
       "internalNote": "Sent proposal v2 with triple-glazed option.",
       "data": {
@@ -3427,8 +4006,8 @@
     {
       "id": "quo-5",
       "reference": "VQ-24185",
-      "createdAt": "2026-11-18T11:12:00.000Z",
-      "updatedAt": "2026-11-19T07:12:00.000Z",
+      "createdAt": "2026-11-22T11:12:00.000Z",
+      "updatedAt": "2026-11-23T07:12:00.000Z",
       "status": "won",
       "internalNote": "PO received. Production week 47.",
       "data": {
@@ -3456,8 +4035,8 @@
     {
       "id": "quo-6",
       "reference": "VQ-24222",
-      "createdAt": "2026-11-04T12:12:00.000Z",
-      "updatedAt": "2026-11-05T07:12:00.000Z",
+      "createdAt": "2026-11-08T12:12:00.000Z",
+      "updatedAt": "2026-11-09T07:12:00.000Z",
       "status": "quoted",
       "internalNote": "",
       "data": {
@@ -3485,8 +4064,8 @@
     {
       "id": "quo-7",
       "reference": "VQ-24259",
-      "createdAt": "2026-10-21T13:12:00.000Z",
-      "updatedAt": "2026-10-22T07:12:00.000Z",
+      "createdAt": "2026-10-25T13:12:00.000Z",
+      "updatedAt": "2026-10-26T07:12:00.000Z",
       "status": "won",
       "internalNote": "",
       "data": {
@@ -3514,8 +4093,8 @@
     {
       "id": "quo-8",
       "reference": "VQ-24296",
-      "createdAt": "2026-10-03T06:12:00.000Z",
-      "updatedAt": "2026-10-04T07:12:00.000Z",
+      "createdAt": "2026-10-07T06:12:00.000Z",
+      "updatedAt": "2026-10-08T07:12:00.000Z",
       "status": "closed",
       "internalNote": "Customer chose another supplier.",
       "data": {
@@ -3543,8 +4122,8 @@
     {
       "id": "quo-9",
       "reference": "VQ-24333",
-      "createdAt": "2026-09-18T07:12:00.000Z",
-      "updatedAt": "2026-09-19T07:12:00.000Z",
+      "createdAt": "2026-09-22T07:12:00.000Z",
+      "updatedAt": "2026-09-23T07:12:00.000Z",
       "status": "won",
       "internalNote": "",
       "data": {
@@ -3572,8 +4151,8 @@
     {
       "id": "quo-10",
       "reference": "VQ-24370",
-      "createdAt": "2026-09-07T08:12:00.000Z",
-      "updatedAt": "2026-09-08T07:12:00.000Z",
+      "createdAt": "2026-09-11T08:12:00.000Z",
+      "updatedAt": "2026-09-12T07:12:00.000Z",
       "status": "closed",
       "internalNote": "",
       "data": {
@@ -3601,8 +4180,8 @@
     {
       "id": "quo-11",
       "reference": "VQ-24407",
-      "createdAt": "2026-08-24T09:12:00.000Z",
-      "updatedAt": "2026-08-25T07:12:00.000Z",
+      "createdAt": "2026-08-28T09:12:00.000Z",
+      "updatedAt": "2026-08-29T07:12:00.000Z",
       "status": "won",
       "internalNote": "",
       "data": {
@@ -3630,8 +4209,8 @@
     {
       "id": "quo-12",
       "reference": "VQ-24444",
-      "createdAt": "2026-08-16T10:12:00.000Z",
-      "updatedAt": "2026-08-17T07:12:00.000Z",
+      "createdAt": "2026-08-20T10:12:00.000Z",
+      "updatedAt": "2026-08-21T07:12:00.000Z",
       "status": "closed",
       "internalNote": "",
       "data": {
@@ -3659,8 +4238,8 @@
     {
       "id": "quo-13",
       "reference": "VQ-24481",
-      "createdAt": "2026-08-03T11:12:00.000Z",
-      "updatedAt": "2026-08-04T07:12:00.000Z",
+      "createdAt": "2026-08-07T11:12:00.000Z",
+      "updatedAt": "2026-08-08T07:12:00.000Z",
       "status": "won",
       "internalNote": "",
       "data": {
@@ -3688,8 +4267,8 @@
     {
       "id": "quo-14",
       "reference": "VQ-24518",
-      "createdAt": "2026-07-20T12:12:00.000Z",
-      "updatedAt": "2026-07-21T07:12:00.000Z",
+      "createdAt": "2026-07-24T12:12:00.000Z",
+      "updatedAt": "2026-07-25T07:12:00.000Z",
       "status": "won",
       "internalNote": "",
       "data": {
@@ -3717,8 +4296,8 @@
     {
       "id": "quo-15",
       "reference": "VQ-24555",
-      "createdAt": "2026-07-05T13:12:00.000Z",
-      "updatedAt": "2026-07-06T07:12:00.000Z",
+      "createdAt": "2026-07-09T13:12:00.000Z",
+      "updatedAt": "2026-07-10T07:12:00.000Z",
       "status": "closed",
       "internalNote": "",
       "data": {
@@ -3746,8 +4325,8 @@
     {
       "id": "quo-16",
       "reference": "VQ-24592",
-      "createdAt": "2026-11-27T06:12:00.000Z",
-      "updatedAt": "2026-11-28T07:12:00.000Z",
+      "createdAt": "2026-12-01T06:12:00.000Z",
+      "updatedAt": "2026-12-02T07:12:00.000Z",
       "status": "reviewing",
       "internalNote": "",
       "data": {
@@ -3775,8 +4354,8 @@
     {
       "id": "quo-17",
       "reference": "VQ-24629",
-      "createdAt": "2026-10-29T07:12:00.000Z",
-      "updatedAt": "2026-10-30T07:12:00.000Z",
+      "createdAt": "2026-11-02T07:12:00.000Z",
+      "updatedAt": "2026-11-03T07:12:00.000Z",
       "status": "quoted",
       "internalNote": "",
       "data": {
@@ -3804,8 +4383,8 @@
     {
       "id": "quo-18",
       "reference": "VQ-24666",
-      "createdAt": "2026-10-10T08:12:00.000Z",
-      "updatedAt": "2026-10-11T07:12:00.000Z",
+      "createdAt": "2026-10-14T08:12:00.000Z",
+      "updatedAt": "2026-10-15T07:12:00.000Z",
       "status": "won",
       "internalNote": "",
       "data": {
@@ -3834,8 +4413,8 @@
   "messages": [
     {
       "id": "msg-1",
-      "createdAt": "2026-12-12T08:12:00.000Z",
-      "updatedAt": "2026-12-12T08:12:00.000Z",
+      "createdAt": "2026-12-16T08:12:00.000Z",
+      "updatedAt": "2026-12-16T08:12:00.000Z",
       "status": "unread",
       "name": "Hande Yücel",
       "email": "hande.yucel@example.com",
@@ -3845,8 +4424,8 @@
     },
     {
       "id": "msg-2",
-      "createdAt": "2026-12-11T12:12:00.000Z",
-      "updatedAt": "2026-12-11T12:12:00.000Z",
+      "createdAt": "2026-12-15T12:12:00.000Z",
+      "updatedAt": "2026-12-15T12:12:00.000Z",
       "status": "unread",
       "name": "Yusuf Karaca",
       "email": "yusuf.k@example.com",
@@ -3856,8 +4435,8 @@
     },
     {
       "id": "msg-3",
-      "createdAt": "2026-12-09T06:12:00.000Z",
-      "updatedAt": "2026-12-09T06:12:00.000Z",
+      "createdAt": "2026-12-13T06:12:00.000Z",
+      "updatedAt": "2026-12-13T06:12:00.000Z",
       "status": "read",
       "name": "Rana Khalil",
       "email": "rana@example.com",
@@ -3867,8 +4446,8 @@
     },
     {
       "id": "msg-4",
-      "createdAt": "2026-12-06T14:12:00.000Z",
-      "updatedAt": "2026-12-06T14:12:00.000Z",
+      "createdAt": "2026-12-10T14:12:00.000Z",
+      "updatedAt": "2026-12-10T14:12:00.000Z",
       "status": "read",
       "name": "Oğuz Tekin",
       "email": "oguz@example.com",
@@ -3878,8 +4457,8 @@
     },
     {
       "id": "msg-5",
-      "createdAt": "2026-11-28T07:12:00.000Z",
-      "updatedAt": "2026-11-28T07:12:00.000Z",
+      "createdAt": "2026-12-02T07:12:00.000Z",
+      "updatedAt": "2026-12-02T07:12:00.000Z",
       "status": "archived",
       "name": "Melis Ateş",
       "email": "melis@example.com",
@@ -3890,8 +4469,8 @@
   ],
   "content": {
     "id": "content",
-    "createdAt": "2026-11-12T07:12:00.000Z",
-    "updatedAt": "2026-12-02T07:12:00.000Z",
+    "createdAt": "2026-11-16T07:12:00.000Z",
+    "updatedAt": "2026-12-06T07:12:00.000Z",
     "heroTitle": {
       "en": "",
       "tr": "",
@@ -3916,8 +4495,8 @@
   },
   "settings": {
     "id": "settings",
-    "createdAt": "2026-11-12T07:12:00.000Z",
-    "updatedAt": "2026-12-02T07:12:00.000Z",
+    "createdAt": "2026-11-16T07:12:00.000Z",
+    "updatedAt": "2026-12-06T07:12:00.000Z",
     "companyName": "Vitrea Glass Works",
     "legalName": "Vitrea Cam Sanayi ve Ticaret A.Ş.",
     "email": "info@vitrea-glass.example",

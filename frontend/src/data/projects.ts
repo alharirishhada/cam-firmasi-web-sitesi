@@ -2,6 +2,9 @@ import type { Project } from '@/types'
 import { seedMeta, t3 } from './helpers'
 import { IMG } from './images'
 
+/** Path of a project photo stored in public/photos/mirrors (<name>-1.jpg, <name>-2.jpg, …) */
+const photo = (name: string, n: number) => `/photos/mirrors/${name}-${n}.jpg`
+
 type ProjectSeed = Omit<Project, 'id' | 'createdAt' | 'updatedAt' | 'status'> & { age: number }
 
 const project = ({ age, ...seed }: ProjectSeed): Project => ({
@@ -239,6 +242,94 @@ export const projectSeed: Project[] = [
       t3('Fluted glass in steel frames', 'Çelik çerçevede fluted cam', 'زجاج مضلّع في إطارات فولاذية'),
       t3('Antique mirror panels', 'Antik ayna panelleri', 'ألواح مرايا عتيقة'),
       t3('Back-painted kitchen wall', 'Arkası boyalı mutfak duvarı', 'جدار مطبخ من الزجاج المطلي'),
+    ],
+  }),
+  /* ---- Mirror projects (photos in public/photos/mirrors) ---- */
+  project({
+    age: 20,
+    slug: 'beauty-salon-mirrors',
+    category: 'commercial',
+    featured: true,
+    year: 2026,
+    client: 'Lumière Beauty',
+    area: '140 m²',
+    cover: photo('project-beauty-salon', 1),
+    // order matters: the third gallery slot is full width, so it gets the sharpest photo
+    gallery: [4, 3, 2].map((n) => photo('project-beauty-salon', n)),
+    products: ['organic-shape-led-mirror', 'salon-vanity-led-mirror'],
+    title: t3('Beauty Salon Mirror Fit-Out', 'Güzellik Salonu Ayna Uygulaması', 'تجهيز صالون تجميل بالمرايا'),
+    location: t3('Kadıköy, Istanbul', 'Kadıköy, İstanbul', 'كاديكوي، إسطنبول'),
+    summary: t3(
+      'Organic LED mirrors set into textured plaster walls for every styling station.',
+      'Her kuaför istasyonu için dokulu sıva duvarlara gömülü organik LED aynalar.',
+      'مرايا LED بأشكال حرة مدمجة في جدران جبسية محفورة لكل محطة تصفيف.',
+    ),
+    description: t3(
+      'We measured each station on site, cut free-form mirrors to match the sculpted plaster and installed hidden LED strips behind them. Glass shelves under each mirror and pill-shaped vanity mirrors complete the salon.',
+      'Her istasyonu yerinde ölçtük, heykelsi sıvaya uygun serbest formlu aynalar kestik ve arkalarına gizli LED şeritler monte ettik. Her aynanın altındaki cam raflar ve kapsül formlu aynalar salonu tamamlıyor.',
+      'قسنا كل محطة في الموقع، وقصصنا مرايا بأشكال حرة تطابق الجبس المنحوت، وركّبنا خلفها شرائط LED مخفية. وتكتمل الصالة برفوف زجاجية تحت كل مرآة ومرايا بشكل كبسولة.',
+    ),
+    materials: [
+      t3('Free-form silver mirrors, 5 mm', 'Serbest formlu gümüş aynalar, 5 mm', 'مرايا فضية بأشكال حرة، 5 مم'),
+      t3('Hidden warm-white LED strips', 'Gizli sıcak beyaz LED şeritler', 'شرائط LED بيضاء دافئة مخفية'),
+      t3('Tempered glass shelves', 'Temperli cam raflar', 'رفوف من الزجاج المقسّى'),
+    ],
+  }),
+  project({
+    age: 45,
+    slug: 'residence-entrance-mirror-wall',
+    category: 'residential',
+    featured: true,
+    year: 2025,
+    client: 'Private residence',
+    area: '35 m²',
+    cover: photo('project-entrance-mirror-wall', 4),
+    gallery: [2, 3, 1].map((n) => photo('project-entrance-mirror-wall', n)),
+    products: ['organic-shape-led-mirror', 'led-backlit-round-mirror', 'laser-cut-frame-mirror'],
+    title: t3('Residence Entrance Mirror Wall', 'Konut Girişi Ayna Duvarı', 'جدار مرايا لمدخل منزل'),
+    location: t3('Beylikdüzü, Istanbul', 'Beylikdüzü, İstanbul', 'بيليك دوزو، إسطنبول'),
+    summary: t3(
+      'A backlit free-form mirror set into a timber slat wall, with a floating round mirror.',
+      'Ahşap çıtalı duvara gömülü arkadan aydınlatmalı serbest form ayna ve yüzer yuvarlak ayna.',
+      'مرآة بشكل حر مضاءة من الخلف داخل جدار من الشرائح الخشبية، مع مرآة دائرية عائمة.',
+    ),
+    description: t3(
+      'The client wanted the entrance to feel larger and welcoming. We templated the timber wall, cut a full-height organic mirror to fit the opening and added a round LED mirror above the console. The lighting runs on the hallway switch.',
+      'Müşteri girişin daha geniş ve davetkâr görünmesini istedi. Ahşap duvarın şablonunu çıkardık, açıklığa uygun boy aynası kestik ve konsolun üstüne yuvarlak bir LED ayna ekledik. Aydınlatma koridor anahtarına bağlı.',
+      'أراد العميل أن يبدو المدخل أوسع وأكثر ترحيباً. أخذنا قالب الجدار الخشبي، وقصصنا مرآة بطول الجدار بشكل حر تناسب الفتحة، وأضفنا مرآة LED دائرية فوق الطاولة. والإضاءة موصولة بمفتاح الممر.',
+    ),
+    materials: [
+      t3('Full-height free-form mirror', 'Boy boyu serbest form ayna', 'مرآة بطول الجدار بشكل حر'),
+      t3('Round LED backlit mirror, Ø 600 mm', 'Yuvarlak LED aydınlatmalı ayna, Ø 600 mm', 'مرآة دائرية بإضاءة LED، قطر 600 مم'),
+    ],
+  }),
+  project({
+    age: 70,
+    slug: 'luxury-bathrooms-led-mirrors',
+    category: 'interior',
+    featured: false,
+    year: 2025,
+    client: 'Marmara Residences',
+    area: '12 bathrooms',
+    cover: photo('project-luxury-bathrooms', 5),
+    gallery: [2, 3, 4, 1].map((n) => photo('project-luxury-bathrooms', n)),
+    products: ['led-backlit-round-mirror', 'organic-shape-led-mirror'],
+    title: t3('Luxury Bathrooms with LED Mirrors', 'LED Aynalı Lüks Banyolar', 'حمامات فاخرة بمرايا LED'),
+    location: t3('Ataşehir, Istanbul', 'Ataşehir, İstanbul', 'أتاشهير، إسطنبول'),
+    summary: t3(
+      'Backlit round, pebble and multi-circle mirrors for twelve show-flat bathrooms.',
+      'On iki örnek daire banyosu için arkadan aydınlatmalı yuvarlak, çakıl ve çoklu daire aynalar.',
+      'مرايا دائرية وبشكل الحصى ومتعددة الدوائر مضاءة من الخلف لاثني عشر حماماً في شقق نموذجية.',
+    ),
+    description: t3(
+      'Each bathroom received a different mirror concept to match its stone and joinery. All mirrors have anti-fog pads and warm LED lighting, and were installed with concealed fixings so they appear to float on the wall.',
+      'Her banyoya taşına ve mobilyasına uygun farklı bir ayna konsepti uygulandı. Tüm aynalarda buğu önleyici ısıtıcı ve sıcak LED aydınlatma bulunur; duvarda yüzüyormuş gibi görünmeleri için gizli bağlantılarla monte edildi.',
+      'حصل كل حمام على تصميم مرآة مختلف يناسب الحجر والخزائن فيه. كل المرايا مزودة بوسادات مانعة للضباب وإضاءة LED دافئة، ورُكّبت بتثبيت مخفي فتبدو كأنها عائمة على الجدار.',
+    ),
+    materials: [
+      t3('Round and pebble LED mirrors', 'Yuvarlak ve çakıl formlu LED aynalar', 'مرايا LED دائرية وبشكل الحصى'),
+      t3('Anti-fog heating pads', 'Buğu önleyici ısıtıcılar', 'وسادات تدفئة مانعة للضباب'),
+      t3('Concealed wall fixings', 'Gizli duvar bağlantıları', 'تثبيت جداري مخفي'),
     ],
   }),
 ]
