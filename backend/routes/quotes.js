@@ -3,11 +3,12 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const multer = require('multer');
-const rateLimit = require('express-rate-limit');
+const { rateLimit } = require('express-rate-limit');
 const pool = require('../db');
 const createCrudRouter = require('./crud');
 const { requireAdmin } = require('../middleware/auth');
 const { text, isEmail, isPhone, inRange, validationError } = require('../utils/validate');
+const { notifyNewQuote } = require('../utils/notify');
 
 // ---------- File upload settings (same limits as the frontend FileDropzone) ----------
 const UPLOAD_DIR = path.join(__dirname, '..', 'uploads', 'quotes');
@@ -138,6 +139,8 @@ router.post('/', submitLimiter, upload.array('attachments', MAX_FILES), async (r
       [reference, JSON.stringify(data)]
     );
     const q = result.rows[0];
+    // Email the admin in the background: the visitor does not wait for it
+    notifyNewQuote(q);
     res.status(201).json({
       id: q.id, reference: q.reference, status: q.status, data: q.data,
       internalNote: q.internal_note, createdAt: q.created_at, updatedAt: q.updated_at,

@@ -646,7 +646,7 @@ export const productSeed: Product[] = [
     sku: 'VT-MIR-730',
     category: 'mirrors',
     featured: true,
-    images: mirrorPhotos('organic-shape-led-mirror', 6),
+    images: mirrorPhotos('organic-shape-led-mirror', 9),
     name: t3('Organic-Shape LED Mirror', 'Organik Formlu LED Ayna', 'مرآة بشكل حر مع إضاءة LED'),
     summary: t3(
       'Free-form mirrors cut from your template, with hidden LED lighting around the edge.',

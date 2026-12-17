@@ -1,6 +1,6 @@
 const express = require('express');
 const bcrypt = require('bcryptjs');
-const rateLimit = require('express-rate-limit');
+const { rateLimit } = require('express-rate-limit');
 const pool = require('../db');
 const { COOKIE_NAME, cookieOptions, signToken, requireAdmin } = require('../middleware/auth');
 
@@ -15,7 +15,8 @@ const loginLimiter = rateLimit({
 
 // Used when the email does not exist, so the response takes the same time
 // either way and an attacker cannot tell which emails are registered
-const DUMMY_HASH = bcrypt.hashSync('dummy-password', 10);
+// It must use the same cost (12 rounds) as real hashes from create-admin.js
+const DUMMY_HASH = bcrypt.hashSync('dummy-password', 12);
 
 // POST /api/auth/login  { email, password }
 router.post('/login', loginLimiter, async (req, res) => {

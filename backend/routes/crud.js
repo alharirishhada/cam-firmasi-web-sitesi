@@ -39,7 +39,7 @@ function createCrudRouter({
     const result = await pool.query(
       `SELECT * FROM ${table} WHERE true${visibility(req)} ORDER BY ${orderBy}`
     );
-    res.json(result.rows.map(toApi));
+    res.json(result.rows.map((row) => toApi(row, Boolean(req.admin))));
   });
 
   // One row, by id (or by slug when the table has one)
@@ -50,7 +50,7 @@ function createCrudRouter({
       [req.params.id]
     );
     if (result.rows.length === 0) return res.status(404).json({ message: 'Not found' });
-    res.json(toApi(result.rows[0]));
+    res.json(toApi(result.rows[0], Boolean(req.admin)));
   });
 
   // Create

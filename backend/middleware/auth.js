@@ -1,4 +1,5 @@
 const jwt = require('jsonwebtoken');
+const pool = require('../db');
 
 const COOKIE_NAME = 'token';
 const TOKEN_LIFETIME_HOURS = 8;
@@ -29,16 +30,20 @@ function signToken(admin) {
 
 // Runs on every request: if a valid token cookie exists, sets req.admin.
 // It never blocks the request; requireAdmin decides that.
-function loadAdmin(req, res, next) {
+async function loadAdmin(req, res, next) {
   const token = req.cookies?.[COOKIE_NAME];
-  if (token) {
-    try {
-      const payload = jwt.verify(token, process.env.JWT_SECRET);
-      req.admin = { id: payload.sub, email: payload.email };
-    } catch {
-      // Expired or forged token: treat the visitor as not logged in
-    }
+  if (!token) return next();
+  let payload;
+  try {
+    // Only HS256 is accepted, so a token cannot choose a weaker algorithm (e.g. "none")
+    payload = jwt.verify(token, process.env.JWT_SECRET, { algorithms: ['HS256'] });
+  } catch {
+    return next(); // expired or forged token: treat the visitor as not logged in
   }
+  // The token alone is not enough: the account must still exist.
+  // Without this, a deleted admin could keep working until the token expires.
+  const result = await pool.query('SELECT id, email FROM admins WHERE id::text = $1', [payload.sub]);
+  if (result.rows[0]) req.admin = { id: result.rows[0].id, email: result.rows[0].email };
   next();
 }
 

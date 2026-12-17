@@ -2,11 +2,13 @@ const express = require('express');
 const pool = require('../db');
 const { requireAdmin } = require('../middleware/auth');
 const createMapper = require('../utils/mapper');
+const { validationError } = require('../utils/validate');
 
 // Builds GET / and PUT / for a table that holds exactly one row (id = 1),
 // such as the website texts or the company settings.
 // GET is public; PUT requires an admin login.
-function createSingletonRouter({ table, fields }) {
+// validate (optional): function(body) -> { field: 'error' } for values that must be refused
+function createSingletonRouter({ table, fields, validate = null }) {
   const router = express.Router();
   const { toApi, fromApi } = createMapper(fields);
 
@@ -19,6 +21,8 @@ function createSingletonRouter({ table, fields }) {
   // PUT saves the fields that were sent. The row is created if it does not exist yet
   // (INSERT ... ON CONFLICT = "insert, or update if it is already there").
   router.put('/', requireAdmin, async (req, res) => {
+    const errors = validate ? validate(req.body ?? {}) : {};
+    if (Object.keys(errors).length) return validationError(res, errors);
     const { columns, values } = fromApi(req.body ?? {});
     if (columns.length === 0) return res.status(400).json({ message: 'Nothing to update' });
     const placeholders = values.map((_, i) => `$${i + 1}`).join(', ');

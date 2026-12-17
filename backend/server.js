@@ -7,13 +7,26 @@ const { loadAdmin } = require('./middleware/auth');
 const { LOCAL_DIR } = require('./utils/storage');
 
 const app = express();
+const CLIENT_URL = process.env.CLIENT_URL || 'http://localhost:5173';
+
+// Do not announce "X-Powered-By: Express" to attackers
+app.disable('x-powered-by');
 
 // In production the app runs behind the host's proxy (Render/Railway);
 // this makes req.ip the visitor's real IP, which the rate limiters rely on
 if (process.env.NODE_ENV === 'production') app.set('trust proxy', 1);
 
 // Allow only our frontend; credentials: true is required because apiClient sends credentials: 'include'
-app.use(cors({ origin: process.env.CLIENT_URL || 'http://localhost:5173', credentials: true }));
+app.use(cors({ origin: CLIENT_URL, credentials: true }));
+
+// CSRF protection: CORS only stops other websites from READING our answers, not from
+// SENDING a form (e.g. an image upload) with the admin's cookie. Browsers add an Origin
+// header to such requests, so any write coming from another website is refused.
+app.use((req, res, next) => {
+  const origin = req.get('origin');
+  if (['GET', 'HEAD', 'OPTIONS'].includes(req.method) || !origin || origin === CLIENT_URL) return next();
+  res.status(403).json({ message: 'Request from another website is not allowed' });
+});
 app.use(express.json()); // parse JSON request bodies
 app.use(cookieParser());  // read cookies (the login token lives in one)
 app.use(loadAdmin);       // sets req.admin when a valid login token is present
@@ -22,7 +35,7 @@ app.use(loadAdmin);       // sets req.admin when a valid login token is present
 app.get('/', (req, res) => {
   res.json({
     message: 'This is the API server. The website runs on the frontend address.',
-    website: process.env.CLIENT_URL || 'http://localhost:5173',
+    website: CLIENT_URL,
     api: '/api',
   });
 });
@@ -33,7 +46,9 @@ app.get('/api/health', async (req, res) => {
     const result = await pool.query('SELECT NOW()');
     res.json({ status: 'ok', time: result.rows[0].now });
   } catch (err) {
-    res.status(500).json({ status: 'error', message: err.message });
+    console.error('Health check failed:', err.message);
+    // The real error stays in the server log: it can contain database details
+    res.status(500).json({ status: 'error', message: 'Database unavailable' });
   }
 });
 

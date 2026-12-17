@@ -186,7 +186,7 @@ export function CatalogDetail({ kind, slug }: { kind: CatalogKind; slug: string 
               <p>{t.product.pricingNote}</p>
             </div>
 
-            <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+            <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <Button to={quoteLink} size="lg" arrow className="flex-1">
                 {t.common.requestQuote}
               </Button>

@@ -1,8 +1,9 @@
 const express = require('express');
-const rateLimit = require('express-rate-limit');
+const { rateLimit } = require('express-rate-limit');
 const pool = require('../db');
 const createCrudRouter = require('./crud');
 const { text, isEmail, isPhone, validationError } = require('../utils/validate');
+const { notifyNewMessage } = require('../utils/notify');
 
 const FIELDS = {
   name:    { column: 'name', readOnly: true },
@@ -48,6 +49,7 @@ router.post('/', submitLimiter, async (req, res) => {
     [input.name, input.email, input.phone, input.subject, input.message]
   );
   const m = result.rows[0];
+  notifyNewMessage(m); // background email to the admin
   res.status(201).json({
     id: m.id, name: m.name, email: m.email, phone: m.phone, subject: m.subject,
     message: m.message, status: m.status, createdAt: m.created_at, updatedAt: m.updated_at,
